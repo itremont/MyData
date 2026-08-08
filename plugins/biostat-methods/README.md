@@ -1,0 +1,26 @@
+# biostat-methods
+
+A working reference of design and inference methods for clinical trial design, statistical peer review, and expert-witness work. Every entry carries the exact formulas, thresholds, and worked numbers from its primary source, so an argument can be made with quantities rather than adjectives.
+
+## What is in it
+
+One skill, `biostat-methods`, with 19 topic modules and a full AMA reference list. Loads automatically when a question involves study design, statistical inference, Bayesian methods, survival analysis, causal inference, regression, diagnostics, hierarchical models, or research integrity.
+
+**Version 2.0.0** adds four Bayesian modules built from 73 sources:
+
+- `bayes-factors-and-evidence` — what a Bayes factor means, how to grade it, evidence for the null, interval nulls, optional stopping, replication Bayes factors, reporting standards
+- `bayesian-priors-and-elicitation` — default against informed priors, expert elicitation, empirical priors from the Cochrane database, borrowing from nonrandomized data, prior-data conflict
+- `bayesian-tests-and-models` — Bayesian trial designs, phase II error rates, basket trials, survival analysis, model-averaged meta-analysis, the standard tests, JASP and jamovi
+- `bayes-foundations-and-critiques` — the Jeffreys-Lindley paradox, what a confidence interval does not mean, decision theory, the case against Bayesianism
+
+Plus five new triage items, three trial-design rules, four expert-witness rebuttals, and a numbering-namespace rule.
+
+## How citations are graded
+
+Every reference states its own verification status: PubMed-verified with a PMID, verified against publisher DOI metadata, preprint, or bibliographic details taken from the source PDF and not independently confirmed. Entries written from an abstract rather than full text are labeled `[abstract-level]` and are not citable until checked.
+
+Three numbering namespaces coexist: 1-59 for the original corpus, the 100-series for Part 5 of the adaptive trials module, and the 200-series for the Bayesian corpus. Superscripts across the skill are not one ascending sequence.
+
+## Known limits
+
+The 200-series corpus is drawn overwhelmingly from one research group in psychological methods. Neither the objective-Bayes school nor the frequentist reply to the Bayes factor programme is represented by a primary source. Twenty-five of its 73 items carry bibliographic details that could not be independently verified, and eight are preprints. A January 2026 FDA draft guidance on Bayesian methodology has not been read into an entry.

@@ -1,0 +1,17 @@
+{
+  "name": "biostat-methods",
+  "version": "2.0.0",
+  "description": "Biostatistics and Bayesian methods reference for trial design, peer review, and expert-witness work. 125 primary sources across 19 topic modules, each entry carrying the source's own formulas, thresholds, and worked numbers.",
+  "author": {
+    "name": "Ivo W. Tremont-Lukats, MD"
+  },
+  "keywords": [
+    "biostatistics",
+    "clinical-trials",
+    "bayesian",
+    "peer-review",
+    "expert-witness",
+    "neuro-oncology"
+  ],
+  "license": "UNLICENSED"
+}
