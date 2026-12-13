@@ -222,3 +222,7 @@ The following are in the collection but were not read into entries, either becau
 | 270 | *Bayesian Analysis*, volume 7, number 4, 2012. 283 pp. | A complete bound journal issue, roughly twenty separate articles by different authors, opening with Kim, Sundaram and Buck Louis on flexible Bayesian human fecundity models with commentaries. Not a single work. Mine individual articles by DOI as needed; the issue DOI 10.1214/12-BA726 refers to one article within it, not the issue. |
 
 **One further holding, filed elsewhere.** Cioffi J.²⁷¹ Action for cognitive biases in clinical decision-making. *Academia Medicine*. 2025;2. doi:10.20935/AcadMed7526. This is a review of cognitive bias in clinical decision-making and debiasing interventions, drawing on Dror's three-source taxonomy of bias origins. It belongs in the `causal-bias-audit` skill's judgment-quality module, not in a Bayesian statistics module, and has been left out of the entries here to avoid duplicating that skill's apparatus. Add it there rather than here.
+
+## Cross-links: Bernardo
+
+The objective-Bayes answer to the Jeffreys-Lindley paradox and to Bayes factors under diffuse priors is Bernardo's intrinsic discrepancy, held in full in `bernardo-intrinsic-testing.md` in this skill. Reference priors themselves are in `bernardo-reference-analysis.md` (owner `redo-bayes`), and the paradigm explained for non-statisticians is in `bernardo-foundations-exposition.md` (owner `bayes-plain-language`); both masters are in `ABOUT ME/references/`.

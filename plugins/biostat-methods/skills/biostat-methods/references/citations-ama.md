@@ -1,4 +1,4 @@
-# Reference list — AMA style
+# Reference list: AMA style
 
 Every entry below was verified against the PubMed record or the publisher's own DOI metadata before inclusion. Where no PubMed identifier exists, that is stated rather than left blank. Full author lists, volume, issue, pages, and DOI are given so the list imports cleanly into Zotero or EndNote.
 
@@ -114,7 +114,7 @@ In-text citation convention: superscript numerals in order of appearance, no par
 
 ## Eliminated queue (formerly 53-59)
 
-The seven Nature Methods columns formerly queued as 53-59 (Krzywinski/Altman ANOVA and blocking; two-level factorial experiments; propensity score weighting; symmetric alternatives to ordinary least squares; the three epidemic-modeling columns) were **eliminated from the queue on 8 August 2026 on Ivo's instruction** — paywalled, no abstracts, no PMC deposit, PDFs never supplied. Numbers 53-59 are retired, not reassigned. Their bibliographic records were PubMed-verified before removal and can be recovered from version history if ever needed.
+The seven Nature Methods columns formerly queued as 53-59 (Krzywinski/Altman ANOVA and blocking; two-level factorial experiments; propensity score weighting; symmetric alternatives to ordinary least squares; the three epidemic-modeling columns) were **eliminated from the queue on 8 August 2026 on Ivo's instruction**: paywalled, no abstracts, no PMC deposit, PDFs never supplied. Numbers 53-59 are retired, not reassigned. Their bibliographic records were PubMed-verified before removal and can be recovered from version history if ever needed.
 
 ## Secondary sources named inside the entries
 
@@ -306,11 +306,11 @@ Recorded so the holding is documented. **Nothing in this section may be cited as
 
 ## Verification note
 
-PubMed identifiers, volume, issue, page ranges, and DOIs for references 1-59 were retrieved from PubMed except where marked. References 3, 33, and 42 return no PubMed record; their bibliographic details were confirmed against the publisher's own document metadata. Do not present any citation from the "secondary sources" section as verified without first resolving it. Part 5 of `adaptive-bayesian-trials.md` carries its own verification status per item, including items explicitly marked UNVERIFIED — check those before citing.
+PubMed identifiers, volume, issue, page ranges, and DOIs for references 1-59 were retrieved from PubMed except where marked. References 3, 33, and 42 return no PubMed record; their bibliographic details were confirmed against the publisher's own document metadata. Do not present any citation from the "secondary sources" section as verified without first resolving it. Part 5 of `adaptive-bayesian-trials.md` carries its own verification status per item, including items explicitly marked UNVERIFIED: check those before citing.
 
 # Odds-ratio and Bayesian-survival corpus: AMA reference list (300-series)
 
-Added 8 August 2026 from PDFs supplied by Ivo. Every record below was verified the same day — PubMed for 300, 302, 303, 304, 307; Crossref for 301, 305, 306, 308, 309, 310, 311, 312. Where the supplied PDF is not the version of record, the note says so; cite the version of record.
+Added 8 August 2026 from PDFs supplied by Ivo. Every record below was verified the same day: PubMed for 300, 302, 303, 304, 307; Crossref for 301, 305, 306, 308, 309, 310, 311, 312. Where the supplied PDF is not the version of record, the note says so; cite the version of record.
 
 300. Glas AS, Lijmer JG, Prins MH, Bonsel GJ, Bossuyt PM. The diagnostic odds ratio: a single indicator of test performance. *J Clin Epidemiol*. 2003;56(11):1129-1135. doi:10.1016/S0895-4356(03)00177-X. PMID: 14615004.
 
@@ -340,17 +340,17 @@ Added 8 August 2026 from PDFs supplied by Ivo. Every record below was verified t
 
 313. Gelman A, Carlin JB, Stern HS, Dunson DB, Vehtari A, Rubin DB. *Bayesian Data Analysis*. 3rd ed. Boca Raton, FL: Chapman & Hall/CRC; 2013. **Book; not indexed in PubMed.** *(Held in full as the authors' free electronic edition, 677 pp, "errors fixed as of 6 April 2021," non-commercial use. Reference work: table of contents and preface read; content chapters not read into entries. Chapter map in `references/bda3-map.md`.)*
 
-314. Spiegelhalter D. *The Art of Statistics: How to Learn from Data*. New York, NY: Basic Books; 2019. ISBN 978-1-5416-1851-0. **Book, popular audience; not indexed in PubMed.** *(Held in full. Three passages read and quotable — absolute/relative risk, funnel plots, likelihood ratios in court; verdict and salvage map in `references/art-of-statistics-map.md`. Citable for communication, not for methods claims.)*
+314. Spiegelhalter D. *The Art of Statistics: How to Learn from Data*. New York, NY: Basic Books; 2019. ISBN 978-1-5416-1851-0. **Book, popular audience; not indexed in PubMed.** *(Held in full. Three passages read and quotable: absolute/relative risk, funnel plots, likelihood ratios in court; verdict and salvage map in `references/art-of-statistics-map.md`. Citable for communication, not for methods claims.)*
 
 315. Albert J, Hu J. *Probability and Bayesian Modeling*. Online edition, July 30, 2020; print edition: Boca Raton, FL: CRC Press; 2019. **Book; not indexed in PubMed.** *(Held in full; all 13 chapters read 8 August 2026 via delegated pass, chapter entries in `references/albert-books-map.md`. Print bibliographic details not verified from the PDF in hand. Spot-verify quoted numbers against the PDF before citing in filed documents.)*
 
 316. Albert J. *Bayesian Computation with R*. 2nd ed. New York, NY: Springer (Use R! series); 2009. **Book; not indexed in PubMed.** *(Held in full; all 11 chapters read 8 August 2026 via delegated pass, chapter entries in `references/albert-books-map.md`. WinBUGS tooling deprecated per this skill's JAGS rule; its models flagged as JAGS-translation exercises. Spot-verify quoted numbers against the PDF before citing in filed documents.)*
 
-317. Robert CP. *The Bayesian Choice: From Decision-Theoretic Foundations to Computational Implementation*. 2nd ed (paperback printing). New York, NY: Springer (Springer Texts in Statistics); 2007. **Book; not indexed in PubMed.** *(Held in full; read 8 August 2026 with declared skims, entries in `references/robert-bayesian-choice.md`. PDF-to-book page offset drifts — locate by running head. Spot-verify quotations before filing.)*
+317. Robert CP. *The Bayesian Choice: From Decision-Theoretic Foundations to Computational Implementation*. 2nd ed (paperback printing). New York, NY: Springer (Springer Texts in Statistics); 2007. **Book; not indexed in PubMed.** *(Held in full; read 8 August 2026 with declared skims, entries in `references/robert-bayesian-choice.md`. PDF-to-book page offset drifts: locate by running head. Spot-verify quotations before filing.)*
 
-318. McElreath R. *Statistical Rethinking: A Bayesian Course with Examples in R and Stan*. 1st ed. Boca Raton, FL: Chapman & Hall/CRC. **Book; not indexed in PubMed.** *(Held in full as the PDF "compiled November 9, 2015"; print-edition details unverified from the PDF in hand. Entries in `references/mcelreath-rethinking.md`. WARNING: the 1st edition contains no DAG/collider/backdoor material — do not cite it for 2nd-edition (2020) causal content.)*
+318. McElreath R. *Statistical Rethinking: A Bayesian Course with Examples in R and Stan*. 1st ed. Boca Raton, FL: Chapman & Hall/CRC. **Book; not indexed in PubMed.** *(Held in full as the PDF "compiled November 9, 2015"; print-edition details unverified from the PDF in hand. Entries in `references/mcelreath-rethinking.md`. WARNING: the 1st edition contains no DAG/collider/backdoor material; do not cite it for 2nd-edition (2020) causal content.)*
 
-319. Downey AB. *Think Stats: Exploratory Data Analysis in Python*. Version 2.1.0. Needham, MA: Green Tea Press. **Book; not indexed in PubMed.** *(Held in full; assessed 8 August 2026 and largely declined as duplicative — verdict and salvage in `references/think-stats-verdict.md`. Never cite its §7.8 for causation.)*
+319. Downey AB. *Think Stats: Exploratory Data Analysis in Python*. Version 2.1.0. Needham, MA: Green Tea Press. **Book; not indexed in PubMed.** *(Held in full; assessed 8 August 2026 and largely declined as duplicative: verdict and salvage in `references/think-stats-verdict.md`. Never cite its §7.8 for causation.)*
 
 320. Kass RE, Raftery AE. Bayes factors. *J Am Stat Assoc*. 1995;90(430):773-795. doi:10.1080/01621459.1995.10476572. **Not indexed in PubMed.**
 
@@ -366,7 +366,7 @@ Added 8 August 2026 from PDFs supplied by Ivo. Every record below was verified t
 
 326. Annis J, Miller BJ, Palmeri TJ. Bayesian inference with Stan: a tutorial on adding custom distributions. *Behav Res Methods*. 2017;49(3):863-886. doi:10.3758/s13428-016-0746-9. PMID: 27287444. PMCID: PMC5149118.
 
-327. Gabry J, Simpson D, Vehtari A, Betancourt M, Gelman A. Visualization in Bayesian workflow. *J R Stat Soc Ser A Stat Soc*. 2019;182(2):389-402. doi:10.1111/rssa.12378. **Not indexed in PubMed; volume, issue, pages, year, and DOI verified 11 August 2026 against the publisher's own citation metadata at the resolved DOI (academic.oup.com/jrsssa/article/182/2/389/7070184).** *(Read before The Royal Statistical Society at the Society's 2018 annual conference in Cardiff, 5 September 2018, D. J. Spiegelhalter in the chair. Held as the article PDF only; the Society's discussion contributions and the authors' reply are part of the published record and are not held here — retrieve them before citing this paper as uncontested. Read in full 11 August 2026; entry in `references/statistical-practice-papers.md`. Supersedes reference 322 for any claim about visual model checking, because 322 is a preprint.)*
+327. Gabry J, Simpson D, Vehtari A, Betancourt M, Gelman A. Visualization in Bayesian workflow. *J R Stat Soc Ser A Stat Soc*. 2019;182(2):389-402. doi:10.1111/rssa.12378. **Not indexed in PubMed; volume, issue, pages, year, and DOI verified 11 August 2026 against the publisher's own citation metadata at the resolved DOI (academic.oup.com/jrsssa/article/182/2/389/7070184).** *(Read before The Royal Statistical Society at the Society's 2018 annual conference in Cardiff, 5 September 2018, D. J. Spiegelhalter in the chair. Held as the article PDF only; the Society's discussion contributions and the authors' reply are part of the published record and are not held here: retrieve them before citing this paper as uncontested. Read in full 11 August 2026; entry in `references/statistical-practice-papers.md`. Supersedes reference 322 for any claim about visual model checking, because 322 is a preprint.)*
 
 *References 320, 321, 323-326 were read in full directly from the supplied PDFs on 8 August 2026; 320, 323-326 were verified against PubMed or the article cover page the same day. Reference 322 is a preprint. Reference 327 was read in full from the supplied PDF on 11 August 2026 and verified against the publisher's citation metadata the same day.*
 
@@ -374,9 +374,9 @@ Added 8 August 2026 from PDFs supplied by Ivo. Every record below was verified t
 
 331. Pearl J, Glymour M, Jewell NP. *Causal Inference in Statistics: A Primer*. Chichester, UK: John Wiley & Sons; 2016. ISBN 9781119186847. **Book; not indexed in PubMed.** *(Held in full; §§1.2, 3.2-3.4 and 4.5 read 8 August 2026.)*
 
-332. Pearl J, Mackenzie D. *The Book of Why: The New Science of Cause and Effect*. New York, NY: Basic Books; 2018. **Book, popular audience; not indexed in PubMed.** *(Held in full; read 8 August 2026, chapters 3 and 7 by targeted search only. Cite for communication and history only — never for a technical result.)*
+332. Pearl J, Mackenzie D. *The Book of Why: The New Science of Cause and Effect*. New York, NY: Basic Books; 2018. **Book, popular audience; not indexed in PubMed.** *(Held in full; read 8 August 2026, chapters 3 and 7 by targeted search only. Cite for communication and history only: never for a technical result.)*
 
-333. Kahneman D. *Thinking, Fast and Slow*. New York, NY: Farrar, Straus and Giroux; 2011. **Book; not indexed in PubMed.** *(Held in full; read 8 August 2026 with declared partial coverage. The judgment-and-bias apparatus lives in the `causal-bias-audit` skill, Module A — not duplicated in this skill. Copy held is an ebook reflow with no printed page numbers: cite by chapter.)*
+333. Kahneman D. *Thinking, Fast and Slow*. New York, NY: Farrar, Straus and Giroux; 2011. **Book; not indexed in PubMed.** *(Held in full; read 8 August 2026 with declared partial coverage. The judgment-and-bias apparatus lives in the `causal-bias-audit` skill, Module A, not duplicated in this skill. Copy held is an ebook reflow with no printed page numbers: cite by chapter.)*
 
 ## Epidemiology cluster (400-series), added 9 August 2026
 
@@ -410,7 +410,7 @@ Added 8 August 2026 from PDFs supplied by Ivo. Every record below was verified t
 
 ## Bolstad verdict (600-series), added 9 August 2026
 
-600. Bolstad WM. *Introduction to Bayesian Statistics*. 2nd ed. Hoboken, NJ: Wiley-Interscience (John Wiley & Sons); 2007. ISBN 978-0-470-14115-1. Library of Congress control number 2007013686. **Book; not indexed in PubMed.** *(Held in full as the Wiley Online Library digitization (book DOI 10.1002/9780470181188 printed in the file's provenance; the ISBN and LCCN were verified against the volume's own title verso and against booksellers' records on 9 August 2026 — the Wiley page itself blocks retrieval, so the DOI is recorded as unconfirmed against the publisher). Read 9 August 2026 with declared skims; verdict and salvage in `references/bolstad-ibs-verdict.md`. OCR-degraded text layer: verify any formula against the page image before filing. Superseded for computational content by the 3rd edition (Bolstad & Curran, 2017), which is not held.)*
+600. Bolstad WM. *Introduction to Bayesian Statistics*. 2nd ed. Hoboken, NJ: Wiley-Interscience (John Wiley & Sons); 2007. ISBN 978-0-470-14115-1. Library of Congress control number 2007013686. **Book; not indexed in PubMed.** *(Held in full as the Wiley Online Library digitization (book DOI 10.1002/9780470181188 printed in the file's provenance; the ISBN and LCCN were verified against the volume's own title verso and against booksellers' records on 9 August 2026: the Wiley page itself blocks retrieval, so the DOI is recorded as unconfirmed against the publisher). Read 9 August 2026 with declared skims; verdict and salvage in `references/bolstad-ibs-verdict.md`. OCR-degraded text layer: verify any formula against the page image before filing. Superseded for computational content by the 3rd edition (Bolstad & Curran, 2017), which is not held.)*
 
 *Reference 600 stands on the title verso of the held file. The Wald (1950) admissibility result and Satterthwaite approximation quoted in the module are cited inside the book and are not held here as primary sources; check the originals before they enter a filed document.*
 

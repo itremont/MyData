@@ -10,13 +10,13 @@ Three different quantities share the name "odds ratio," and arguments in litigat
 
 **Citation stub:** ³⁰¹ Sedgwick P | BMJ | 2014;348:g1407 | doi:10.1136/bmj.g1407 | Not indexed in PubMed; Crossref-verified.
 
-**One-line claim:** The odds ratio estimates the relative risk only when the outcome is rare (prevalence under about 10%), and outside that regime it exaggerates the effect in both directions — in the worked trial, an odds ratio of 0.25 read as a relative risk would claim a 75% risk reduction where the true reduction was 64%.
+**One-line claim:** The odds ratio estimates the relative risk only when the outcome is rare (prevalence under about 10%), and outside that regime it exaggerates the effect in both directions; in the worked trial, an odds ratio of 0.25 read as a relative risk would claim a 75% risk reduction where the true reduction was 64%.
 
 **Core mechanics**
 
 - Worked example: randomized double-blind placebo-controlled trial of a Lactobacillus probiotic drink against antibiotic-associated diarrhoea, 135 hospital patients over age 50 (69 intervention, 66 placebo). Diarrhoea in 7 (12%) against 19 (34%); relative risk 0.36 (95% CI 0.17 to 0.79); logistic-adjusted odds ratio 0.25 (95% CI 0.07 to 0.85).
 - Only the odds ratio can be adjusted for confounding by logistic regression; there is no adjusted relative risk from that machinery. And only the odds ratio is available in designs that cannot estimate the population at risk, case-control designs above all.
-- The direction of the exaggeration: the odds ratio exceeds the relative risk when the relative risk is above one and falls below it otherwise — always farther from the null.
+- The direction of the exaggeration: the odds ratio exceeds the relative risk when the relative risk is above one and falls below it otherwise; always farther from the null.
 - The rarity criterion is stated as prevalence below about 10%. The placebo-group risk here was 34%, so the odds ratio was not a valid relative-risk estimate.
 
 **Decision rule**
@@ -41,14 +41,14 @@ Three different quantities share the name "odds ratio," and arguments in litigat
 
 **Citation stub:** ³⁰⁰ Glas AS, Lijmer JG, Prins MH, Bonsel GJ, Bossuyt PM | J Clin Epidemiol | 2003;56(11):1129-1135 | doi:10.1016/S0895-4356(03)00177-X | PMID 14615004
 
-**One-line claim:** The diagnostic odds ratio DOR = (sens/(1−sens))/((1−spec)/spec) = LR+/LR− collapses test performance into one prevalence-independent number — useful for ranking tests and for meta-analysis, and constitutionally unable to distinguish a false positive from a false negative.
+**One-line claim:** The diagnostic odds ratio DOR = (sens/(1−sens))/((1−spec)/spec) = LR+/LR− collapses test performance into one prevalence-independent number; useful for ranking tests and for meta-analysis, and constitutionally unable to distinguish a false positive from a false negative.
 
 **Core mechanics**
 
 - Three equivalent forms: sensitivity-specificity form; predictive-value form [PPV/(1−PPV)]/[(1−NPV)/NPV]; likelihood-ratio form LR+/LR−. Range 0 to infinity; 1 means no discrimination; below 1 means the test is being interpreted backwards.
 - SE(log DOR) = √(1/TP + 1/FP + 1/FN + 1/TN); 95% CI from log DOR ± 1.96 SE; add 0.5 to every cell when a zero appears.
 - Worked example, staging of ovarian cancer in 280 suspected patients against surgical-histopathologic reference: for peritoneal metastases, ultrasound sens 69%/spec 93% gives DOR 31 (15-67); CT 92%/81% gives 51 (17-151); MRI 95%/80% gives 77 (18-340). The paired indicators cannot be ranked; the DOR ranks them. For liver metastases the ranking reverses: ultrasound 54, CT 17, MRI 15.
-- Link to the ROC world: with logistic-distributed test results of equal spread the DOR is constant across cutoffs and the ROC is symmetric; AUC 0.85 corresponds to DOR 13, AUC 0.90 to DOR 24 — a 5-point AUC gain nearly doubles the DOR.
+- Link to the ROC world: with logistic-distributed test results of equal spread the DOR is constant across cutoffs and the ROC is symmetric; AUC 0.85 corresponds to DOR 13, AUC 0.90 to DOR 24; a 5-point AUC gain nearly doubles the DOR.
 - In logistic regression the DOR is exp(β), so multivariable models yield conditional DORs adjusted for the other variables; in meta-analysis the Littenberg-Moses regression of log DOR on threshold gives the summary ROC, and covariates give relative DORs (worked example: 3D gadolinium MR angiography against 2D time-of-flight, adjusted rDOR 7.5, CI 2.8-22).
 
 **Decision rule**
@@ -80,7 +80,7 @@ Three different quantities share the name "odds ratio," and arguments in litigat
 
 - The dichotomized indicator is not a sufficient statistic for the counts. Exact information ratios: geometric FI(Y;θ)/FI(Z;θ) = 1+θ; Poisson (e^μ−1)/μ; negative binomial 1+(δ+1)(1+t₀)^(δ−1) t/2 with t = μ/δ.
 - Simulations (log θ = −0.1+0.6x₁−0.55x₂+0.4x₃+0.25x₄; n = 50 to 1,000; 5,000 replicates): CI widths relative to dichotomized logistic regression 56-65% (geometric), 75-79% (Poisson), 61-69% (negative binomial); MSE of the log OR 29-44% (geometric) and at most half (negative binomial); coverage near nominal, never below 92.7%.
-- Real-data reversal worth quoting: in the German Socio-Economic Panel physician-visit data (n = 2,227), the geometric model found significantly higher odds of at least one visit for women aged 50-60 (OR 1.21, p = 0.009) where the dichotomized logistic model found nothing (OR 0.99, p = 0.942); interval widths 36-64% of logistic. In the General Social Survey homicide-victim data, negative binomial gave OR 3.73 (2.62-5.30) against 4.55 (2.98-6.96) dichotomized — an interval 83% as wide and a smaller point estimate.
+- Real-data reversal worth quoting: in the German Socio-Economic Panel physician-visit data (n = 2,227), the geometric model found significantly higher odds of at least one visit for women aged 50-60 (OR 1.21, p = 0.009) where the dichotomized logistic model found nothing (OR 0.99, p = 0.942); interval widths 36-64% of logistic. In the General Social Survey homicide-victim data, negative binomial gave OR 3.73 (2.62-5.30) against 4.55 (2.98-6.96) dichotomized: an interval 83% as wide and a smaller point estimate.
 - The critical caveat, from their own misspecification simulation: fitting the Poisson log-odds model to overdispersed negative binomial data (δ < 5) produced severely biased estimates, sometimes with the wrong sign, while dichotomized logistic regression stayed nearly unbiased regardless of dispersion.
 
 **Decision rule**
@@ -89,7 +89,7 @@ Three different quantities share the name "odds ratio," and arguments in litigat
 
 **Failure modes**
 
-- Model misspecification under overdispersion — the one place the dichotomized analysis is the robust one.
+- Model misspecification under overdispersion: the one place the dichotomized analysis is the robust one.
 - Logistic regression of dichotomized counts also tended to larger positive bias, so its extra "significant" findings can be artifacts of estimation bias, not information.
 
 **Mitigations**
@@ -106,14 +106,14 @@ Three different quantities share the name "odds ratio," and arguments in litigat
 
 **Citation stub:** ³⁰³ Leppälä K | Am J Epidemiol | 2023;192(11):1882-1886 | doi:10.1093/aje/kwad137 | PMID 37312597 | PMC10631298. *The supplied PDF is the accepted manuscript, not the version of record; page-proof numbers below were checked against the abstract but quote the manuscript.*
 
-**One-line claim:** The classical Cornfield inequalities — a confounder that fully explains an observed association must be at least as strongly associated with both exposure and outcome — now exist for the odds ratio directly: OR_XY ≤ OR_XZ and OR_XY ≤ OR_ZY, proved with the mediant inequality of Pappus of Alexandria, plus sharp two-ratio bounds completing Ding and VanderWeele.
+**One-line claim:** The classical Cornfield inequalities (a confounder that fully explains an observed association must be at least as strongly associated with both exposure and outcome) now exist for the odds ratio directly: OR_XY ≤ OR_XZ and OR_XY ≤ OR_ZY, proved with the mediant inequality of Pappus of Alexandria, plus sharp two-ratio bounds completing Ding and VanderWeele.
 
 **Core mechanics**
 
 - Setup: X ⊥ Y | Z with Z non-negatively associated with both. Classical results: RR_XY ≤ min(RR_XZ, RR_ZY) (Cornfield; Schlesselman), sharpened to RR_XY ≤ RR_XZ·RR_ZY/(RR_XZ+RR_ZY−1) (Ding-VanderWeele), with the E-value as the max-side counterpart.
 - New odds-ratio bounds: OR_XY ≤ OR_XZ and OR_XY ≤ OR_ZY; OR_XY ≤ (√(OR_XZ·OR_ZY)+1)²/(√OR_XZ+√OR_ZY)²; and OR_XY ≤ [1+(RR_XZ−1)OR_ZY]/RR_XZ. Some risk-odds combinations admit no bound at all; bounding by RR_ZX (arrow into the exposure) is impossible in principle.
-- Why it matters: converting an odds ratio to a risk ratio to use the old bounds needs the outcome prevalence among the unexposed — extra uncertainty, worst in underdiagnosed disease. These bounds skip the conversion.
-- Worked example, breastfeeding and child type 2 diabetes (Owen meta-analysis, OR 0.61, 95% CI 0.44-0.85, inverted to 1.63): full confounding by maternal diabetes (OR_ZY = 3.4) would need RR_XZ ≥ 1.35 — and the observed never-versus-ever lactation association is RR ≈ 1.36, so single-ratio reasoning cannot rule confounding out. But bounding the lactation prevalence at 30% caps OR_XZ at about 1.63, while the sharp two-ratio bound demands OR_XZ ≥ 5.7. Full confounding is arithmetically excluded. The three covariate-adjusted studies concur (adjusted OR 1.81).
+- Why it matters: converting an odds ratio to a risk ratio to use the old bounds needs the outcome prevalence among the unexposed; extra uncertainty, worst in underdiagnosed disease. These bounds skip the conversion.
+- Worked example, breastfeeding and child type 2 diabetes (Owen meta-analysis, OR 0.61, 95% CI 0.44-0.85, inverted to 1.63): full confounding by maternal diabetes (OR_ZY = 3.4) would need RR_XZ ≥ 1.35, and the observed never-versus-ever lactation association is RR ≈ 1.36, so single-ratio reasoning cannot rule confounding out. But bounding the lactation prevalence at 30% caps OR_XZ at about 1.63, while the sharp two-ratio bound demands OR_XZ ≥ 5.7. Full confounding is arithmetically excluded. The three covariate-adjusted studies concur (adjusted OR 1.81).
 - **Source erratum, marked:** the manuscript states the inverted odds ratio as 1/0.61 = 1.63, then applies the theorems with OR_XY = 1.61 in two places. Recompute before quoting either number.
 
 **Decision rule**
@@ -143,10 +143,10 @@ Three different quantities share the name "odds ratio," and arguments in litigat
 
 **Core mechanics**
 
-- Tetrachoric approximations from OR alone: Pearson cos{π/(1+OR^(1/2))}; Digby (OR^(3/4)−1)/(OR^(3/4)+1) — Pearson better with near-equal margins, Digby otherwise.
+- Tetrachoric approximations from OR alone: Pearson cos{π/(1+OR^(1/2))}; Digby (OR^(3/4)−1)/(OR^(3/4)+1); Pearson better with near-equal margins, Digby otherwise.
 - Phi approximations: Yule's Y = (OR^(1/2)−1)/(OR^(1/2)+1) with near-equal margins; with an estimate of the smallest marginal proportion p_min, the Bonett-Price forms cos{π/(1+OR^c)} and (OR^g−1)/(OR^g+1) with g = 1/2−(1/2−p_min)² are more accurate.
 - Point-biserial (Ulrich-Wirtz): ln(OR)/{ln(OR)²+2.89n²/(n₁n₂)}^(1/2), convertible onward to Cohen's d.
-- With OR plus both margins, all four cell proportions can be imputed exactly (closed forms given), and the exact tetrachoric or phi computed — no approximation needed.
+- With OR plus both margins, all four cell proportions can be imputed exactly (closed forms given), and the exact tetrachoric or phi computed: no approximation needed.
 - Standing recommendation: report enough to reconstruct the 2×2 table; the approximations exist for the papers that did not.
 
 **Decision rule**
@@ -172,15 +172,15 @@ Three different quantities share the name "odds ratio," and arguments in litigat
 
 **Citation stub:** ³⁰⁵ Hicks T, Rodríguez-Campos L, Choi JH | Am J Eval | 2018;39(2):278-289 | doi:10.1177/1098214017704302 | Not indexed in PubMed; Crossref-verified.
 
-**One-line claim:** Posterior odds = prior odds × Bayes factor — a different quantity from any odds ratio of association — and eliciting the prior from stakeholders can be the difference between B₁₀ = 18.7 under a default prior and B₁₀ = 110.1 under an informed one, on the same data.
+**One-line claim:** Posterior odds = prior odds × Bayes factor, a different quantity from any odds ratio of association, and eliciting the prior from stakeholders can be the difference between B₁₀ = 18.7 under a default prior and B₁₀ = 110.1 under an informed one, on the same data.
 
 **Core mechanics**
 
 - The terminology point this module needs: the paper's "posterior odds ratio" P(M₀|Y)/P(M₁|Y) is a ratio of model probabilities, not a 2×2 association measure. Never let the two meet in one sentence unlabeled.
-- Fortune-teller example, 10 of 12 predictions correct: against a point alternative θ = 0.75, B₁₀ = 14.416; with prior odds 99:1 for the null, the posterior odds remain 6.87:1 for the null — data favor the alternative, the analysis still favors the null. With a Uniform(0.60, 1) alternative, B₁₀ = 4.497 and posterior odds 22:1 for the null. **Source erratum, marked:** the text announces "the alternate will win" beside PO₀₁ = 6.87, which favors the null; the arithmetic, not the sentence, is right.
+- Fortune-teller example, 10 of 12 predictions correct: against a point alternative θ = 0.75, B₁₀ = 14.416; with prior odds 99:1 for the null, the posterior odds remain 6.87:1 for the null; data favor the alternative, the analysis still favors the null. With a Uniform(0.60, 1) alternative, B₁₀ = 4.497 and posterior odds 22:1 for the null. **Source erratum, marked:** the text announces "the alternate will win" beside PO₀₁ = 6.87, which favors the null; the arithmetic, not the sentence, is right.
 - Prior elicitation protocol: ask the stakeholder for the smallest and the largest credible effect; midpoint becomes the prior mean, (max−mean)/3 the prior SD. Worked case: bounds d = 0.4 and 0.7 give N(0.55, 0.05).
 - School-reform evaluation (MTSS, n = 20 propensity-matched pairs, observed d ≈ 0.6): model-index MCMC in SAS PROC MCMC, 10,010,000 draws, 10,000 burn-in, thinning to 100,000; default prior B₁₀ = 18.7, co-constructed prior B₁₀ = 110.1; frequentist t(19) = 3.56, p = .0021. Kass-Raftery reading: above 3 positive, above 20 strong, above 150 very strong.
-- The paper's argument that Bayesian tests remain valid without the "fiction of randomization" that p values presuppose in non-random samples — usable, with care, wherever sampling was not random.
+- The paper's argument that Bayesian tests remain valid without the "fiction of randomization" that p values presuppose in non-random samples: usable, with care, wherever sampling was not random.
 
 **Decision rule**
 

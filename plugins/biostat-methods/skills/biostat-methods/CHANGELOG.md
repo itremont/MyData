@@ -5,18 +5,26 @@ Semantic versions: MAJOR when a rule, trigger, or output contract changes so tha
 
 ## Open items
 <!-- One dated line per defect, gap, stale citation, or routing extension living outside this skill, appended as found: "- YYYY-MM-DD - what failed or is missing (where it was seen)". Resolve an item by moving its line into the release entry that fixes it. -->
-- 2026-12-13 - 1119 em dashes remain across 28 files (SKILL.md and references/; house rule: none); only bda3-map.md was in scope for 2.3.0 (seen in the 2.3.0 audit)
-- 2026-12-13 - The GitHub plugin edition (itremont/MyData, plugins/biostat-methods, plugin.json 2.1.0) is now behind 2.2.0 and still numbers the Bayes-across-disciplines corpus 300-343. Per Ivo's decision of 13 Dec 2026 edits happen only in skills/src; refresh the public edition by exporting from src (choose the public subset; keep or translate the 1300 numbering) rather than editing Git, and never upload the Git zip to claude.ai
-- 2026-10-24 - 2026-10-24 - auto-trigger on claude.ai unreliable (3 live rounds, no load); loads every time when named in the prompt. Operating rule: name the skill for must-follow work
-- 2026-10-24 - 2026-10-24 - live claude.ai trigger miss persists after description rewrite (fresh chats, skill enabled); cause outside SKILL.md text
-- 2026-10-18 - tests/acceptance.md not rerun against the 1.3.0 release of 2026-10-18 (Bernardo distillation session); run at next governed audit
-- 2026-10-18 - routing entries bernardo-reference-analysis.md (owner redo-bayes) and bernardo-foundations-exposition.md (owner bayes-plain-language) added 2026-10-18 (LIBRARY-INDEX.md, ROUTING-DETAIL.md); named, not bundled; fold pointers into robert-bayesian-choice.md and bayes-foundations-and-critiques.md at next rebuild
+
+## [2.4.0] - 2026-12-13
+- Fixed: converted 1,106 em dashes across SKILL.md and 27 reference files (colons, semicolons, commas, parentheses; empty table cells read "none"). Kept 13 by design: six inside published article titles in citations-ama.md and seven inside verbatim source quotations.
+- Added: routing rows for bernardo-reference-analysis (redo-bayes) and bernardo-foundations-exposition (bayes-plain-language); Bernardo cross-link sections in references/robert-bayesian-choice.md and references/bayes-foundations-and-critiques.md.
+- Changed: operating rule 9 states the count (fourteen namespaces) in one sentence and requires the full list when asked whether two numerals share a list. tests/acceptance.md row 8 updated from "ten" to "fourteen".
+- Acceptance: 8/8 PASS on 2.4.0, 2026-12-13, blind runs on SKILL.md only with a separate grader; row 8 passed on its third run after the rule 9 change.
+- Mitigated (outside the skill): claude.ai auto-load misses. CLAUDE.md now routes every statistics or study-design question to load biostat-methods by name. The two duplicate 2026-10-24 lines are merged here; live auto-load itself is platform behavior and stays unverified.
+- Resolved open items:
+  - 2026-12-13 - 1119 em dashes remain across 28 files (SKILL.md and references/; house rule: none); only bda3-map.md was in scope for 2.3.0 (seen in the 2.3.0 audit)
+  - 2026-10-24 - 2026-10-24 - auto-trigger on claude.ai unreliable (3 live rounds, no load); loads every time when named in the prompt. Operating rule: name the skill for must-follow work
+  - 2026-10-24 - 2026-10-24 - live claude.ai trigger miss persists after description rewrite (fresh chats, skill enabled); cause outside SKILL.md text
+  - 2026-10-18 - tests/acceptance.md not rerun against the 1.3.0 release of 2026-10-18 (Bernardo distillation session); run at next governed audit
+  - 2026-10-18 - routing entries bernardo-reference-analysis.md (owner redo-bayes) and bernardo-foundations-exposition.md (owner bayes-plain-language) added 2026-10-18 (LIBRARY-INDEX.md, ROUTING-DETAIL.md); named, not bundled; fold pointers into robert-bayesian-choice.md and bayes-foundations-and-critiques.md at next rebuild
 
 ## [2.3.0] - 2026-12-13
 - Added: bundled `references/kruschke-nhst-and-ppc.md` and `references/goligher-2024-bayesian-clinical-research.md` (this skill owns both; masters in ABOUT ME/references/), with routing rows.
 - Added: routing rows for jeffreys-1946-invariant-prior (redo-bayes), bayes-1763-essay-barnard-1958 (bayes-plain-language; not yet bundled in its owner), bayesian-survival-methods-trio and bartos-2022-informed-bayesian-survival (redo-bayes), and ama-manual-of-style-rules (protocol-writer).
 - Fixed: removed all 30 em dashes from references/bda3-map.md (house rule), replaced by colons, commas, semicolons, or parentheses; table cells now read "none".
 - Resolved open items:
+  - 2026-12-13 - The GitHub plugin edition (itremont/MyData, plugins/biostat-methods, plugin.json 2.1.0) is now behind 2.2.0 and still numbers the Bayes-across-disciplines corpus 300-343. Per Ivo's decision of 13 Dec 2026 edits happen only in skills/src; refresh the public edition by exporting from src (choose the public subset; keep or translate the 1300 numbering) rather than editing Git, and never upload the Git zip to claude.ai (resolved: full 2.3.0 with 1300 numbering merged to itremont/MyData master, PR #2, commit 481562f)
   - 2026-12-06 - routing entries added December 6, 2026 (LIBRARY-INDEX.md, ROUTING-DETAIL.md) for jeffreys-1946-invariant-prior.md, bayes-1763-essay-barnard-1958.md, kruschke-nhst-and-ppc.md, bayesian-survival-methods-trio.md, bartos-2022-informed-bayesian-survival.md, goligher-2024-bayesian-clinical-research.md as routed; fold in at next rebuild
   - 2026-11-29 - references/bda3-map.md carries 39 em dashes from the August 8, 2026 entries (house rule: none); fix at next governed audit (seen November 29, 2026)
   - 2026-10-26 - routing entry ama-manual-of-style-rules.md added October 26, 2026 (CLAUDE.md, ROUTING-DETAIL.md; owner protocol-writer); fold in at next rebuild; JAMA reporting layer (no LOCF, no baseline P values in randomized arms, banned nontechnical terms, multivariable vs multivariate)
