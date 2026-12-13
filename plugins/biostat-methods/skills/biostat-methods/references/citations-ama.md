@@ -188,9 +188,9 @@ Numbers run in order of first appearance across the four modules, read in the or
 
 212. Morey RD, Romeijn JW, Rouder JN. The philosophy of Bayes factors and the quantification of statistical evidence. **PREPRINT as supplied.** A version was published in *J Math Psychol*. Verify volume, year, and pages against the published record before citing.
 
-213. Ramos-Vera CA, Ogundokun RO. The use of the Bayes factor for statistical inference. Letter to the editor. *J Hum Sport Exerc*. **Year, volume, and pages not established from the supplied PDF; not independently verified.**
+213. Ramos-Vera CA, Ogundokun RO. The use of the Bayes factor for statistical inference. Letter to the editor. *J Hum Sport Exerc*. 2021. **Authors, title, journal and year confirmed independently (Consensus; affiliations Universidad César Vallejo and Landmark University). Volume, issue, pages and DOI still not established: the journal is not indexed in PubMed and the Crossref API is unreachable from this environment.**
 
-214. Jamil T, Marsman M, Ly A, Morey RD, Wagenmakers EJ. What are the odds? Modern relevance and Bayes factor solutions for MacAlister's problem from the 1881 Educational Times. **Publication venue and year not established from the supplied PDF; not independently verified.**
+214. Jamil T, Marsman M, Ly A, Morey RD, Wagenmakers EJ. What are the odds? Modern relevance and Bayes factor solutions for MacAlister's problem from the 1881 Educational Times. *Educ Psychol Meas*. 2017;77(5):819-830. doi:10.1177/0013164416667980. PMID: 29795933. PMCID: PMC5965633. **Confirmed independently against PubMed.**
 
 215. Ly A. *Bayes Factors for Research Workers* [dissertation]. Amsterdam: University of Amsterdam; 2018. **Thesis; carries no citation stub under this skill's provenance grading.**
 
@@ -204,11 +204,11 @@ Numbers run in order of first appearance across the four modules, read in the or
 
 220. Gronau QF, Raj KN A, Wagenmakers EJ. Informed Bayesian inference for the A/B test. *J Stat Softw*. 2021;100(17). doi:10.18637/jss.v100.i17. **Not indexed in PubMed; verified against publisher DOI metadata.**
 
-221. van den Bergh D, Haaf JM, Ly A, Rouder JN, Wagenmakers EJ. A cautionary note on estimating effect size. **Publication status, venue, and year not established from the supplied PDF; not independently verified.**
+221. van den Bergh D, Haaf JM, Ly A, Rouder JN, Wagenmakers EJ. A cautionary note on estimating effect size. *Adv Methods Pract Psychol Sci*. 2021. doi:10.1177/2515245921992035. **Authors, author order, title, journal, year and DOI confirmed independently (Consensus full text; affiliations University of Amsterdam, Centrum Wiskunde & Informatica, University of California Irvine). Published, not a preprint. Volume, issue and pages still not established: not indexed in PubMed and the Crossref API is unreachable from this environment.**
 
-222. Etz A, Gronau QF, Dablander F, Edelsbrunner PA, Baribault B. How to become a Bayesian in eight easy steps: an annotated reading list. **Publication venue and year not established from the supplied PDF; not independently verified.**
+222. Etz A, Gronau QF, Dablander F, Edelsbrunner PA, Baribault B. How to become a Bayesian in eight easy steps: an annotated reading list. *Psychon Bull Rev*. 2018;25(1):219-234. doi:10.3758/s13423-017-1317-5. PMID: 28660424. **Confirmed independently against PubMed.** *(Published online 28 June 2017; issue dated February 2018.)*
 
-223. Sarafoglou A, van der Heijden A, Draws T, Cornelisse J, Wagenmakers EJ, Marsman M. Combine statistical thinking with open scientific practice: a protocol of a Bayesian research project. **Publication venue and year not established from the supplied PDF; not independently verified.**
+223. Sarafoglou A, van der Heijden A, Draws T, Cornelisse J, Wagenmakers EJ, Marsman M. Combine statistical thinking with open scientific practice: a protocol of a Bayesian research project. *Psychol Learn Teach*. 2022;21(2):138-150. doi:10.1177/14757257221077307. **Confirmed independently, including the six-author list and the pagination, from the published article's own first page (Consensus full text). Not indexed in PubMed.** *(An earlier OSF preprint of the same title exists at doi:10.17605/osf.io/zfhbc; cite the 2022 journal version.)*
 
 224. Spanos A. An introduction to Bayesian inference. PHIL 6334 Probability/Statistics lecture notes 6. Spring 2019. **Unpublished course notes; carries no citation stub under this skill's provenance grading and must not be cited as peer-reviewed.**
 
@@ -258,7 +258,7 @@ Numbers run in order of first appearance across the four modules, read in the or
 
 247. van de Schoot R, Mulder J, Hoijtink H, van Aken MAG, Dubas JS, de Castro BO, Meeus W, Romeijn JW. An introduction to Bayesian model selection for evaluating informative hypotheses. *Eur J Dev Psychol*. 2011;8(6):713-729. doi:10.1080/17405629.2011.621799. **Not indexed in PubMed; verified against publisher DOI metadata.**
 
-248. Dienes Z, Kurz A, Bernhaupt R, Perner J. Application of implicit knowledge: deterministic or probabilistic? **Publication venue and year not established from the supplied PDF; not independently verified.**
+248. Dienes Z, Kurz A, Bernhaupt R, Perner J. Application of implicit knowledge: deterministic or probabilistic? *Psychologica Belgica*. 1997. doi:10.5334/pb.910. **Authors, author order, title, journal, year and DOI confirmed independently (Consensus full text; affiliations University of Sussex and University of Salzburg). Volume, issue and pages still not established: not indexed in PubMed and the Crossref API is unreachable from this environment.**
 
 249. Wagenmakers EJ, Ly A. History and nature of the Jeffreys-Lindley paradox. arXiv:2111.10191 [stat.ME]. November 19, 2021. Published as: *Arch Hist Exact Sci*. 2022. doi:10.1007/s00407-022-00298-3. **The supplied PDF is the arXiv preprint. The published title, journal, and DOI were verified from the publisher's related-content metadata; volume, issue, and pages were not established and must be checked before citing.**
 
@@ -270,15 +270,15 @@ Numbers run in order of first appearance across the four modules, read in the or
 
 253. Vogelgesang J, Scharkow M. Bayesian statistics. In: *The International Encyclopedia of Communication Research Methods*. doi:10.1002/9781118901731.iecrm0013. **Year and page range not established from the supplied PDF.**
 
-254. Killeen PR. The problem with Bayes. Commentary. *Psychol Sci*. **Year, volume, and pages not established from the supplied PDF; not independently verified.**
+254. Killeen PR. The problem with Bayes. Commentary. *Psychol Sci*. 2006. doi:10.1111/j.1467-9280.2006.01758.x. **Author, title, journal, year and DOI confirmed independently (Consensus; affiliation Arizona State University; July 2006, so volume 17). It is a commentary on Wagenmakers and Grünwald in the same issue. Volume, issue and pages still not established: the article is not in PubMed and the Crossref API is unreachable from this environment.**
 
-255. Wang P. The limitation of Bayesianism. Department of Computer and Information Sciences, Temple University. **Publication venue and year not established from the supplied PDF; not independently verified.**
+255. Wang P. The limitation of Bayesianism. *Artif Intell*. 2004;158(1):97-106. doi:10.1016/j.artint.2003.09.003. **Author, title, journal, year and DOI confirmed independently (Consensus; affiliation Temple University). The volume, issue and pages are taken from Wang's own reference list in his 2019 *J Artif Gen Intell* paper, which cites this article as "Artificial Intelligence 158(1):97-106"; a self-citation in a published paper, not a Crossref record, so treat the pagination as corroborated rather than confirmed. Not indexed in PubMed.** *(The supplied PDF was an author's or preprint copy carrying only the departmental affiliation.)*
 
 256. Vallverdú J. The false dilemma: Bayesian vs. frequentist. arXiv:0804.0486 [math.ST]. April 3, 2008. **PREPRINT. Two byte-different but textually identical copies were supplied; they are one document.**
 
-257. Easwaran K. Dr. Truthlove, or how I learned to stop worrying and love Bayesian probabilities. March 1, 2013. **Publication venue not established from the supplied PDF; not independently verified.**
+257. Easwaran K. Dr. Truthlove, or: How I learned to stop worrying and love Bayesian probabilities. *Noûs*. 2016. doi:10.1111/nous.12099. **Author, title, journal and DOI confirmed independently (Consensus; affiliation Texas A&M University; first published online 20 June 2015). The supplied PDF was a March 1, 2013 manuscript version, which is why the date differed. Volume, issue and pages still not established: not indexed in PubMed and the Crossref API is unreachable from this environment. Cite the published version, not the 2013 manuscript.**
 
-258. Piaser G. Bayesianism: explanations from Asterix, Tintin, and Captain Haddock. IPAG Business School, Paris. November 28, 2024. **Publication venue not established from the supplied PDF; not independently verified.**
+258. Piaser G. Bayesianism: explanations from Asterix, Tintin, and Captain Haddock. IPAG Business School, Paris. November 28, 2024. **Publication venue not established and NOT INDEPENDENTLY VERIFIED. A dedicated search on 13 December 2026 (Consensus, PubMed) returned nothing matching the author, title or subject; the only hits were unrelated linguistics papers on the same comic series. Treat this as an unpublished working paper or teaching note and cite it, if at all, as a working paper of that date with the institutional affiliation, never as a journal article. It is the one remaining item in the 200-series whose bibliographic details resisted every check available here.**
 
 259. Faris WG. Review of: Jaynes ET. *Probability Theory: The Logic of Science*. Bretthorst GL, ed. Cambridge: Cambridge University Press; 2004. xxix + 727 pp. ISBN 0-521-59271-2. Book review. *Notices Am Math Soc*. **This is a review, not the book. Do not cite as Jaynes.**
 
