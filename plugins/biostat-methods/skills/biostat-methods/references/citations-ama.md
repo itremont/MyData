@@ -137,7 +137,7 @@ These appear as citations within the primary sources and are reproduced as the o
 - McGill R, Tukey JW, Larsen WA. Variations of box plots. *Am Stat*. 1978;32(1):12-16. *(Cited in reference 1 for the notch formula; not independently verified.)*
 - Ramsey PH. Exact type 1 error rates for robustness of Student's t test with unequal variances. *J Educ Stat*. 1980;5(4):337-349. *(Cited in reference 2; not independently verified.)*
 - Luria SE, Delbrück M. Mutations of bacteria from virus sensitivity to virus resistance. *Genetics*. 1943;28(6):491-511. *(Cited in reference 11; not independently verified.)*
-- Kass RE, Raftery AE. Bayes factors. *J Am Stat Assoc*. 1995;90(430):773-795. *(Cited in reference 10 for interpreting Bayes factor magnitude; not independently verified.)*
+- Kass RE, Raftery AE. Bayes factors. *J Am Stat Assoc*. 1995;90(430):773-795. doi:10.1080/01621459.1995.10476572 *(Cited in reference 10 for interpreting Bayes factor magnitude. Author list, title, journal, year and DOI since confirmed against an academic index; volume, issue and pagination still not independently verified. The paper reviews Bayes factor applications in genetics, sports, ecology, sociology and psychology, and is therefore also the earliest cross-disciplinary anchor available to this skill.)*
 - Grambsch PM, Therneau TM. Proportional hazards tests and diagnostics based on weighted residuals. *Biometrika*. 1994;81(3):515-526. *(Cited in reference 24; not independently verified.)*
 - Rosenbaum PR, Rubin DB. The central role of the propensity score in observational studies for causal effects. *Biometrika*. 1983;70(1):41-55. *(Cited in reference 29; not independently verified.)*
 - King G, Nielsen R. Why propensity scores should not be used for matching. *Polit Anal*. 2019;27(4):435-454. *(Cited in reference 29; not independently verified.)*
@@ -318,6 +318,120 @@ Recorded so the holding is documented. **Nothing in this section may be cited as
 
 ---
 
+## Incorporated sources, 300-series: Bayesian methods outside psychological methods
+
+References 300-340, the corpus of `references/bayes-across-disciplines.md`. **This is the fourth numbering namespace in this skill**, opened deliberately rather than extended from the 200-series, so that nothing here can be mistaken for recovery of the lost 200-series numbering. See operating rule 9.
+
+**Verification status for this whole block, stated once.** Author list, title, journal, year and DOI were confirmed against an academic index (Consensus, drawing on Semantic Scholar, OpenAlex and PubMed) or, where marked, against PubMed directly. **Volume, issue and page ranges were not independently confirmed except where an item states otherwise**, because the Crossref API is not reachable from this environment; the DOI is the authoritative identifier for every item in this block. Every entry was written from the abstract, with open-access full-text excerpts where the index served them, and none from a full reading: all forty-one are `[abstract-level]` and none may be cited for a number until read. Provenance grade under operating rule 8: bibliography verified, content abstract-level.
+
+### Objective-Bayes school
+
+300. Berger JO. The case for objective Bayesian analysis. *Bayesian Analysis*. 2006. doi:10.1214/06-ba115
+
+301. Berger JO, Bernardo JM, Sun D. The formal definition of reference priors. *Ann Stat*. 2009. doi:10.1214/07-aos587
+
+302. Bernardo JM. Reference analysis. In: *Handbook of Statistics*. Vol 25. 2005. doi:10.1016/s0169-7161(05)25002-2
+
+303. Consonni G, Fouskakis D, Liseo B, Ntzoufras I. Prior distributions for objective Bayesian analysis. *Bayesian Analysis*. 2018. doi:10.1214/18-ba1103
+
+304. Kass RE, Wasserman L. The selection of prior distributions by formal rules. *J Am Stat Assoc*. 1996. doi:10.1080/01621459.1996.10477003
+
+305. Gelman A, Simpson D, Betancourt M. The prior can often only be understood in the context of the likelihood. *Entropy*. 2017. doi:10.3390/e19100555
+
+### Frequentist and error-statistical reply
+
+306. Mayo DG. Error statistics, Bayes-factor tests and the fallacy of non-exhaustive alternatives. OSF Preprints. June 25, 2024. doi:10.31219/osf.io/tmgqd. **Preprint, not peer reviewed. Check for a published version before citing.**
+
+307. van Dongen NNN, Sprenger J, Wagenmakers EJ. A Bayesian perspective on severity: risky predictions and specific hypotheses. *Psychon Bull Rev*. 2022. doi:10.3758/s13423-022-02069-1
+
+308. Murtaugh PA. In defense of P values. *Ecology*. 2014. doi:10.1890/13-0590.1
+
+309. Schnuerch M, Heck DW, Erdfelder E. Waldian t tests: sequential Bayesian t tests with controlled error probabilities. *Psychol Methods*. 2024. doi:10.1037/met0000492
+
+310. De Santis F, Gubbiotti S, Mariani F. Operating characteristics of Bayes factors. *J R Stat Soc Ser A*. 2026. doi:10.1093/jrsssa/qnag044
+
+311. Stern HS. A test by any other name: P values, Bayes factors, and statistical inference. *Multivariate Behav Res*. 2016. doi:10.1080/00273171.2015.1099032
+
+### Sociology
+
+312. Raftery AE. Bayesian model selection in social research. *Sociol Methodol*. 1995. doi:10.2307/271063
+
+313. Gelman A, Rubin DB. Avoiding model selection in Bayesian social research. *Sociol Methodol*. 1995. doi:10.2307/271064
+
+314. Raftery AE. Rejoinder: model selection is unavoidable in social research. *Sociol Methodol*. 1995. doi:10.2307/271066
+
+315. Lynch SM, Bartlett BJ. Bayesian statistics in sociology: past, present, and future. *Annu Rev Sociol*. 2019. doi:10.1146/annurev-soc-073018-022457
+
+### Political science
+
+316. Gill J. The insignificance of null hypothesis significance testing. *Polit Res Q*. 1999. doi:10.1177/106591299905200309
+
+317. Gill J. Bayesian methods in political science: introduction to the virtual issue. *Polit Anal*. 2012. doi:10.1017/s1047198700014273
+
+318. Shikano S. Hypothesis testing in the Bayesian framework. *Swiss Polit Sci Rev*. 2019. doi:10.1111/spsr.12375
+
+### Economics and econometrics
+
+319. Steel MFJ. Model averaging and its use in economics. *J Econ Lit*. 2020. doi:10.1257/jel.20191385
+
+320. Martin GM, Frazier DT, Maneesoonthorn W, et al. Bayesian forecasting in economics and finance: a modern review. *Int J Forecast*. 2023. doi:10.1016/j.ijforecast.2023.05.002. **Nine authors; the index returned the first two by name. Complete the author list from the published paper before citing.**
+
+321. An S, Schorfheide F. Bayesian analysis of DSGE models. *Econom Rev*. 2007. doi:10.1080/07474930701220071
+
+### Ecology and wildlife biology
+
+322. Hooten MB, Hobbs NT. A guide to Bayesian model selection for ecologists. *Ecol Monogr*. 2015. doi:10.1890/14-0661.1. **Pagination 85:3-28 appears in the reference list of a citing article; not confirmed against the publisher's record.**
+
+323. Johnson DH. The insignificance of statistical significance testing. *J Wildl Manage*. 1999;63(3):763-772. doi:10.2307/3802789. **Volume, issue and pages confirmed from the article's own running head in the indexed full text.**
+
+324. Aho K, Derryberry DR, Peterson TS. Model selection for ecologists: the worldviews of AIC and BIC. *Ecology*. 2014. doi:10.1890/13-1452.1
+
+### Epidemiology
+
+**References 325-328 are the best-documented items in this block: all four verified against PubMed with PubMed identifier, DOI, volume, issue and pages.**
+
+325. Greenland S. Bayesian perspectives for epidemiological research: I. Foundations and basic methods. *Int J Epidemiol*. 2006;35(3):765-775. doi:10.1093/ije/dyi312. PMID 16446352.
+
+326. Greenland S. Bayesian perspectives for epidemiological research. II. Regression analysis. *Int J Epidemiol*. 2007;36(1):195-202. doi:10.1093/ije/dyl289. PMID 17329317.
+
+327. Greenland S. Bayesian perspectives for epidemiologic research: III. Bias analysis via missing-data methods. *Int J Epidemiol*. 2009;38(6):1662-1673. doi:10.1093/ije/dyp278. PMID 19744933. **A correction was published: *Int J Epidemiol*. 2010;39(4):1116. Check it before quoting any number from this paper.**
+
+328. Greenland S. Bayesian interpretation and analysis of research results. *Semin Hematol*. 2008;45(3):141-149. doi:10.1053/j.seminhematol.2008.04.004. PMID 18582620.
+
+### Law and forensic science
+
+329. Fenton N, Neil M, Berger D. Bayes and the law. *Annu Rev Stat Appl*. 2016;3:51-77. doi:10.1146/annurev-statistics-041715-033428. PMID 27398389. PMCID PMC4934658. **Verified against PubMed.**
+
+330. Aitken CGG, Taroni F, Bozza S. The role of the Bayes factor in the evaluation of evidence. *Annu Rev Stat Appl*. 2024. doi:10.1146/annurev-statistics-040522-101020
+
+331. Lund SP, Iyer HK. Likelihood ratio as weight of forensic evidence: a closer look. *J Res Natl Inst Stand Technol*. 2017. doi:10.6028/jres.122.027
+
+332. Ommen DM, Saunders CP. A problem in forensic science highlighting the differences between the Bayes factor and likelihood ratio. *Stat Sci*. 2021. doi:10.1214/20-sts805
+
+333. Taroni F, Garbolino P, Biedermann A, Aitken CGG, Bozza S. The Bayes' factor: the coherent measure for hypothesis confirmation. *Law Probab Risk*. 2021. doi:10.1093/lpr/mgab007
+
+### Cross-field statistics
+
+334. Spiegelhalter DJ, Best NG, Carlin BP, van der Linde A. Bayesian measures of model complexity and fit. *J R Stat Soc Series B Stat Methodol*. 2002. doi:10.1111/1467-9868.00353
+
+335. McShane BB, Gal D, Gelman A, Robert C, Tackett JL. Abandon statistical significance. *Am Stat*. 2019. doi:10.1080/00031305.2018.1527253
+
+336. Wasserstein RL, Lazar NA. The ASA statement on p-values: context, process, and purpose. *Am Stat*. 2016. doi:10.1080/00031305.2016.1154108. **The index renders the first author as "Ron Wasserstein"; the published byline is Ronald L. Wasserstein. Confirm the initial against the paper.**
+
+337. Wasserstein RL, Schirm AL, Lazar NA. Moving to a world beyond "p < 0.05". *Am Stat*. 2019. doi:10.1080/00031305.2019.1583913. **An editorial introducing a special issue, not an association position statement. Do not cite in place of reference 336.**
+
+### Within-psychology counterweight, a different research group
+
+338. Tendeiro JN, Kiers HAL. A review of issues about null hypothesis Bayesian testing. *Psychol Methods*. 2019. doi:10.1037/met0000221
+
+339. van Ravenzwaaij D, Wagenmakers EJ. Advantages masquerading as "issues" in Bayesian hypothesis testing: a commentary on Tendeiro and Kiers (2019). *Psychol Methods*. 2022. doi:10.1037/met0000415
+
+340. Tendeiro JN, Kiers HAL, Hoekstra R, Wong TK, Morey RD. Diagnosing the misuse of the Bayes factor in applied research. *Adv Methods Pract Psychol Sci*. 2024. doi:10.1177/25152459231213371. **The index returned the first two authors by name and "3 others"; the remaining three are taken from the article's own text as indexed. Confirm the full author list before citing.**
+
+---
+
 ## Verification note
 
 PubMed identifiers, volume, issue, page ranges, and DOIs for references 1-59 were retrieved from PubMed except where marked. References 3, 33, and 42 return no PubMed record; their bibliographic details were confirmed against the publisher's own document metadata. Do not present any citation from the "secondary sources" section as verified without first resolving it. Part 5 of `adaptive-bayesian-trials.md` carries its own verification status per item, including items explicitly marked UNVERIFIED — check those before citing.
+
+The 300-series (references 300-340) carries a different and weaker grade, stated at the head of its own block: bibliography confirmed against an academic index or PubMed, content read at abstract level only, and volume, issue and pagination **not** independently confirmed except where an item says so. Five items there are PubMed-verified in full (325-328, 329) and two carry pagination from a named secondary attestation (322, 323). For every other item in the 300-series the DOI is the only identifier this skill stands behind. **No number may be quoted from a 300-series entry.** Three items flag an incomplete author list recovered from the index (320, 337, 340); one is a preprint (306).
