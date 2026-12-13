@@ -151,6 +151,32 @@ The paradox that separates the two frameworks, the interval estimate that does n
 
 **Provenance warning.** Only chapter 1 and the table of contents of this book were available, as a scanned image recovered by optical character recognition. Nothing beyond the framing above should be attributed to this source, and page numbers, edition details, and any formula must be checked against a physical or licensed electronic copy before citation. Optical character recognition introduces errors in mathematical notation, and several parameter subscripts in the recovered text are visibly corrupted.
 
+## The pragmatists' verdict: prediction over testing
+
+**Citation stub:** ⁷⁰⁰ Martin OA, Kumar R, Lao J | *Bayesian Modeling and Computation in Python* | Chapman & Hall/CRC; 2021 | ISBN 978-0-367-89436-8 | full entries and provenance in `references/bmcp-modeling-computation.md` (700-series).
+
+**One-line claim:** A third school, beside the Bayes-factor program and its frequentist critics, holds that model evaluation should run through out-of-sample prediction (cross-validation, WAIC) rather than marginal likelihoods, because the marginal likelihood is prior-averaged and acutely sensitive to prior choices the posterior itself forgets.
+
+**Core mechanics**
+
+- The structural statement: the marginal likelihood is the prior-averaged likelihood, WAIC and leave-one-out cross-validation are posterior-averaged, and "Bayes factors are focused on identifying the best model (and the prior is part of the model) while WAIC and LOO are focused on which (fitted) model and parameter will give the best predictions."⁷⁰⁰
+- The worked sensitivity number: a conjugate Normal-Normal model with one observation has log marginal likelihood −1.2655; prior scale 1 to 2.5 shrinks the marginal likelihood about 2-fold and scale 10 about 7-fold, while the posterior barely moves.⁷⁰⁰
+- The computational charge: the harmonic mean estimator of the marginal likelihood can have infinite variance and fails on a one-dimensional conjugate model, so the cheap route to a Bayes factor is unreliable by construction.⁷⁰⁰
+- The verdict and the scale skepticism, verbatim: "we think WAIC, and especially LOO, has more practical value," and, on Jeffreys-type verbal grades, "We do not like these rules of thumb."⁷⁰⁰
+- Position map across this skill's primary sources: Kass and Raftery³²⁰ ground the Bayes factor program; the 200-series advocates it with reporting standards²⁰⁰; BDA3 chapter 7 argues against Bayes factors for continuous parameters³¹³; Robert defends the decision-theoretic apparatus while criticizing default-prior testing³¹⁷; McElreath counsels retaining all models and distrusting selection³¹⁸; Martin, Kumar and Lao take the predictive side with the computation-level arguments above.⁷⁰⁰
+
+**Decision rule**
+
+- When a dispute turns on model choice, report both a prediction-based comparison (LOO with its diagnostics) and, where a genuine point hypothesis is at issue, a Bayes factor with its prior robustness curve, and say when they disagree and why.
+- When an opposing analysis leans entirely on one school, cite the other from primary sources; neither position is eccentric, and the disagreement itself is the honest finding.
+
+**Failure modes**
+
+- Treating LOO-based and Bayes-factor-based conclusions as interchangeable; they answer different questions and can rank models differently by design.
+- Dismissing a Bayes factor solely because prediction-based tools exist, or vice versa; the choice must be argued from the question (testing a hypothesis against predicting new data), not from habit.
+
+---
+
 ---
 
 ## Compact entries: the critics

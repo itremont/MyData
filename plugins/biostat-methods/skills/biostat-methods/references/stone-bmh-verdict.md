@@ -1,0 +1,19 @@
+# Stone's *Bayes' Rule* and *Bayesian Methods for Hackers*: verdict and salvage
+
+Two sources assessed against the existing Bayes cluster and against Kruschke⁵⁰⁰ on 9 August 2026. Both are held; almost everything in them is already in the skill at equal or greater rigor. This file records what little is retained and why the rest was declined, so the assessment is not repeated.
+
+## Stone, *Bayes' Rule: A Tutorial Introduction to Bayesian Analysis* ⁵⁰⁴ — declined
+
+- **Holding:** chapter 1 only (52 pp of the front matter and first chapter; the full book was not supplied). Sebtel Press, 2013, ISBN 978-0-9563728-4-0, from the title verso of the held PDF.
+- Chapter 1 works four examples (disease diagnosis from a symptom, a misheard-word prior, coin bias, crater-vs-mound lighting) to one point: likelihood alone misleads because p(symptom|disease) ≠ p(disease|symptom); Bayes' rule is inverse probability.
+- **Everything here is already held**: the inverted-conditional error and diagnostic reasoning from a positive test are in `bayesian-inference.md` and `diagnostics-and-classifiers.md` with clinical numbers; the forward/inverse probability frame is in `bayesian-inference.md`.
+- Retained use: a lay-audience primer to recommend, and its crater illustration (perception assumes light-from-above as a prior) as a teaching analogy that Bayes operates preconsciously. Nothing else is citable from one chapter.
+
+## Davidson-Pilon, *Bayesian Methods for Hackers* ⁵⁰⁵ — declined as a source of entries, retained as the Python toolchain map
+
+- **Holding:** full book (252 pp), Addison-Wesley 2015 (copyright 2016), ISBN 978-0-13-390283-9. Written for PyMC2; the API is obsolete (current PyMC ≥ 5), but model structure translates directly, so it serves the stats-toolchain goal as the PyMC counterpart of `albert-books-map.md` for R/JAGS. Skimmed, not read in full; open the book before quoting anything below.
+- Declined because duplicated: text-message switchpoint and posterior predictive checking (BDA3 ch 6 read-in, `bda3-map.md`); MCMC convergence and autocorrelation (Kruschke ch 7 entry, with better thresholds); law of large numbers and small-sample extremes (funnel-plot apparatus in `art-of-statistics-map.md`, shrinkage in `hierarchical-and-genomic.md`); loss-function decisions (`bayes-foundations-and-critiques.md` and `robert-bayesian-choice.md`); priors, elicitation, Jeffreys priors (`bayesian-priors-and-elicitation.md`, `robert-bayesian-choice.md`); Bayesian A/B testing of two proportions (`bayesian-tests-and-models.md`); multi-armed bandits (response-adaptive machinery in `adaptive-bayesian-trials.md`).
+- **Salvage 1 — rank by the posterior lower bound (ch 4).** To order items with unequal n (star ratings, complication rates, per-surgeon outcomes), sort by the 5th percentile of each item's posterior on the underlying rate, not by the raw mean or ratio: 1 upvote/1 vote (ratio 1.0) must not outrank 999/1000. The lower bound penalizes small n automatically and is the one-line Bayesian answer to league-table ranking; pairs with the funnel-plot entry.
+- **Salvage 2 — separation plot for binary-outcome models (ch 2).** Sort cases by predicted probability, plot events as bars: a calibrated discriminating model stacks events at the high end. Compact posterior-predictive display for logistic models (attributed therein to Greenhill, Ward and Sacks 2011; verify that record before citing it).
+- **Salvage 3 — the Challenger logistic reanalysis (ch 2).** O-ring failure vs temperature, posterior probability of defect at 31 °F ≈ 1: a clean teaching case that extrapolating a decision outside observed data (coldest launch 53 °F) was the killing assumption, plus an honest demonstration that the model form (logistic, priors) was chosen, not given, and must survive a posterior predictive check.
+- The book's own caution worth keeping: with small n, "the posterior is mostly prior" — plot both, every time.

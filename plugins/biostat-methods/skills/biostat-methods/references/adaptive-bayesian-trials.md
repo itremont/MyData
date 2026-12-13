@@ -12,6 +12,8 @@ Three sources, unequal in weight.
 
 **Everything else:** any claim I introduce that appears in none of the three files is tagged `[not from the source files — verify before citing]`. Part 3 and Part 4 contain most of those tags, by design.
 
+**Regulatory, added 8 August 2026:** the January 2026 FDA draft Bayesian guidance was read in full from the agency PDF and is the sole source for the full entry in section C of Part 5. It is a draft; nothing in it is binding.
+
 This module is built to be extended. The protocol for adding sources is at the bottom, along with the specific literatures it is currently missing.
 
 ---
@@ -512,6 +514,7 @@ Read this section as an open dispute. The empirical work settles less than eithe
 
 ## Master protocols to study multiple therapies, multiple diseases, or both
 **Citation stub:** Woodcock J, LaVange LM | N Engl J Med | 2017;377(1):62-70 | doi:10.1056/NEJMra1510062 | PMID 28679092
+**Superseded (12 October 2026):** this abstract-level entry is kept for the vocabulary only; the full-text distillation, with the FDA authors' nonconcurrent-controls hook and marketplace-change cases, is `references/platform-trial-operations.md` in this skill. Quote from there.
 **One-line claim:** The FDA-authored review that fixed the vocabulary of umbrella, basket and platform.
 **Core mechanics**
 - Authored from FDA's Center for Drug Evaluation and Research. Confirmed from the affiliation field.
@@ -539,6 +542,7 @@ Read this section as an open dispute. The empirical work settles less than eithe
 
 ## Efficiencies of platform clinical trials: a vision of the future
 **Citation stub:** Saville BR, Berry SM | Clin Trials | 2016;13(3):358-366 | doi:10.1177/1740774515626362 | PMID 26908536
+**Superseded (12 October 2026):** this abstract-level entry is kept for the one-line claim only; the simulation numbers in full (serial two-arm 1,966 patients and 12 years at 0.78 success against an open adaptive platform at 769 and 3.8 years at 0.85), the Bayesian Time Machine, and the eight-item platform-protocol checklist are in `references/platform-trial-operations.md` in this skill. Quote from there.
 **One-line claim:** Simulation evidence that a platform beats serial two-arm trials on patients, failures, time and success probability at once.
 **Core mechanics**
 - Defines a platform trial as "a clinical trial with a single master protocol in which multiple treatments are evaluated simultaneously." `[abstract-level — verify against full text before citing]`
@@ -1110,7 +1114,7 @@ Every item in this section is **Not indexed in PubMed.** Titles, issuing bodies 
 124. US Food and Drug Administration, Center for Devices and Radiological Health, Center for Biologics Evaluation and Research. *Guidance for the Use of Bayesian Statistics in Medical Device Clinical Trials.* Silver Spring, MD: FDA; February 5, 2010. **Not indexed in PubMed.**
 125. US Food and Drug Administration, Oncology Center of Excellence, Center for Drug Evaluation and Research, Center for Biologics Evaluation and Research. *Master Protocols: Efficient Clinical Trial Design Strategies to Expedite Development of Oncology Drugs and Biologics: Guidance for Industry.* Silver Spring, MD: FDA; March 2022. **Not indexed in PubMed.**
 126. US Food and Drug Administration, Center for Drug Evaluation and Research, Center for Biologics Evaluation and Research. *Interacting with the FDA on Complex Innovative Trial Designs for Drugs and Biological Products: Guidance for Industry.* Silver Spring, MD: FDA; December 2020. **Not indexed in PubMed.**
-127. US Food and Drug Administration, Center for Drug Evaluation and Research, Center for Biologics Evaluation and Research. *Use of Bayesian Methodology in Clinical Trials of Drug and Biological Products: Draft Guidance for Industry.* Silver Spring, MD: FDA; January 2026. Docket FDA-2025-D-3217. **Not indexed in PubMed.** *(Draft; not for implementation. Read in full from FDA's own PDF, 25 pages plus a 2-page Guidance Snapshot; see section C.1. The running title inside the body, the Snapshot and the FDA press release read "Clinical Trials of Drugs and Biologics"; the cover page and FDA's guidance database read "Clinical Trials of Drug and Biological Products." One document. Federal Register notice of availability published 12 January 2026; comments due within 60 days.)*
+127. US Food and Drug Administration, Center for Drug Evaluation and Research, Center for Biologics Evaluation and Research. *Use of Bayesian Methodology in Clinical Trials of Drug and Biological Products: Draft Guidance for Industry.* Silver Spring, MD: FDA; January 2026. Docket FDA-2025-D-3217. https://www.fda.gov/media/190505/download. Accessed August 8, 2026. **Not indexed in PubMed.** *(Draft; not for implementation. Read in full from FDA's own PDF, 25 pages plus a 2-page Guidance Snapshot; see section C.1. The running title inside the body, the Snapshot and the FDA press release read "Clinical Trials of Drugs and Biologics"; the cover page and FDA's guidance database read "Clinical Trials of Drug and Biological Products." One document. Federal Register notice of availability published 12 January 2026; comments due within 60 days.)*
 128. European Medicines Agency, Committee for Medicinal Products for Human Use. *Reflection Paper on Methodological Issues in Confirmatory Clinical Trials Planned with an Adaptive Design.* CHMP/EWP/2459/02. London: EMA; 2007. **Not indexed in PubMed.** *(EMA's website lists adoption and legal effective date as 01/10/2007; several secondary sources give 18 October 2007.)* **UNVERIFIED (exact adoption date only) — do not cite the day until confirmed against the PDF.**
 129. International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use. *ICH E20 Adaptive Designs for Clinical Trials.* Draft guideline, Step 2b. Geneva: ICH; 2025. **Not indexed in PubMed.** *(Published for comment by FDA in the US Federal Register, 30 September 2025.)*
 130. Ibrahim JG, Chen MH. Power prior distributions for regression models. *Stat Sci.* 2000;15(1):46-60. **Not indexed in PubMed.** **UNVERIFIED — do not cite until confirmed.** *(Volume, issue and pages are from memory and could not be checked with any tool available here. The method itself is verified via reference 132.)*

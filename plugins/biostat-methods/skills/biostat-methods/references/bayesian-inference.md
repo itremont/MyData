@@ -26,6 +26,18 @@ Four entries. Read the first two before the third and fourth — the network mac
 - A continuous prior cannot test a point null, because any single parameter value carries zero prior and zero posterior mass.¹⁰ Mitigation: pose the question as an interval — a region of practical equivalence — or use a mixture prior with an atom at the null when a point test is genuinely required.
 - The likelihood is shared with the frequentist analysis, so a wrong data-generating model corrupts both.¹⁰ Mitigation: posterior predictive checking.
 
+## The modeling layer above the arithmetic
+
+Added 1 October 2026 from Martin, Kumar and Lao, *Bayesian Modeling and Computation in Python*.⁷⁰⁰ Citations here run in the 700-series (see `citations-ama.md`); the full entries live in `references/bmcp-modeling-computation.md`. The entries below establish the theorem and the direct-probability advantage; these five points are the discipline that keeps an applied analysis honest.
+
+- **A Bayesian analysis is three iterated steps:** design the model from assumptions about how the data could have been generated, condition on the data, and criticize the result against the data and domain knowledge. The criticism step is part of the definition, not a courtesy; an analysis that reports a posterior with no model checking is incomplete by the field's own pedagogy.⁷⁰⁰
+- **The prior is a choice either way.** "if you are not choosing your priors someone else is doing it for you."⁷⁰⁰ Priors sit on a gradient (conjugate, Jeffreys, maximum entropy, weakly informative, informative) and the justification burden scales with informativeness. Informativeness is context-dependent: a Normal(2, 1) meters prior is uninformative for adult human height and highly informative for giraffe height, so "we used the standard prior" is not a defense.⁷⁰⁰
+- **Judge the prior in data space.** Simulate from the prior predictive distribution and ask whether the generated data are possible; a prior that predicts impossible observations is refuted before any data arrive. This is the operational form of the sensitivity mitigations above, and BARG step 1 makes it a reporting requirement.⁵⁰³
+- **The posterior is not the prediction.** Predictions generated from a point estimate, the posterior mean included, are systematically narrower than the posterior predictive distribution, whatever point estimate is used.⁷⁰⁰ Interval claims about future observations must come from the predictive distribution.
+- **Diagnostics gate everything.** When the posterior comes from Markov chain Monte Carlo rather than conjugate arithmetic, the threshold card in `references/bmcp-modeling-computation.md` (effective sample size, R-hat, Monte Carlo standard error, divergences) decides whether its numbers can be trusted at all.⁷⁰⁰˒⁷⁰¹
+
+---
+
 ---
 
 ## Bayes' theorem
