@@ -99,13 +99,28 @@ Note on the title: the cover page and FDA's guidance database read *Clinical Tri
 Biological Products*; the running title in the body, the Snapshot and the FDA press release read
 *Clinical Trials of Drugs and Biologics*. One document. Reference 127 now carries both.
 
+### Closed, 13 December 2026: the missing primary Senn source
+
+Earlier versions of this file recorded that "the frequentist reply to the Bayes factor programme
+is represented in the 300-series by Mayo, van Dongen et al, Murtaugh and others, but not by
+Senn," and that Senn appeared only as a name inside reference 43. Closed. Reference **341**,
+Greenland S, Senn SJ, Rothman KJ, Carlin JB, Poole C, Goodman SN, Altman DG, *Statistical tests,
+P values, confidence intervals, and power: a guide to misinterpretations*, *Eur J Epidemiol*
+2016;31(4):337-350, doi:10.1007/s10654-016-0149-3, PMID 27209009, PMC4877414, was retrieved from
+PubMed Central and **read in full**. Senn is a named author. The paper's twenty-five numbered
+misinterpretations are now the skill's primary audit instrument for P value and confidence
+interval language, and the entry is graded A.
+
 ### Closed, earlier: the single-research-group problem
 
 The 200-series corpus was drawn overwhelmingly from one research group in psychological methods.
 A twentieth module, `references/bayes-across-disciplines.md`, now holds the 300-series
-(references 300-340): the objective-Bayes school, the frequentist and error-statistical reply,
-and sociology, political science, economics, ecology, epidemiology, law and forensics. Every
-entry there is abstract-level and labeled as such.
+(references 300-343): the objective-Bayes school, the frequentist and error-statistical reply,
+and sociology, political science, economics, ecology, epidemiology, law and forensics. As of
+13 December 2026 the module runs in two tiers: **ten entries read in full** (329, 330, 331, 333,
+335, 336, 337, 341, 342, 343, covering Part 8 bar one item and Part 9 bar one), each with Failure
+modes and Mitigations and a note naming where the full text came from, and **thirty-four
+abstract-level locators**, each labeled as such. Operating rule 10 was rewritten to match.
 
 ### Partly closed, 13 December 2026: the unverified 200-series citations
 
@@ -146,10 +161,28 @@ bibliographic details**, down from 10, plus 8 preprints that are correctly label
   for 213, 221, 248, 254 and 257, and 255's pagination rests on a self-citation. Cite those six
   by DOI, which is authoritative, and do not quote a page number from them.
 - **Reference 258** is still unverified, as above.
-- **No primary Senn source.** The frequentist reply to the Bayes factor programme is represented
-  in the 300-series by Mayo, van Dongen et al, Murtaugh and others, but not by Senn.
-- **Nothing in the 300-series has been read in full.** All 41 entries are abstract-level by
-  construction, and operating rule 10 in `SKILL.md` forbids quoting from them.
+- **Reference 217 is still a preprint.** The published version of Bartoš et al, *Empirical prior
+  distributions for Bayesian meta-analyses of binary and time to event outcomes*, was looked for
+  on 13 December 2026 through six independent routes: the arXiv journal-reference field for
+  2306.11468 (empty, single v1 submission dated 20 June 2023), three PubMed searches (by author
+  and title, by author and topic, and by the title phrase across all authors, all returning no
+  matching record, while PubMed indexes *Research Synthesis Methods* currently including a
+  November 2026 paper by the same first author), an academic-index lookup (Consensus, which
+  classifies the item as a preprint with an OSF DOI and no journal), and two web searches, one
+  extended, which found only arXiv, ResearchGate, ADS and conference-slide mirrors plus RoBMA
+  documentation that still cites it without journal details. Under operating rule 6 the preprint
+  flag stays. The audit trail is recorded in the entry itself in
+  `references/bayesian-priors-and-elicitation.md`.
+- **Thirty of the forty-four 300-series entries still have unconfirmed pagination.** The Crossref
+  API remains unreachable from this environment. All ten full readings now carry individually
+  sourced pagination, and four further items carry it from named secondary attestations.
+  Reference 332's pagination could not be attested from any reachable source and no figure is
+  claimed for it.
+- **References 332 and 334 have not been read, only substituted for.** 332 is paywalled behind a
+  publisher that refuses automated retrieval; reference 342, an arXiv preprint by the same two
+  authors on the same problem, was read in full in its place and given its own number. 334 is
+  paywalled with no open-access copy of clear reuse rights; reference 343 was read in full in its
+  place. Both substitutions are stated in the entries. Reference 342 is itself unrefereed.
 - **Mitigations coverage is not universal, contrary to operating rule 4.** See the next section.
 
 ## Grading of the Mitigations blocks
@@ -158,25 +191,41 @@ Operating rule 4 in `SKILL.md` reads "Never state a limitation without a mitigat
 carries a Mitigations block for this reason." The second sentence is not true as written, and the
 blocks that exist vary in how much they actually close.
 
-**Coverage.** Across the nineteen full-reading modules there are **107 entries** carrying a
+**Coverage.** Across the nineteen core full-reading modules there are **107 entries** carrying a
 citation stub. **106 carry a Mitigations block.** The one exception is *Statistical decision
 theory* (Berger, reference 252) in `bayes-foundations-and-critiques.md`, which states two failure
 modes under that heading and no Mitigations heading; its "Decision rule" block and its Provenance
 warning do the same work under different labels, so this is a labeling gap rather than a
-substantive one. Separately, the twentieth module `bayes-across-disciplines.md` holds **41
-entries with no Failure modes and no Mitigations at all**, by design, because it is an
-abstract-level locator module. Counting all 148 entries in the skill, Mitigations coverage is
-**106 of 148, or 72 percent**, not 100 percent.
+substantive one. The twentieth module `bayes-across-disciplines.md` adds **ten further entries
+with Failure modes and Mitigations**, written from full readings on 13 December 2026 (329, 330,
+331, 333, 335, 336, 337, 341, 342, 343), and still holds **thirty-four entries with no Failure
+modes and no Mitigations at all**, by design, because they are abstract-level locators.
 
-**Effectiveness of the 106 blocks.** Each was read against the failure modes it answers and
+Counting all **151** entries in the skill, Mitigations coverage is **116 of 151, or 77 percent**,
+not 100 percent. The arithmetic: 107 + 44 = 151 entries; 151 − 116 = 35 uncovered, which is the
+34 locators plus *Statistical decision theory*.
+
+**Effectiveness of the 116 blocks.** Each was read against the failure modes it answers and
 graded on whether it removes the risk, bounds it, or only flags it.
 
 | Grade | Meaning | n | Share |
 |---|---|---|---|
-| A | Closes it. Every stated failure mode has a matching, executable remedy: a named substitute source, a specific simulation or test to run, a number to report, a sentence to write. | 78 | 74% |
-| B | Bounds it. The remedy is real but at least one stated failure mode is left without an answer, or the answer narrows the use rather than removing the defect. | 25 | 24% |
+| A | Closes it. Every stated failure mode has a matching, executable remedy: a named substitute source, a specific simulation or test to run, a number to report, a sentence to write. | 85 | 73% |
+| B | Bounds it. The remedy is real but at least one stated failure mode is left without an answer, or the answer narrows the use rather than removing the defect. | 28 | 24% |
 | C | Flags it only. Tells the reader to retrieve or be careful, without saying against what. | 3 | 3% |
 | D | Does not address the stated failure mode. | 0 | 0% |
+
+**The ten blocks added 13 December 2026**, graded on the same rubric. **A, seven:** 329 (*Bayes
+and the law*), 333 (*The Bayes' factor: the coherent measure*), 335 (*Abandon statistical
+significance*), 336 (*The ASA's statement on p-values*), 337 (*Moving to a world beyond
+"p < 0.05"*), 341 (*A guide to misinterpretations*) and 343 (*Understanding predictive
+information criteria*). **B, three:** 330 (*The role of the Bayes factor in the evaluation of
+evidence*), whose calibration mitigation concedes it assumes adequate training data and whose
+conjunction mitigation hands the decisive question to the law; 331 (*Likelihood ratio as weight
+of forensic evidence*), whose last mitigation states in terms that reference 330's objection "is
+not answered in this paper"; and 342 (*Reconciling the Bayes factor and likelihood ratio*), whose
+first mitigation narrows the use by requiring it to be cited as an unrefereed preprint and whose
+Monte Carlo mitigation points outside the corpus. **C, none.**
 
 The three C-graded blocks are all in `adaptive-bayesian-trials.md`: *Are outcome-adaptive
 allocation trials ethical?*, *Adaptive clinical trials: advantages and disadvantages of various

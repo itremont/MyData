@@ -196,7 +196,7 @@ Numbers run in order of first appearance across the four modules, read in the or
 
 216. Gronau QF, Ly A, Wagenmakers EJ. Informed Bayesian t-tests. *Am Stat*. 2020;74(2):137-143. doi:10.1080/00031305.2018.1562983. **Not indexed in PubMed; verified against publisher DOI metadata.**
 
-217. Bartoš F, Otte WM, Gronau QF, Timmers B, Ly A, Wagenmakers EJ. Empirical prior distributions for Bayesian meta-analyses of binary and time to event outcomes. arXiv:2306.11468 [stat.ME]. June 20, 2023. **PREPRINT, NOT PEER REVIEWED. Check for a published version before citing in a manuscript or expert report.**
+217. Bartoš F, Otte WM, Gronau QF, Timmers B, Ly A, Wagenmakers EJ. Empirical prior distributions for Bayesian meta-analyses of binary and time to event outcomes. arXiv:2306.11468 [stat.ME]. June 20, 2023. doi:10.48550/arXiv.2306.11468. **PREPRINT, NOT PEER REVIEWED. Re-checked for a journal version on 13 December 2026 through six independent routes (arXiv journal-reference field, three PubMed searches, an academic-index lookup, and two web searches): none found. The arXiv record still shows a single v1 submission. Cite as a preprint and say so in the text.**
 
 218. Bartoš F, Gronau QF, Timmers B, Otte WM, Ly A, Wagenmakers EJ. Bayesian model-averaged meta-analysis in medicine. *Stat Med*. 2021;40(30):6743-6761. doi:10.1002/sim.9170. PMID: 34705280. PMCID: PMC9298250.
 
@@ -320,9 +320,9 @@ Recorded so the holding is documented. **Nothing in this section may be cited as
 
 ## Incorporated sources, 300-series: Bayesian methods outside psychological methods
 
-References 300-340, the corpus of `references/bayes-across-disciplines.md`. **This is the fourth numbering namespace in this skill**, opened deliberately rather than extended from the 200-series, so that nothing here can be mistaken for recovery of the lost 200-series numbering. See operating rule 9.
+References 300-343, the corpus of `references/bayes-across-disciplines.md`. **This is the fourth numbering namespace in this skill**, opened deliberately rather than extended from the 200-series, so that nothing here can be mistaken for recovery of the lost 200-series numbering. See operating rule 9.
 
-**Verification status for this whole block, stated once.** Author list, title, journal, year and DOI were confirmed against an academic index (Consensus, drawing on Semantic Scholar, OpenAlex and PubMed) or, where marked, against PubMed directly. **Volume, issue and page ranges were not independently confirmed except where an item states otherwise**, because the Crossref API is not reachable from this environment; the DOI is the authoritative identifier for every item in this block. Every entry was written from the abstract, with open-access full-text excerpts where the index served them, and none from a full reading: all forty-one are `[abstract-level]` and none may be cited for a number until read. Provenance grade under operating rule 8: bibliography verified, content abstract-level.
+**Verification status for this whole block, stated once.** Author list, title, journal, year and DOI were confirmed against an academic index (Consensus, drawing on Semantic Scholar, OpenAlex and PubMed) or, where marked, against PubMed directly. **Volume, issue and page ranges were not independently confirmed except where an item states otherwise**, because the Crossref API is not reachable from this environment; the DOI is the authoritative identifier for every item in this block. Ten entries (329, 330, 331, 333, 335, 336, 337, 341, 342, 343) were **read in full** on 13 December 2026 and each names its source in its own line; their pagination is recorded and individually sourced, and numbers may be quoted from them. The other thirty-four were written from the abstract, with open-access full-text excerpts where the index served them, and are `[abstract-level]`: none of those may be cited for a number until read. Provenance grade under operating rule 8: bibliography verified throughout; content read in full for ten, abstract-level for thirty-four.
 
 ### Objective-Bayes school
 
@@ -402,23 +402,23 @@ References 300-340, the corpus of `references/bayes-across-disciplines.md`. **Th
 
 329. Fenton N, Neil M, Berger D. Bayes and the law. *Annu Rev Stat Appl*. 2016;3:51-77. doi:10.1146/annurev-statistics-041715-033428. PMID 27398389. PMCID PMC4934658. **Verified against PubMed.**
 
-330. Aitken CGG, Taroni F, Bozza S. The role of the Bayes factor in the evaluation of evidence. *Annu Rev Stat Appl*. 2024. doi:10.1146/annurev-statistics-040522-101020
+330. Aitken CGG, Taroni F, Bozza S. The role of the Bayes factor in the evaluation of evidence. *Annu Rev Stat Appl*. 2024;11:203-226. doi:10.1146/annurev-statistics-040522-101020. **Read in full from the open-access text; pagination taken from the article's own running head.**
 
-331. Lund SP, Iyer HK. Likelihood ratio as weight of forensic evidence: a closer look. *J Res Natl Inst Stand Technol*. 2017. doi:10.6028/jres.122.027
+331. Lund SP, Iyer HK. Likelihood ratio as weight of forensic evidence: a closer look. *J Res Natl Inst Stand Technol*. 2017;122:27. doi:10.6028/jres.122.027. **Read in full from the open-access text (body and Appendix A; Appendix B not read). Article number 27; the reference list of reference 342 gives 122(27):1-32.**
 
-332. Ommen DM, Saunders CP. A problem in forensic science highlighting the differences between the Bayes factor and likelihood ratio. *Stat Sci*. 2021. doi:10.1214/20-sts805
+332. Ommen DM, Saunders CP. A problem in forensic science highlighting the differences between the Bayes factor and likelihood ratio. *Stat Sci*. 2021. doi:10.1214/20-sts805. **Abstract-level. The full text is paywalled and the publisher's site refuses automated retrieval from this environment; volume, issue and pagination are unconfirmed. For a full reading of the same authors' argument, see reference 342.**
 
-333. Taroni F, Garbolino P, Biedermann A, Aitken CGG, Bozza S. The Bayes' factor: the coherent measure for hypothesis confirmation. *Law Probab Risk*. 2021. doi:10.1093/lpr/mgab007
+333. Taroni F, Garbolino P, Bozza S, Aitken CGG. The Bayes' factor: the coherent measure for hypothesis confirmation. *Law Probab Risk*. 2021;20(1):15-36. doi:10.1093/lpr/mgab007. **Read in full from the publisher's typesetting deposited in an institutional repository. Correction: earlier versions of this file listed Biedermann A as a third author; the published byline is Taroni, Garbolino, Bozza, Aitken. Pagination taken from the article's first page.**
 
 ### Cross-field statistics
 
-334. Spiegelhalter DJ, Best NG, Carlin BP, van der Linde A. Bayesian measures of model complexity and fit. *J R Stat Soc Series B Stat Methodol*. 2002. doi:10.1111/1467-9868.00353
+334. Spiegelhalter DJ, Best NG, Carlin BP, van der Linde A. Bayesian measures of model complexity and fit. *J R Stat Soc Series B Stat Methodol*. 2002;64(4):583-639. doi:10.1111/1467-9868.00353. **Abstract-level. The full text is paywalled; no open-access copy with clear reuse rights was found. Pagination from a secondary bibliographic attestation (RePEc); the discussion runs to 639 and the paper itself ends at 616. For a full reading of the same territory, with DIC's derivation and its failure modes, see reference 343.**
 
-335. McShane BB, Gal D, Gelman A, Robert C, Tackett JL. Abandon statistical significance. *Am Stat*. 2019. doi:10.1080/00031305.2018.1527253
+335. McShane BB, Gal D, Gelman A, Robert C, Tackett JL. Abandon statistical significance. *Am Stat*. 2019;73(sup1):235-245. doi:10.1080/00031305.2018.1527253. **Read in full from the open-access text; pagination from a secondary bibliographic attestation (RePEc) and the arXiv journal reference.**
 
-336. Wasserstein RL, Lazar NA. The ASA statement on p-values: context, process, and purpose. *Am Stat*. 2016. doi:10.1080/00031305.2016.1154108. **The index renders the first author as "Ron Wasserstein"; the published byline is Ronald L. Wasserstein. Confirm the initial against the paper.**
+336. Wasserstein RL, Lazar NA. The ASA's statement on p-values: context, process, and purpose. *Am Stat*. 2016;70(2):129-133. doi:10.1080/00031305.2016.1154108. **Read in full from the open-access text. First author confirmed as Ronald L. Wasserstein; the earlier index rendering "Ron Wasserstein" was wrong and the flag is withdrawn. Pagination confirmed against the publisher's record.**
 
-337. Wasserstein RL, Schirm AL, Lazar NA. Moving to a world beyond "p < 0.05". *Am Stat*. 2019. doi:10.1080/00031305.2019.1583913. **An editorial introducing a special issue, not an association position statement. Do not cite in place of reference 336.**
+337. Wasserstein RL, Schirm AL, Lazar NA. Moving to a world beyond "p < 0.05". *Am Stat*. 2019;73(sup1):1-19. doi:10.1080/00031305.2019.1583913. **Read in full from the open-access text. An editorial introducing a special issue, not an association position statement. Do not cite in place of reference 336.**
 
 ### Within-psychology counterweight, a different research group
 
@@ -428,10 +428,26 @@ References 300-340, the corpus of `references/bayes-across-disciplines.md`. **Th
 
 340. Tendeiro JN, Kiers HAL, Hoekstra R, Wong TK, Morey RD. Diagnosing the misuse of the Bayes factor in applied research. *Adv Methods Pract Psychol Sci*. 2024. doi:10.1177/25152459231213371. **The index returned the first two authors by name and "3 others"; the remaining three are taken from the article's own text as indexed. Confirm the full author list before citing.**
 
+### Added December 2026 to close named gaps
+
+341. Greenland S, Senn SJ, Rothman KJ, Carlin JB, Poole C, Goodman SN, Altman DG. Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations. *Eur J Epidemiol*. 2016;31(4):337-350. doi:10.1007/s10654-016-0149-3. PMID 27209009. PMCID PMC4877414. **Read in full from PubMed Central. Verified against PubMed. This is the primary Senn source the skill previously lacked.**
+
+342. Ommen DM, Saunders CP. Reconciling the Bayes factor and likelihood ratio for two non-nested model selection problems. arXiv:1901.09798 [math.ST]. January 28, 2019. doi:10.48550/arXiv.1901.09798. **PREPRINT, NOT PEER REVIEWED. Read in full from arXiv. The arXiv record carries no journal reference, and the title differs from reference 332, so this is a companion paper by the same authors, not the preprint of 332. Cite it as a preprint and cite 332 for the published argument.**
+
+343. Gelman A, Hwang J, Vehtari A. Understanding predictive information criteria for Bayesian models. *Stat Comput*. 2014;24:997-1016. doi:10.1007/s11222-013-9416-2. **Read in full from the author's arXiv deposit (arXiv:1307.5928). Pagination confirmed against the publisher's record.**
+
 ---
 
 ## Verification note
 
 PubMed identifiers, volume, issue, page ranges, and DOIs for references 1-59 were retrieved from PubMed except where marked. References 3, 33, and 42 return no PubMed record; their bibliographic details were confirmed against the publisher's own document metadata. Do not present any citation from the "secondary sources" section as verified without first resolving it. Part 5 of `adaptive-bayesian-trials.md` carries its own verification status per item, including items explicitly marked UNVERIFIED — check those before citing.
 
-The 300-series (references 300-340) carries a different and weaker grade, stated at the head of its own block: bibliography confirmed against an academic index or PubMed, content read at abstract level only, and volume, issue and pagination **not** independently confirmed except where an item says so. Five items there are PubMed-verified in full (325-328, 329) and two carry pagination from a named secondary attestation (322, 323). For every other item in the 300-series the DOI is the only identifier this skill stands behind. **No number may be quoted from a 300-series entry.** Three items flag an incomplete author list recovered from the index (320, 337, 340); one is a preprint (306).
+The 300-series (references 300-343) carries two grades, stated at the head of `references/bayes-across-disciplines.md` and repeated here.
+
+**Tier 1, ten items read in full:** 329, 330, 331, 333, 335, 336, 337, 341, 342 and 343. Each was read from the published text on 13 December 2026 and each carries, in its entry above, a note naming where the full text came from. Pagination for all ten is now recorded and sourced: from the article itself for 330, 331, 333 and 337; from PubMed for 329 and 341; from a named secondary bibliographic attestation for 335, 336 and 343. **Numbers may be quoted from these ten**, with the construction that produced them.
+
+**Tier 2, thirty-four items at abstract level:** everything else in the series. Bibliography confirmed against an academic index or PubMed; content read at abstract level only; volume, issue and pagination **not** independently confirmed except where an item says so, because the Crossref API is not reachable from this environment. Four of these carry pagination from a named secondary attestation (322, 323, 328, 334). For every other Tier 2 item the DOI is the only identifier this skill stands behind. **No number may be quoted from a Tier 2 entry.**
+
+Two items stay in Tier 2 for a stated reason rather than for want of effort: **332**, paywalled with the publisher's site refusing automated retrieval, with reference 342 standing in as a full reading of the same authors' argument; and **334**, paywalled with no open-access copy of clear reuse rights, with reference 343 standing in as a full reading of the same territory. Both say so in their entries.
+
+Remaining flags: two items flag an incomplete author list recovered from the index (320, 340); the flag formerly on 337 concerned 336's first-name rendering and has been withdrawn, the byline now confirmed from the article. Two items are preprints (306, 342); 342 is read in full but is still unrefereed and must be cited as a preprint. Reference 333's author list was corrected in December 2026 (Biedermann A removed) against the publisher's typesetting.

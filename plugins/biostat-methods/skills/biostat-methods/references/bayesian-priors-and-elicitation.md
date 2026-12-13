@@ -77,7 +77,7 @@ The paper's own elicitation is reproducible and should be treated as the templat
 
 ## Empirical priors from the Cochrane database
 
-**Citation stubs:** ²¹⁷ Bartoš F, Otte WM, Gronau QF, et al | arXiv:2306.11468 [stat.ME] | 2023 | **PREPRINT, not peer reviewed** · ²¹⁸ Bartoš F, Gronau QF, Timmers B, Otte WM, Ly A, Wagenmakers EJ | Stat Med | 2021;40(30):6743-6761 | doi:10.1002/sim.9170 | PMID 34705280
+**Citation stubs:** ²¹⁷ Bartoš F, Otte WM, Gronau QF, Timmers B, Ly A, Wagenmakers EJ | arXiv:2306.11468 [stat.ME] | 2023 | doi:10.48550/arXiv.2306.11468 | **PREPRINT, still not peer reviewed as of 13 December 2026; see the publication-status note below** · ²¹⁸ Bartoš F, Gronau QF, Timmers B, Otte WM, Ly A, Wagenmakers EJ | Stat Med | 2021;40(30):6743-6761 | doi:10.1002/sim.9170 | PMID 34705280
 
 **One-line claim:** Priors for treatment effect and between-study heterogeneity can be estimated from the Cochrane Database of Systematic Reviews rather than asserted, and the resulting distributions differ enough by subdiscipline and by outcome type that using a generic default is a choice requiring defense.
 
@@ -130,6 +130,8 @@ A Cochrane review of honey against no treatment for acute cough in children, adv
 - Check whether the published version of the 2023 preprint has appeared before citing it in a manuscript or an expert report.
 
 **Provenance warning.** Entry 217 is an arXiv preprint and has not been peer reviewed. The companion continuous-outcome paper, entry 218, is published in *Statistics in Medicine* and is citable without qualification. Do not blur the two.
+
+**Publication status, checked 13 December 2026.** Entry 217 was re-checked for a journal version through six independent routes and **no published version was found**: the arXiv record for 2306.11468 carries no journal-reference field and shows a single v1 submission dated 20 June 2023; three PubMed searches (by author and title, by author and topic, and by the title phrase `empirical prior distributions[Title]` across all authors) returned no matching record, although PubMed indexes *Research Synthesis Methods* currently, including a November 2026 paper by the same first author; an academic-index lookup (Consensus, drawing on Semantic Scholar, OpenAlex and PubMed) returns the item classified as a preprint with an OSF DOI and no journal; and two web searches, one extended, found only arXiv, ResearchGate, ADS and conference-slide mirrors of the preprint plus RoBMA package documentation that still cites it without journal details. **Under operating rule 6 the preprint flag therefore stays.** If you hold the journal citation, supply it and this entry, the 217 line in `references/citations-ama.md`, and this note can be updated in one pass. Until then, cite it as arXiv:2306.11468 and say in the text that it is a preprint, which is the position that survives cross-examination either way.
 
 ---
 
