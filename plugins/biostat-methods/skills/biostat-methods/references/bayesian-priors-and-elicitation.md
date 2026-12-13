@@ -16,6 +16,17 @@ A prior is not a nuisance to be minimized. It is the quantitative statement of w
 
 The failure mode that ends careers is the fourth route: a prior chosen after seeing the data, or a prior pointing the wrong way. Entry 219 quantifies exactly how bad the fourth route gets.
 
+## Assessing a prior before defending it
+
+Added 1 October 2026 from Martin, Kumar and Lao⁷⁰⁰ (700-series; full entries in `references/bmcp-modeling-computation.md`). The three routes above say where a prior comes from; these four checks say whether the one chosen can survive inspection, and each is cheap to run before a reviewer runs it for you.
+
+- **Run the prior predictive check first.** Simulate data from the prior and the likelihood together and judge the result in observable units, where domain knowledge actually operates: "the computer does the work of translating choices made in the parameter space into samples in the observed variable space."⁷⁰⁰ A prior that generates impossible data (negative masses, event rates above 1, three-hour flight delays arriving early) is refuted on the model's own terms. This is also BARG step 1's required justification device⁵⁰³ and the worked centerpiece of Gabry et al.³²⁷
+- **"Broad" is a claim about scale, not a property of the distribution.** Confirm a prior intended to be weakly informative is broad on the scale of these data; the same Normal(2, 1) that is vague for human height in meters is a strong claim about giraffes.⁷⁰⁰ State the scale reasoning, not just the parameters.
+- **Marginally innocent priors can be jointly extreme.** In a logistic regression with Normal(0, 1) priors on each coefficient, the induced prior on the predicted proportion is reasonable with 2 predictors, near-Uniform with 5, and piles up at 0 and 1 with 15.⁷⁰⁰ The same demonstration, at 15 covariates, is in Gelman et al's workflow paper.³²² Check the joint prior predictive whenever the model has more than a handful of parameters; a reviewer who finds the pile-up first owns the analysis.
+- **Reparameterization is not neutral.** Jeffreys priors are the ones invariant under reparameterization; any other "flat" prior is flat in one parameterization and informative in another, and the expectation behind the Jeffreys construction violates the likelihood principle, which is its own disclosed cost.⁷⁰⁰ A flat prior on θ is not a flat prior on the odds; say which scale the flatness lives on.
+
+---
+
 ---
 
 ## Informed priors and how to elicit one
@@ -130,8 +141,8 @@ A Cochrane review of honey against no treatment for acute cough in children, adv
 - Check whether the published version of the 2023 preprint has appeared before citing it in a manuscript or an expert report.
 
 **Provenance warning.** Entry 217 is an arXiv preprint and has not been peer reviewed. The companion continuous-outcome paper, entry 218, is published in *Statistics in Medicine* and is citable without qualification. Do not blur the two.
-
 **Publication status, checked 13 December 2026.** Entry 217 was re-checked for a journal version through six independent routes and **no published version was found**: the arXiv record for 2306.11468 carries no journal-reference field and shows a single v1 submission dated 20 June 2023; three PubMed searches (by author and title, by author and topic, and by the title phrase `empirical prior distributions[Title]` across all authors) returned no matching record, although PubMed indexes *Research Synthesis Methods* currently, including a November 2026 paper by the same first author; an academic-index lookup (Consensus, drawing on Semantic Scholar, OpenAlex and PubMed) returns the item classified as a preprint with an OSF DOI and no journal; and two web searches, one extended, found only arXiv, ResearchGate, ADS and conference-slide mirrors of the preprint plus RoBMA package documentation that still cites it without journal details. **Under operating rule 6 the preprint flag therefore stays.** If you hold the journal citation, supply it and this entry, the 217 line in `references/citations-ama.md`, and this note can be updated in one pass. Until then, cite it as arXiv:2306.11468 and say in the text that it is a preprint, which is the position that survives cross-examination either way.
+
 
 ---
 

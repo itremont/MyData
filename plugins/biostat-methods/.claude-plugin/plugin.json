@@ -1,7 +1,7 @@
 {
   "name": "biostat-methods",
-  "version": "2.1.0",
-  "description": "Biostatistics and Bayesian methods reference for trial design, peer review, and expert-witness work. 169 verified sources, 136 read in full, across 20 topic modules, each entry carrying the source's own formulas, thresholds, and worked numbers.",
+  "version": "2.3.0",
+  "description": "Biostatistics and Bayesian methods reference for trial design, peer review, and expert-witness work, each entry carrying the source's own formulas, thresholds, and worked numbers, with the Bayesian Analysis Reporting Guidelines built in.",
   "author": {
     "name": "Ivo W. Tremont-Lukats, MD"
   },

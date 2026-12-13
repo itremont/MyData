@@ -386,3 +386,27 @@ This module is the evidence base for a single claim: conventional statistical pr
 - **They say:** "This is a peer-reviewed animal study published in a reputable journal, so the design was adequate." **You answer with Landis et al. (Nature 2012;490:187-191)**: peer review does not police this. In 100 animal papers published in Cancer Research in 2010, only 28% reported random allocation, 2% reported blinded observers, and none stated how the number of animals per group was determined. Ask which of the four core items — randomization, blinding, sample-size estimation, data handling and exclusions — the study reports, and note the NXY-059 meta-analysis: stroke studies that did report randomization, allocation concealment, or blinded outcome assessment reported significantly *smaller* effects than those that did not.
 
 - **They say:** "The bench data show a highly significant difference — see the error bars and the P value." **You answer with Vaux (Nature 2012;492:180-181)**: ask what the N counts. If the error bars and P value come from triplicate wells or lanes within one experiment, N = 1 and statistics do not apply; replicate spread measures pipetting fidelity and has no bearing on the hypothesis. Nature has required figures to state what their error bars represent since 2004, and Vaux's point is that the requirement is routinely ignored.
+
+---
+
+## Cargo cult science: the integrity rules stated as procedure
+
+**Citation stub:** Feynman RP | Eng Sci | 1974;37(7):10-13 | https://resolver.caltech.edu/CaltechES:37.7.CargoCult | no DOI, no PMID | reference 1100. Companion: reference 1101 (Rogers Commission, Appendix F). Verified strings and limits: `feynman-scientific-integrity.md` (master in `ABOUT ME/references/`, owned by `causal-bias-audit`). Full text read November 6, 2026.
+
+**One-line claim:** the defects this module quantifies were named as rules of conduct in 1974, and each rule maps to a checkable item.
+
+**Core mechanics, each with its pin**
+- Publication bias, defined in one clause: "publication probability depends upon the answer. That should not be done" (p 12). Rule: decide to publish "whichever way it comes out."
+- Complete reporting: "report everything that you think might make it invalid" and "put down all the facts that disagree with it" (p 11). This is CONSORT and STROBE limitations reporting, stated as duty.
+- HARKing and overfitting: a theory must make "something else come out right, in addition," not only the things that suggested it (p 11). Same logic as Kriegeskorte's double dipping above.
+- Replication before extension: a student had to "repeat in her laboratory the experiment of the other person" before changing a condition (p 12).
+- The control experiment: Young's 1937 rat corridor, which found every cue the rats used (texture, smell, light, the sound of the floor) and was then ignored (p 13).
+- The decline effect: parapsychology effects shrank as techniques improved "until they gradually disappear" (p 13).
+- Anchoring on an accepted value: the electron-charge measurements after Millikan crept upward because results far from his value were searched for errors and results near it were not (p 12).
+- Base rates against asserted reliability: reference 1101, 121 failures in nearly 2,900 rocket flights against a management estimate of 1 in 100,000.
+
+**Decision rule:** cite Feynman for the rule; cite this module's quantitative sources for the size of the problem. Never cite him alone.
+
+**Failure mode and mitigation:** a reviewer or judge may read the citation as appeal to authority. Mitigation: one Feynman citation per section, beside the empirical source.
+
+**What it kills in review:** "we report the analyses that reached significance" (publication-by-answer); a model validated only on the data that built it; an extension of a result never reproduced in the authors' hands.

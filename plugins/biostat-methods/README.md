@@ -14,7 +14,17 @@ name `biostat-methods`.
 
 ## What is in it
 
-One skill, `biostat-methods`, with 20 topic modules and a full AMA reference list. Loads automatically when a question involves study design, statistical inference, Bayesian methods, survival analysis, causal inference, regression, diagnostics, hierarchical models, or research integrity.
+One skill, `biostat-methods`, with the topic modules listed in its routing table and a full AMA reference list. Loads automatically when a question involves study design, statistical inference, Bayesian methods, survival analysis, causal inference, regression, diagnostics, hierarchical models, or research integrity.
+
+**Version 2.3.0** (December 13, 2026) is exported from the author's source edition. It adds 35
+reference modules, among them odds ratios, Bayesian survival, the epidemiology cluster (bias analysis,
+descriptive epidemiology, Breslow and Day), Pearl's causal apparatus, Kruschke, McElreath, Robert,
+BDA3, Bayesian computation and diagnostics, Bernardo's intrinsic testing, de Finetti's foundations,
+the JAMA Guide to Statistics and Methods, platform-trial operations, and the van Zwet P value
+calibration table, plus the BARG reporting module in SKILL.md and a local Shiny teaching app. The
+cross-disciplinary corpus is renumbered from 300-343 to 1300-1343 so it sits beside the new
+odds-ratio and Bayesian-survival 300-series without a clash. Version history is in
+`skills/biostat-methods/CHANGELOG.md`.
 
 **Version 2.1.0** adds a twentieth module, `bayes-across-disciplines`, the cross-disciplinary
 counterweight: 44 sources from the objective-Bayes school, the frequentist and error-statistical

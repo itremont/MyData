@@ -381,6 +381,17 @@ The paper lists five recurring misinterpretations, and each is worth checking in
 - Plot the Savage-Dickey densities so the reader can see the evidence rather than take the number on trust.
 - Where the original is non-diagnostic, say so before interpreting the replication.
 
+## Computing the number, and when not to trust the computation
+
+Added 1 October 2026 from Martin, Kumar and Lao⁷⁰⁰ (700-series; full entries in `references/bmcp-modeling-computation.md`). The entries above govern what a Bayes factor means; these four points govern whether the number on the page was computed trustworthily, and they are questions an opposing statistician can be asked in sequence.
+
+- **A Bayes factor is a ratio of marginal likelihoods, and the marginal likelihood is the prior-averaged likelihood,** where WAIC and leave-one-out cross-validation are posterior-averaged.⁷⁰⁰ That is the structural reason the Bayes factor is sensitive to exactly the prior choice the posterior forgets: in a worked conjugate Normal-Normal model, widening the prior scale from 1 to 2.5 made the marginal likelihood about 2 times smaller and widening it to 10 about 7 times smaller, while the posterior barely moved.⁷⁰⁰ This is the computation-side face of the noninformative-prior failure already stated in this module, and of the Jeffreys-Lindley mechanism.²⁴⁹
+- **Ask how the marginal likelihood was computed.** The harmonic mean estimator "is not very useful in practice," can have infinite variance, and is "rather insensitive to changes in the prior," the opposite of the quantity it estimates; it fails on a one-dimensional Beta-Binomial model.⁷⁰⁰ A Bayes factor traced to a harmonic mean is impeachable on the authors' own sentences. Bridge sampling²⁴¹ and sequential Monte Carlo (which earns the marginal likelihood through tempered bridging distributions⁷⁰⁰) are the defensible routes, and BARG step 2 requires the method and its approximation error on the page.⁵⁰³
+- **A Bayes factor from approximate Bayesian computation carries an extra, usually fatal, caveat:** with non-sufficient summary statistics the ABC marginal likelihood "cannot be generally trusted to discriminate between competing models," and no general sufficiency guide exists; in the book's worked experiment, mean-only summaries nearly mirror-inverted the model ranking.⁷⁰⁰ Demand the sufficiency argument before the number.
+- **The pragmatist position exists in primary sources and should be anticipated:** Martin, Kumar and Lao conclude "we think WAIC, and especially LOO, has more practical value" and, of the verbal evidence grades, "We do not like these rules of thumb."⁷⁰⁰ Hold this beside Kass and Raftery³²⁰, BDA3's chapter 7 case³¹³, and Robert's decision-theoretic defense³¹⁷: the choice between testing and prediction-based comparison is a live dispute with respectable authority on every side, and a report that pretends otherwise is vulnerable from both directions.
+
+---
+
 ---
 
 ## Compact entries
