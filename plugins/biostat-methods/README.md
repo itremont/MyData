@@ -2,11 +2,29 @@
 
 A working reference of design and inference methods for clinical trial design, statistical peer review, and expert-witness work. Every entry carries the exact formulas, thresholds, and worked numbers from its primary source, so an argument can be made with quantities rather than adjectives.
 
+## Install
+
+```
+/plugin install biostat-methods --marketplace itremont/MyData
+```
+
+Requires Claude Code 2.1.275 or later for the one-step form. The marketplace manifest lives at
+`.claude-plugin/marketplace.json` in the root of this repository and lists this plugin under the
+name `biostat-methods`.
+
 ## What is in it
 
-One skill, `biostat-methods`, with 19 topic modules and a full AMA reference list. Loads automatically when a question involves study design, statistical inference, Bayesian methods, survival analysis, causal inference, regression, diagnostics, hierarchical models, or research integrity.
+One skill, `biostat-methods`, with 20 topic modules and a full AMA reference list. Loads automatically when a question involves study design, statistical inference, Bayesian methods, survival analysis, causal inference, regression, diagnostics, hierarchical models, or research integrity.
 
-**Version 2.0.0** adds four Bayesian modules built from 73 sources:
+**Version 2.1.0** adds a twentieth module, `bayes-across-disciplines`, the cross-disciplinary
+counterweight: 44 sources from the objective-Bayes school, the frequentist and error-statistical
+reply, sociology, political science, economics, ecology, epidemiology, and law and forensic
+science. Ten of those are read in full, including the Greenland and Senn guide to
+misinterpretations, Fenton on Bayes and the law, and Gelman, Hwang and Vehtari on predictive
+information criteria; the other 34 are abstract-level locators and are labeled as such. Totals
+are now 169 verified sources, 136 read in full.
+
+**Version 2.0.0** added four Bayesian modules built from 73 sources:
 
 - `bayes-factors-and-evidence` — what a Bayes factor means, how to grade it, evidence for the null, interval nulls, optional stopping, replication Bayes factors, reporting standards
 - `bayesian-priors-and-elicitation` — default against informed priors, expert elicitation, empirical priors from the Cochrane database, borrowing from nonrandomized data, prior-data conflict

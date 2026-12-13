@@ -1,0 +1,26 @@
+{
+  "name": "mydata",
+  "owner": {
+    "name": "Ivo W. Tremont-Lukats, MD"
+  },
+  "metadata": {
+    "description": "Personal marketplace for statistics and medical-legal skills.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "biostat-methods",
+      "source": "./plugins/biostat-methods",
+      "description": "Biostatistics and Bayesian methods reference for trial design, peer review, and expert-witness work. 169 verified sources, 136 read in full, across 20 topic modules, each entry carrying the source's own formulas, thresholds, and worked numbers.",
+      "category": "research",
+      "keywords": [
+        "biostatistics",
+        "clinical-trials",
+        "bayesian",
+        "peer-review",
+        "expert-witness",
+        "neuro-oncology"
+      ]
+    }
+  ]
+}
