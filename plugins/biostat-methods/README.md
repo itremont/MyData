@@ -16,6 +16,10 @@ name `biostat-methods`.
 
 One skill, `biostat-methods`, with the topic modules listed in its routing table and a full AMA reference list. Loads automatically when a question involves study design, statistical inference, Bayesian methods, survival analysis, causal inference, regression, diagnostics, hierarchical models, or research integrity.
 
+**Version 2.4.0** (December 13, 2026) replaces em dashes throughout with standard punctuation (published titles
+and verbatim quotations unchanged), adds routing to Bernardo's reference-analysis and exposition sources,
+states the fourteen citation namespaces in one rule, and passes all eight acceptance tests in blind runs.
+
 **Version 2.3.0** (December 13, 2026) is exported from the author's source edition. It adds 35
 reference modules, among them odds ratios, Bayesian survival, the epidemiology cluster (bias analysis,
 descriptive epidemiology, Breslow and Day), Pearl's causal apparatus, Kruschke, McElreath, Robert,

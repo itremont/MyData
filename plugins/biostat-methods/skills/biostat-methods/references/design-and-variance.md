@@ -8,7 +8,7 @@ Four entries covering how noise is distributed across the layers of a design, an
 
 **Citation stub:** Blainey P, Krzywinski M, Altman N | Nat Methods | 2014;11(9):879-880 | doi:10.1038/nmeth.3091 | PMID 25317452
 
-**One-line claim:** In multilevel designs, additional measurements do not add statistical information equally — only replication at the top biological layer raises effective sample size.
+**One-line claim:** In multilevel designs, additional measurements do not add statistical information equally; only replication at the top biological layer raises effective sample size.
 
 **Core mechanics**
 
@@ -18,7 +18,7 @@ Four entries covering how noise is distributed across the layers of a design, an
 - The estimated system variance depends on allocation. One animal with 48 cells gives Var(X) = 2.5, which is the cell plus measurement variance; the animal variance is invisible. One animal, one cell, 48 measurements gives 0.5, technical variance alone. The best estimate of the total 3.5 comes from 48 animals, one cell each.
 - Effective sample size n = Var(X)/Var(X̄): 48 at n_A = 48; 25 at (12, 4); about 2 at n_A = 1.
 - Power, from 10,000 simulated drug experiments with a 10% prior chance of effect and a two-sample t-test at two-tailed α = 0.05. To detect a twofold variance increase, moving allocation from (8, 6, 3) to (12, 12, 1) raises power from 0.43 to 0.88. To detect a 10% mean shift, moving from (24, 2, 3) to (72, 2, 1) raises power from 0.66 to 0.98.
-- Cost model 10 : 1 : 0.1 for animal : cell : measurement. The (12, 12, 1) design costs 278 against 142 for (8, 6, 3) — double the cost for double the power. The (72, 2, 1) design costs 878 against 302 — triple the cost for 50% more power, which is poor value.
+- Cost model 10 : 1 : 0.1 for animal : cell : measurement. The (12, 12, 1) design costs 278 against 142 for (8, 6, 3): double the cost for double the power. The (72, 2, 1) design costs 878 against 302: triple the cost for 50% more power, which is poor value.
 - Increasing from 48 to 144 measurements by adding technical replicates improves inference only slightly.
 
 **Decision rule**
@@ -55,7 +55,7 @@ Four entries covering how noise is distributed across the layers of a design, an
 
 **Citation stub:** Krzywinski M, Altman N, Blainey P | Nat Methods | 2014;11(10):977-978 | doi:10.1038/nmeth.3137 | PMID 25392877 | author correction Nat Methods 2020;17(10):1060, doi:10.1038/s41592-020-0969-7, PMID 32908317
 
-**One-line claim:** When noise sources are hierarchical, nested analysis of variance tests each factor against the mean square of the factor nested inside it — not against the residual — which both attributes variance correctly and supplies the cost-optimal allocation.
+**One-line claim:** When noise sources are hierarchical, nested analysis of variance tests each factor against the mean square of the factor nested inside it, not against the residual, which both attributes variance correctly and supplies the cost-optimal allocation.
 
 **Core mechanics**
 
@@ -102,7 +102,7 @@ Four entries covering how noise is distributed across the layers of a design, an
 
 **Citation stub:** Krzywinski M, Altman N | Nat Methods | 2014;11(12):1187-1188 | doi:10.1038/nmeth.3180 | PMID 25584374
 
-**One-line claim:** A complete factorial that explicitly models the interaction moves the interaction sum of squares out of the residual, shrinking the error mean square and raising sensitivity to both main effects — and where interaction exists, main effects alone mislead.
+**One-line claim:** A complete factorial that explicitly models the interaction moves the interaction sum of squares out of the residual, shrinking the error mean square and raising sensitivity to both main effects, and where interaction exists, main effects alone mislead.
 
 **Core mechanics**
 
@@ -110,9 +110,9 @@ Four entries covering how noise is distributed across the layers of a design, an
 - Worked example. Treatment means 0, 1, 0.5, 3. Main effect of A = 1.25, main effect of B = 1.75, interaction = 1.5. The synergy ratio 2/0.5 = 4 says A is four times as potent when B is present.
 - Interaction can exist with zero main effect. Cell means 0, 1, 1, 0 give a level mean of 0.5 everywhere, so both main effects vanish while the factors genuinely interact.
 - Simulation with 8 units, 2 per treatment, noise variance 0.25. Analyzing one factor at a time fails: one-way analysis on A alone gives P = 0.48, because B's variation is dumped into the residual.
-- Sum-of-squares partition: A 1.5, B 8.9, interaction 4.6, total 16.9 — the total is reproduced as printed in Figure 2b, whose own components (1.5 + 8.9 + 4.6 + 2.0) sum to 17.0. The additive model leaves a residual of 6.6 with error mean square 1.3 on 5 degrees of freedom. Relaxing additivity moves the interaction out, giving a residual of 2.0 and error mean square 0.5 on 4 degrees of freedom. Because F is inversely proportional to the error mean square, sensitivity rises for both factors (A from P = 0.34 to 0.16; B from 0.05 to 0.01; interaction P = 0.04).
+- Sum-of-squares partition: A 1.5, B 8.9, interaction 4.6, total 16.9; the total is reproduced as printed in Figure 2b, whose own components (1.5 + 8.9 + 4.6 + 2.0) sum to 17.0. The additive model leaves a residual of 6.6 with error mean square 1.3 on 5 degrees of freedom. Relaxing additivity moves the interaction out, giving a residual of 2.0 and error mean square 0.5 on 4 degrees of freedom. Because F is inversely proportional to the error mean square, sensitivity rises for both factors (A from P = 0.34 to 0.16; B from 0.05 to 0.01; interaction P = 0.04).
 - Confidence intervals from the analysis. Standard error of a main effect is √(2 × MSE/n) = 0.5; the critical t at 4 error degrees of freedom is 2.78. Main effect A = 0.9 ± 1.4; main effect B = 2.1 ± 1.4; interaction 3.0 ± 2.8.
-- Adding a random block on a known nuisance grouping cuts the residual to 0.8 with error mean square 0.25 — both reproduced as printed in the column, which implies 3.2 error degrees of freedom where the randomized complete block design leaves 3 (0.8/3 = 0.27) — at which point A (P = 0.04), B (P = 0.01), the interaction (P = 0.04) and the block (P = 0.01) are all detected.
+- Adding a random block on a known nuisance grouping cuts the residual to 0.8 with error mean square 0.25 (both reproduced as printed in the column, which implies 3.2 error degrees of freedom where the randomized complete block design leaves 3 (0.8/3 = 0.27)) at which point A (P = 0.04), B (P = 0.01), the interaction (P = 0.04) and the block (P = 0.01) are all detected.
 - Scaling: 2^k treatments for the smallest k-factor design. A 2 × 2 × 3 design has 12 treatments and permits all pairwise plus the three-way interaction. Fractional factorials trade treatments for factor count.
 
 **Decision rule**
@@ -155,7 +155,7 @@ Four entries covering how noise is distributed across the layers of a design, an
 
 - Two governing principles: the standard error of a mean is σ/√n, and independent variance sources add. The 95% interval shrinks as t*/√n, with t* falling from 4.3 at n = 3 to 2.0 at n = 50.
 - Each source's variance is divided by the number of times that source is independently sampled. One cell measured once carries mouse + cell + technical variance; n_M mice, n_C cells, n_e measurements carries M/n_M + C/(n_M n_C) + e/(n_M n_C n_e).
-- Worked variances: mouse 1, cell 4, technical 0.25, total 5.25. To cut total variance to a quarter, either 4 mice with one cell each or 3 mice with 3 cells each — both allocations are reproduced as printed (n_M = 4, n_C = 1 or n_M = n_C = 3), though only the first lands on the stated quarter (1.31); the second overshoots to 0.81.
+- Worked variances: mouse 1, cell 4, technical 0.25, total 5.25. To cut total variance to a quarter, either 4 mice with one cell each or 3 mice with 3 cells each: both allocations are reproduced as printed (n_M = 4, n_C = 1 or n_M = n_C = 3), though only the first lands on the stated quarter (1.31); the second overshoots to 0.81.
 - Technical replication is nearly worthless here. One mouse, one cell, ten measurements reduces variance by 5%, and the floor is the mouse plus cell variance of 5. Sampling one mouse floors the variance at the mouse term and forbids any inference about the mouse population.
 - Power example. Allocation (10, 5, 3) gives Var(X̄) = 0.18; the variance of a difference of two means is 0.36; power to detect an effect of 1.5 is 0.65.
 - Blocking at the top layer. Partition the mouse variance into maternal, culture, and residual components. Sibling pairs split between treatment and control cancel maternal effects; concurrent euthanasia and joint culture preparation cancel culture effects. If those components sum to half the mouse variance, the variance of the difference drops from 0.36 to 0.26 and power rises from 0.65 to 0.79.
