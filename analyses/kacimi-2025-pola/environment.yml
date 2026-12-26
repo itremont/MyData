@@ -1,0 +1,23 @@
+# conda env create -f environment.yml   (or: micromamba create -f environment.yml)
+# Tested on Linux x86-64. conda-linux-64.lock pins every package for an exact rebuild there.
+name: kacimi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.16
+  - numpy=2.5.5
+  - pandas=3.1.2
+  - scipy=1.18.1
+  - matplotlib-base=3.11.2
+  - openpyxl=3.1.5
+  - pymc=6.5.1
+  - arviz=1.4.0
+  - r-base=4.5.3
+  - r-survival=3.8_12
+  - r-mice=3.20.0
+  - r-rstan=2.32.7
+  - r-stanheaders=2.39.2
+  - r-bh=1.93.0_1
+  - r-jsonlite=2.1.0
+  - cxx-compiler=2.0.0
+  - make=4.4.1

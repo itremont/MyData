@@ -1,0 +1,6 @@
+# Patient-level data and files derived from it: never commit
+ds_jco*.xlsx
+*tables1*.xlsx
+pola.csv
+analyses/*/data/
+__pycache__/
