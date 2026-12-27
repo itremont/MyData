@@ -1,6 +1,14 @@
-# biostat-methods v2.0.0 — installation and verification record
+# biostat-methods v2.0.0: installation and verification record
 
-Date of check: 2026-08-08
+Date of check: 2026-08-08 (sections marked 13 December 2026 were added on that date)
+
+> **Historical record. It does not describe the current version.** Three things have changed since it was written:
+>
+> - **Reference numbers.** The 300-series named below (300-343) is now the 1300-series (1300-1343). Add 1000 to each number: 341 below is 1341 now. The current 300-series is a different list, starting with odds ratios and Bayesian survival.
+> - **Operating rule 10** named below is now operating rule 12 in `SKILL.md`.
+> - **Master copy and installation.** This directory is no longer the master copy. The skill is edited in its source edition and exported here. `INSTALL.md` now gives the marketplace commands, not the manual copy steps mentioned below.
+>
+> Module, entry, and reference counts below are those of the dates given. Version history is in `skills/biostat-methods/CHANGELOG.md`.
 
 ## What was wrong
 
@@ -64,12 +72,12 @@ Before the package was supplied, three of the orphaned numerals were traced to p
 independently through PubMed and scite, to test whether the underlying claims were sound. All
 three matched the package's own citations exactly on DOI, PMID, and pagination:
 
-- **204** — Dienes Z. Using Bayes to get the most out of non-significant results. *Front
+- **204**: Dienes Z. Using Bayes to get the most out of non-significant results. *Front
   Psychol*. 2014;5:781. doi:10.3389/fpsyg.2014.00781. PMID: 25120503.
-- **205** — Hoekstra R, Monden R, van Ravenzwaaij D, Wagenmakers EJ. Bayesian reanalysis of
+- **205**: Hoekstra R, Monden R, van Ravenzwaaij D, Wagenmakers EJ. Bayesian reanalysis of
   null results reported in medicine. *PLoS One*. 2018;13(4):e0195474.
   doi:10.1371/journal.pone.0195474. PMID: 29694370.
-- **250** — Morey RD, Hoekstra R, Rouder JN, Lee MD, Wagenmakers EJ. The fallacy of placing
+- **250**: Morey RD, Hoekstra R, Rouder JN, Lee MD, Wagenmakers EJ. The fallacy of placing
   confidence in confidence intervals. *Psychon Bull Rev*. 2016;23(1):103-123.
   doi:10.3758/s13423-015-0947-8.
 

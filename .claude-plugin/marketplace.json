@@ -11,7 +11,7 @@
     {
       "name": "biostat-methods",
       "source": "./plugins/biostat-methods",
-      "description": "Biostatistics and Bayesian methods reference for trial design, peer review, and expert-witness work. 169 verified sources, 136 read in full, across 20 topic modules, each entry carrying the source's own formulas, thresholds, and worked numbers.",
+      "description": "Biostatistics and Bayesian methods reference for trial design, peer review, and expert-witness work. 55 reference modules and a 253-entry AMA reference list, each entry carrying the source's own formulas, thresholds, and worked numbers.",
       "category": "research",
       "keywords": [
         "biostatistics",
