@@ -12,12 +12,12 @@ R = json.load(open("results/bayes_R.json"))
 X = json.load(open("results/tox.json"))["primary"]
 EV, OK = "#D55E00", "#C9D3DB"
 fig, axs = plt.subplots(3, 2, figsize=(174 / 25.4, 10.3))
-fig.subplots_adjust(left=0.03, right=0.97, top=0.945, bottom=0.012, hspace=0.25, wspace=0.10)
+fig.subplots_adjust(left=0.03, right=0.97, top=0.945, bottom=0.032, hspace=0.25, wspace=0.10)
 for i, (o, w, rest) in enumerate(
     [
         ("os", "die within 5 years", "are alive"),
         ("pfs", "have tumor growth within 5 years", "do not"),
-        ("tox", "have a serious side effect", "do not"),
+        ("tox", "have a severe side effect", "do not"),
     ]
 ):
     for j, (k, t) in enumerate([("tmz", "Temozolomide + radiation"), ("pcv", "PCV + radiation")]):
@@ -69,10 +69,18 @@ for i, (o, w, rest) in enumerate(
         [
             "A  Survival",
             "B  Tumor growth",
-            "C  Serious side effects during treatment (from other glioma patients)",
+            "C  Severe side effects, grade 3 or higher (from other glioma patients)",
         ][i],
         fontsize=11,
         fontweight="bold",
     )
+fig.text(
+    0.5,
+    0.012,
+    "Panel C counts side effects during treatment, mostly low blood counts or liver problems.",
+    ha="center",
+    color="#444444",
+    fontsize=8,
+)
 for ext in ("pdf", "eps", "png"):  # PNG is a preview only
     fig.savefig(f"figures/icon_array.{ext}", dpi=200)

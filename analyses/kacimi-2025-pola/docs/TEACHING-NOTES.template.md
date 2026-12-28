@@ -31,9 +31,9 @@ Picture two buses, each with 100 similar passengers. Everyone on the first bus g
 |---|---|---|
 | Die | {{n(B["os"]["primary"]["y5"]["tmz"][0],100)}} | {{n(B["os"]["primary"]["y5"]["pcv"][0],100)}} |
 | Have tumor growth | {{n(B["pfs"]["primary"]["y5"]["tmz"][0],100)}} | {{n(B["pfs"]["primary"]["y5"]["pcv"][0],100)}} |
-| Have a serious side effect during treatment | {{n(T["primary"]["tmz"][0],100)}} | {{n(T["primary"]["pcv"][0],100)}} |
+| Have a severe side effect (grade 3 or higher) during treatment | {{n(T["primary"]["tmz"][0],100)}} | {{n(T["primary"]["pcv"][0],100)}} |
 
-The last row comes from **different passengers**, mostly people with another brain tumor (astrocytoma), because this study did not report side effects.
+The last row comes from **different passengers**, mostly people with another brain tumor (astrocytoma), because this study did not report side effects. Most of these side effects were low blood counts or liver problems.
 
 *Question 3: Why is it wrong to subtract the side-effect row from the deaths row?*
 

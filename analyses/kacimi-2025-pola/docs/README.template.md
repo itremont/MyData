@@ -2,7 +2,7 @@
 
 **Question.** In adults with IDH-mutant, 1p/19q-codeleted grade 3 oligodendroglioma treated with radiotherapy (RT), does PCV (procarbazine, lomustine, vincristine) give better survival and progression-free survival than temozolomide?
 
-**Answer.** PCV very likely delays progression. A survival benefit is probable but less certain, because it weakens under a skeptical prior and after 2 years. PCV also causes many more serious side effects. Treatment was not randomized, so hidden differences between the groups could explain part of the benefit.
+**Answer.** PCV very likely delays progression. A survival benefit is probable but less certain, because it weakens under a skeptical prior and after 2 years. PCV also causes many more severe side effects. Treatment was not randomized, so hidden differences between the groups could explain part of the benefit.
 
 ## Results at 5 years (patient-level)
 
@@ -12,7 +12,7 @@ Expected outcomes per 1000 similar patients, with 95% credible intervals (CrI). 
 |---|---|---|---|---|---|
 | Deaths, 5 y | {{per(B["os"]["primary"]["y5"]["tmz"])}} | {{per(B["os"]["primary"]["y5"]["pcv"])}} | {{per(B["os"]["primary"]["y5"]["rd"])}} fewer | {{hr(B["os"]["primary"]["y5"]["rr"])}} | NNT {{nnt(B["os"]["primary"]["y5"]["rd"])}} |
 | Progression, 5 y | {{per(B["pfs"]["primary"]["y5"]["tmz"])}} | {{per(B["pfs"]["primary"]["y5"]["pcv"])}} | {{per(B["pfs"]["primary"]["y5"]["rd"])}} fewer | {{hr(B["pfs"]["primary"]["y5"]["rr"])}} | NNT {{nnt(B["pfs"]["primary"]["y5"]["rd"])}} |
-| Serious (grade 3 or higher) side effects, during treatment\* | {{per(T["primary"]["tmz"])}} | {{per(T["primary"]["pcv"])}} | {{per(T["primary"]["rd"])}} more | {{hr(T["primary"]["rr"])}} | NNH {{nnt(T["primary"]["rd"])}} |
+| Severe (grade 3 or higher) side effects, during treatment\* | {{per(T["primary"]["tmz"])}} | {{per(T["primary"]["pcv"])}} | {{per(T["primary"]["rd"])}} more | {{hr(T["primary"]["rr"])}} | NNH {{nnt(T["primary"]["rd"])}} |
 
 NNT, number needed to treat; NNH, number needed to harm.
 
@@ -37,7 +37,7 @@ With the skeptical prior, the 5-year survival difference is {{n(B["os"]["skeptic
 
 ![Icon array of benefits and harms](figures/icon_array.png)
 
-**Figure 2.** Expected outcomes for 100 similar patients per treatment. Panel C comes from other glioma patients.
+**Figure 2.** Expected outcomes for 100 similar patients per treatment. Panel C shows grade 3 or higher side effects and comes from other glioma patients.
 
 ## Data source
 
@@ -119,20 +119,22 @@ The survival benefit looks concentrated in the first 2 years, but the early and 
 
 ## Side effects
 
-- **Data:** the POLA network's grade 3 IDH-mutant **astrocytoma** cohort.<sup>9</sup> Serious toxicity affected 28 of 60 PCV patients and 5 of 58 temozolomide patients with records.
-- **Prior, at half weight:** early results of a randomized trial in high-risk grade 2 and grade 3 gliomas:<sup>10</sup> 11 of 16 with PCV and 5 of 30 with temozolomide.
-- **Missing records:** 14 temozolomide and 7 PCV patients. If all 14 had serious toxicity and none of the 7 did, the excess with PCV falls to {{per(T["missing: worst case for the PCV excess"]["rd"])}} per 1000.
-- **Outside check:** 65% of patients given PCV plus RT in RTOG 9402 had grade 3 or 4 toxicity.<sup>11</sup>
+- **Data:** the POLA network's grade 3 IDH-mutant **astrocytoma** cohort.<sup>9</sup> Severe toxicity affected 28 of 60 PCV patients and 5 of 58 temozolomide patients with records.
+- **Definition:** severe means grade 3 or higher on the Common Terminology Criteria for Adverse Events, version 4.0.<sup>10</sup> "Serious" is a separate regulatory term, defined by outcomes such as death or hospitalization.<sup>11</sup> The cohort did not report serious events.
+- **Type:** blood toxicity affected 16 of 60 PCV and 3 of 58 temozolomide patients. Liver toxicity affected 11 of 56 PCV and 0 of 56 temozolomide patients. The paper does not say how many events caused symptoms.
+- **Prior, at half weight:** early results of a randomized trial in high-risk grade 2 and grade 3 gliomas:<sup>12</sup> 11 of 16 with PCV and 5 of 30 with temozolomide.
+- **Missing records:** 14 temozolomide and 7 PCV patients. If all 14 had severe toxicity and none of the 7 did, the excess with PCV falls to {{per(T["missing: worst case for the PCV excess"]["rd"])}} per 1000.
+- **Outside check:** 65% of patients given PCV plus RT in RTOG 9402 had grade 3 or 4 toxicity.<sup>13</sup>
 
 A low blood count is not equivalent to a death. Do not subtract one row of the table from another.
 
 ## Limits, and what would fix them
 
-1. **Confounding by indication.** Physicians and patients chose the regimen. PCV patients enrolled later (median {{int(ARMS.median_year["RT-PCV"])}} vs {{int(ARMS.median_year["RT-TMZ"])}}; standardized difference {{f"{BAL.raw['yr']:.2f}"}} before weighting). Weighting cannot balance frailty, tumor size, or center, which Table S1 lacks. *Fix:* randomized data. CODEL compares these regimens; its registry record listed it as active and not recruiting, last verified in January 2026, with completion of the primary endpoint expected in October 2029.<sup>12</sup>
+1. **Confounding by indication.** Physicians and patients chose the regimen. PCV patients enrolled later (median {{int(ARMS.median_year["RT-PCV"])}} vs {{int(ARMS.median_year["RT-TMZ"])}}; standardized difference {{f"{BAL.raw['yr']:.2f}"}} before weighting). Weighting cannot balance frailty, tumor size, or center, which Table S1 lacks. *Fix:* randomized data. CODEL compares these regimens; its registry record listed it as active and not recruiting, last verified in January 2026, with completion of the primary endpoint expected in October 2029.<sup>14</sup>
 2. **Immortal time.** Patients who had RT first had to stay well enough to start PCV. Table S1 has no treatment start dates, so the landmark analyses are only a partial test. *Fix:* request the dates from the authors.
 3. **Post hoc priors.** *Fix:* weigh the skeptical results, or change the priors in the code.
 4. **Borrowed toxicity data.** Harm in codeleted oligodendroglioma may differ. *Fix:* request toxicity records for these patients.
-5. **One hazard ratio may hide a changing effect.**<sup>13</sup> The 5-year risks assume a constant ratio. *Fix:* a model that lets the ratio vary over time.
+5. **One hazard ratio may hide a changing effect.**<sup>15</sup> The 5-year risks assume a constant ratio. *Fix:* a model that lets the ratio vary over time.
 6. **Uncounted deaths.** Five patients died without a recorded progression. Counting them moves the progression hazard ratio from {{f"{F.loc[('PFS','Paper model, complete case')].hr:.2f}"}} to {{f"{F.loc[('PFS','5 uncounted deaths added')].hr:.2f}"}}.
 7. **Few patients at 10 years.** Only {{KM.loc[("OS","RT-PCV",120)].at_risk.astype(int)}} PCV and {{KM.loc[("OS","RT-TMZ",120)].at_risk.astype(int)}} temozolomide patients were still followed for survival.
 
@@ -156,7 +158,9 @@ A low blood count is not equivalent to a death. Do not subtract one row of the t
 7. van Buuren S, Groothuis-Oudshoorn K. mice: multivariate imputation by chained equations in R. *J Stat Softw*. 2011;45(3):1-67. [doi:10.18637/jss.v045.i03](https://doi.org/10.18637/jss.v045.i03)
 8. Suissa S. Immortal time bias in pharmacoepidemiology. *Am J Epidemiol*. 2008;167(4):492-499. [doi:10.1093/aje/kwm324](https://doi.org/10.1093/aje/kwm324)
 9. Esteyrie V, Dehais C, Martin E, et al. Radiotherapy plus procarbazine, lomustine, and vincristine versus radiotherapy plus temozolomide for IDH-mutant anaplastic astrocytoma: a retrospective multicenter analysis of the French POLA cohort. *Oncologist*. 2021;26(5):e838-e846. [doi:10.1002/onco.13701](https://doi.org/10.1002/onco.13701)
-10. Menon N, Chatterjee A, Gupta T, et al. CTNI-34. Toxicity profile and compliance of patients with high risk grade 2 or grade 3 gliomas receiving adjuvant PCV versus adjuvant temozolomide. *Neuro Oncol*. 2021;23(suppl 6):vi67. Conference abstract. [doi:10.1093/neuonc/noab196.259](https://doi.org/10.1093/neuonc/noab196.259)
-11. Intergroup Radiation Therapy Oncology Group Trial 9402; Cairncross G, Berkey B, Shaw E, et al. Phase III trial of chemotherapy plus radiotherapy compared with radiotherapy alone for pure and mixed anaplastic oligodendroglioma. *J Clin Oncol*. 2006;24(18):2707-2714. [doi:10.1200/JCO.2005.04.3414](https://doi.org/10.1200/JCO.2005.04.3414)
-12. Radiation therapy with concomitant and adjuvant temozolomide versus radiation therapy with adjuvant PCV chemotherapy in patients with anaplastic glioma or low grade glioma (CODEL). ClinicalTrials.gov identifier: NCT00887146. Accessed December 26, 2026. <https://clinicaltrials.gov/study/NCT00887146>
-13. Hernán MA. The hazards of hazard ratios. *Epidemiology*. 2010;21(1):13-15. [doi:10.1097/EDE.0b013e3181c1ea43](https://doi.org/10.1097/EDE.0b013e3181c1ea43)
+10. National Cancer Institute. Common Terminology Criteria for Adverse Events (CTCAE), version 4. Accessed December 28, 2026. <https://dctd.cancer.gov/research/ctep-trials/for-sites/adverse-events/ctcae-v4.pdf>
+11. US Food and Drug Administration. What is a serious adverse event? Accessed December 28, 2026. <https://www.fda.gov/safety/reporting-serious-problems-fda/what-serious-adverse-event>
+12. Menon N, Chatterjee A, Gupta T, et al. CTNI-34. Toxicity profile and compliance of patients with high risk grade 2 or grade 3 gliomas receiving adjuvant PCV versus adjuvant temozolomide. *Neuro Oncol*. 2021;23(suppl 6):vi67. Conference abstract. [doi:10.1093/neuonc/noab196.259](https://doi.org/10.1093/neuonc/noab196.259)
+13. Intergroup Radiation Therapy Oncology Group Trial 9402; Cairncross G, Berkey B, Shaw E, et al. Phase III trial of chemotherapy plus radiotherapy compared with radiotherapy alone for pure and mixed anaplastic oligodendroglioma. *J Clin Oncol*. 2006;24(18):2707-2714. [doi:10.1200/JCO.2005.04.3414](https://doi.org/10.1200/JCO.2005.04.3414)
+14. Radiation therapy with concomitant and adjuvant temozolomide versus radiation therapy with adjuvant PCV chemotherapy in patients with anaplastic glioma or low grade glioma (CODEL). ClinicalTrials.gov identifier: NCT00887146. Accessed December 26, 2026. <https://clinicaltrials.gov/study/NCT00887146>
+15. Hernán MA. The hazards of hazard ratios. *Epidemiology*. 2010;21(1):13-15. [doi:10.1097/EDE.0b013e3181c1ea43](https://doi.org/10.1097/EDE.0b013e3181c1ea43)
