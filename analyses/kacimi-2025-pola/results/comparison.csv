@@ -1,0 +1,1091 @@
+file,quantity,saved,rerun,difference,allowed,ok
+freq_R.csv,OS / Unadjusted / n,305.0,305.0,0.0,0.00305,True
+freq_R.csv,OS / Unadjusted / events,64.0,64.0,0.0,0.00064,True
+freq_R.csv,OS / Unadjusted / b,-0.728916200065961,-0.728916200065961,0.0,7.289162000659611e-06,True
+freq_R.csv,OS / Unadjusted / se,0.25304843984348,0.25304843984348,0.0,2.5304843984348003e-06,True
+freq_R.csv,"OS / Paper model, complete case / n",259.0,259.0,0.0,0.0025900000000000003,True
+freq_R.csv,"OS / Paper model, complete case / events",55.0,55.0,0.0,0.00055,True
+freq_R.csv,"OS / Paper model, complete case / b",-0.640284916980604,-0.640284916980604,0.0,6.40284916980604e-06,True
+freq_R.csv,"OS / Paper model, complete case / se",0.286527246074955,0.286527246074955,0.0,2.8652724607495504e-06,True
+freq_R.csv,OS / + enrollment year / n,259.0,259.0,0.0,0.0025900000000000003,True
+freq_R.csv,OS / + enrollment year / events,55.0,55.0,0.0,0.00055,True
+freq_R.csv,OS / + enrollment year / b,-0.662434198903547,-0.662434198903547,0.0,6.624341989035471e-06,True
+freq_R.csv,OS / + enrollment year / se,0.308442903598627,0.308442903598627,0.0,3.0844290359862704e-06,True
+freq_R.csv,OS / + enhancement / n,235.0,235.0,0.0,0.00235,True
+freq_R.csv,OS / + enhancement / events,51.0,51.0,0.0,0.00051,True
+freq_R.csv,OS / + enhancement / b,-0.714145310899016,-0.714145310899016,0.0,7.141453108990161e-06,True
+freq_R.csv,OS / + enhancement / se,0.301496078336485,0.301496078336485,0.0,3.01496078336485e-06,True
+freq_R.csv,OS / + RT dose / n,236.0,236.0,0.0,0.00236,True
+freq_R.csv,OS / + RT dose / events,45.0,45.0,0.0,0.00045000000000000004,True
+freq_R.csv,OS / + RT dose / b,-0.583715056960041,-0.583715056960041,0.0,5.83715056960041e-06,True
+freq_R.csv,OS / + RT dose / se,0.318258586563779,0.318258586563779,0.0,3.18258586563779e-06,True
+freq_R.csv,OS / Overlap weights / n,235.0,235.0,0.0,0.00235,True
+freq_R.csv,OS / Overlap weights / events,51.0,51.0,0.0,0.00051,True
+freq_R.csv,OS / Overlap weights / b,-0.671042970570401,-0.671042970570401,0.0,6.71042970570401e-06,True
+freq_R.csv,OS / Overlap weights / se,0.308960781544146,0.308960781544146,0.0,3.0896078154414606e-06,True
+freq_R.csv,OS / ATE weights / n,235.0,235.0,0.0,0.00235,True
+freq_R.csv,OS / ATE weights / events,51.0,51.0,0.0,0.00051,True
+freq_R.csv,OS / ATE weights / b,-0.915311634090257,-0.915311634090256,9.992007221626409e-16,9.15311634090257e-06,True
+freq_R.csv,OS / ATE weights / se,0.313305666775807,0.313305666775807,0.0,3.1330566677580705e-06,True
+freq_R.csv,OS / Landmark 6 mo / n,257.0,257.0,0.0,0.0025700000000000002,True
+freq_R.csv,OS / Landmark 6 mo / events,53.0,53.0,0.0,0.0005300000000000001,True
+freq_R.csv,OS / Landmark 6 mo / b,-0.633107797202036,-0.633107797202036,0.0,6.3310779720203605e-06,True
+freq_R.csv,OS / Landmark 6 mo / se,0.29347939336303,0.29347939336303,0.0,2.9347939336303e-06,True
+freq_R.csv,OS / Landmark 12 mo / n,254.0,254.0,0.0,0.00254,True
+freq_R.csv,OS / Landmark 12 mo / events,51.0,51.0,0.0,0.00051,True
+freq_R.csv,OS / Landmark 12 mo / b,-0.667763029545204,-0.667763029545204,0.0,6.67763029545204e-06,True
+freq_R.csv,OS / Landmark 12 mo / se,0.299025854037313,0.299025854037313,0.0,2.9902585403731307e-06,True
+freq_R.csv,OS / Landmark 24 mo / n,235.0,235.0,0.0,0.00235,True
+freq_R.csv,OS / Landmark 24 mo / events,41.0,41.0,0.0,0.00041000000000000005,True
+freq_R.csv,OS / Landmark 24 mo / b,-0.390953930719417,-0.390953930719417,0.0,3.90953930719417e-06,True
+freq_R.csv,OS / Landmark 24 mo / se,0.335267629171769,0.335267629171769,0.0,3.3526762917176903e-06,True
+freq_R.csv,"OS / PCV first vs TMZ, unadjusted / n",153.0,153.0,0.0,0.0015300000000000001,True
+freq_R.csv,"OS / PCV first vs TMZ, unadjusted / events",41.0,41.0,0.0,0.00041000000000000005,True
+freq_R.csv,"OS / PCV first vs TMZ, unadjusted / b",-0.910004756466966,-0.910004756466966,0.0,9.10004756466966e-06,True
+freq_R.csv,"OS / PCV first vs TMZ, unadjusted / se",0.416201442593601,0.416201442593601,0.0,4.16201442593601e-06,True
+freq_R.csv,"OS / PCV first vs TMZ, adjusted / n",133.0,133.0,0.0,0.00133,True
+freq_R.csv,"OS / PCV first vs TMZ, adjusted / events",35.0,35.0,0.0,0.00035000000000000005,True
+freq_R.csv,"OS / PCV first vs TMZ, adjusted / b",-0.88843196090047,-0.88843196090047,0.0,8.884319609004701e-06,True
+freq_R.csv,"OS / PCV first vs TMZ, adjusted / se",0.465941808272992,0.465941808272992,0.0,4.6594180827299204e-06,True
+freq_R.csv,"OS / RT first then PCV vs TMZ, adjusted / n",213.0,213.0,0.0,0.0021300000000000004,True
+freq_R.csv,"OS / RT first then PCV vs TMZ, adjusted / events",49.0,49.0,0.0,0.0004900000000000001,True
+freq_R.csv,"OS / RT first then PCV vs TMZ, adjusted / b",-0.592842128522331,-0.592842128522331,0.0,5.92842128522331e-06,True
+freq_R.csv,"OS / RT first then PCV vs TMZ, adjusted / se",0.312274585877631,0.312274585877631,0.0,3.1227458587763102e-06,True
+freq_R.csv,"OS / PCV first vs RT first, within PCV / n",207.0,207.0,0.0,0.0020700000000000002,True
+freq_R.csv,"OS / PCV first vs RT first, within PCV / events",30.0,30.0,0.0,0.00030000000000000003,True
+freq_R.csv,"OS / PCV first vs RT first, within PCV / b",-0.185114541462632,-0.185114541462632,0.0,1.8511454146263202e-06,True
+freq_R.csv,"OS / PCV first vs RT first, within PCV / se",0.432302096259802,0.432302096259802,0.0,4.32302096259802e-06,True
+freq_R.csv,"OS / Multiple imputation, n=305 / n",305.0,305.0,0.0,0.00305,True
+freq_R.csv,"OS / Multiple imputation, n=305 / events",64.0,64.0,0.0,0.00064,True
+freq_R.csv,"OS / Multiple imputation, n=305 / b",-0.720247706166855,-0.717968919749781,0.002278786417073908,0.014528932147228871,True
+freq_R.csv,"OS / Multiple imputation, n=305 / se",0.263515760143322,0.26307816463781,0.00043759550551203397,0.014528932147228871,True
+freq_R.csv,OS / MI + enhancement + year / n,305.0,305.0,0.0,0.00305,True
+freq_R.csv,OS / MI + enhancement + year / events,64.0,64.0,0.0,0.00064,True
+freq_R.csv,OS / MI + enhancement + year / b,-0.75832736761765,-0.760859388430923,0.0025320208132730837,0.017430375307637004,True
+freq_R.csv,OS / MI + enhancement + year / se,0.289187926951383,0.28909342329197,9.450365941299221e-05,0.017430375307637004,True
+freq_R.csv,OS / MI + enhancement + year + dose / n,305.0,305.0,0.0,0.00305,True
+freq_R.csv,OS / MI + enhancement + year + dose / events,64.0,64.0,0.0,0.00064,True
+freq_R.csv,OS / MI + enhancement + year + dose / b,-0.779866995172631,-0.782004468678094,0.0021374735054630056,0.02057886078193396,True
+freq_R.csv,OS / MI + enhancement + year + dose / se,0.291622267824589,0.2917682458763,0.0001459780517110154,0.02057886078193396,True
+freq_R.csv,"OS / HR, first 24 mo / n",494.0,494.0,0.0,0.004940000000000001,True
+freq_R.csv,"OS / HR, first 24 mo / events",55.0,55.0,0.0,0.00055,True
+freq_R.csv,"OS / HR, first 24 mo / b",-1.396326945713,-1.396326945713,0.0,1.3963269457130001e-05,True
+freq_R.csv,"OS / HR, first 24 mo / se",0.600524594287663,0.600524594287663,0.0,6.0052459428766305e-06,True
+freq_R.csv,"OS / HR, after 24 mo / n",494.0,494.0,0.0,0.004940000000000001,True
+freq_R.csv,"OS / HR, after 24 mo / events",55.0,55.0,0.0,0.00055,True
+freq_R.csv,"OS / HR, after 24 mo / b",-0.395924404443925,-0.395924404443925,0.0,3.95924404443925e-06,True
+freq_R.csv,"OS / HR, after 24 mo / se",0.329924895522971,0.329924895522971,0.0,3.29924895522971e-06,True
+freq_R.csv,PFS / Unadjusted / n,305.0,305.0,0.0,0.00305,True
+freq_R.csv,PFS / Unadjusted / events,111.0,111.0,0.0,0.00111,True
+freq_R.csv,PFS / Unadjusted / b,-0.952318306975043,-0.952318306975043,0.0,9.523183069750431e-06,True
+freq_R.csv,PFS / Unadjusted / se,0.190636773380202,0.190636773380202,0.0,1.9063677338020202e-06,True
+freq_R.csv,"PFS / Paper model, complete case / n",259.0,259.0,0.0,0.0025900000000000003,True
+freq_R.csv,"PFS / Paper model, complete case / events",94.0,94.0,0.0,0.0009400000000000001,True
+freq_R.csv,"PFS / Paper model, complete case / b",-0.972924388006106,-0.972924388006106,0.0,9.729243880061062e-06,True
+freq_R.csv,"PFS / Paper model, complete case / se",0.21410123910321,0.21410123910321,0.0,2.1410123910321e-06,True
+freq_R.csv,PFS / + enrollment year / n,259.0,259.0,0.0,0.0025900000000000003,True
+freq_R.csv,PFS / + enrollment year / events,94.0,94.0,0.0,0.0009400000000000001,True
+freq_R.csv,PFS / + enrollment year / b,-0.926984782275074,-0.926984782275074,0.0,9.269847822750741e-06,True
+freq_R.csv,PFS / + enrollment year / se,0.224838943766733,0.224838943766733,0.0,2.2483894376673303e-06,True
+freq_R.csv,PFS / + enhancement / n,235.0,235.0,0.0,0.00235,True
+freq_R.csv,PFS / + enhancement / events,85.0,85.0,0.0,0.0008500000000000001,True
+freq_R.csv,PFS / + enhancement / b,-1.05849591833106,-1.05849591833106,0.0,1.0584959183310602e-05,True
+freq_R.csv,PFS / + enhancement / se,0.22661381332926,0.22661381332926,0.0,2.2661381332926003e-06,True
+freq_R.csv,PFS / + RT dose / n,236.0,236.0,0.0,0.00236,True
+freq_R.csv,PFS / + RT dose / events,83.0,83.0,0.0,0.0008300000000000001,True
+freq_R.csv,PFS / + RT dose / b,-0.971295623483571,-0.971295623483571,0.0,9.71295623483571e-06,True
+freq_R.csv,PFS / + RT dose / se,0.229339400535084,0.229339400535084,0.0,2.2933940053508403e-06,True
+freq_R.csv,PFS / Overlap weights / n,235.0,235.0,0.0,0.00235,True
+freq_R.csv,PFS / Overlap weights / events,85.0,85.0,0.0,0.0008500000000000001,True
+freq_R.csv,PFS / Overlap weights / b,-0.902165791499707,-0.902165791499706,9.992007221626409e-16,9.021657914997071e-06,True
+freq_R.csv,PFS / Overlap weights / se,0.239197505783349,0.239197505783349,0.0,2.3919750578334903e-06,True
+freq_R.csv,PFS / ATE weights / n,235.0,235.0,0.0,0.00235,True
+freq_R.csv,PFS / ATE weights / events,85.0,85.0,0.0,0.0008500000000000001,True
+freq_R.csv,PFS / ATE weights / b,-0.976159517070534,-0.976159517070534,0.0,9.761595170705341e-06,True
+freq_R.csv,PFS / ATE weights / se,0.238236415317696,0.238236415317696,0.0,2.38236415317696e-06,True
+freq_R.csv,PFS / Landmark 6 mo / n,257.0,257.0,0.0,0.0025700000000000002,True
+freq_R.csv,PFS / Landmark 6 mo / events,92.0,92.0,0.0,0.00092,True
+freq_R.csv,PFS / Landmark 6 mo / b,-0.9776609020862,-0.9776609020862,0.0,9.776609020862002e-06,True
+freq_R.csv,PFS / Landmark 6 mo / se,0.216782021862095,0.216782021862095,0.0,2.16782021862095e-06,True
+freq_R.csv,PFS / Landmark 12 mo / n,242.0,242.0,0.0,0.0024200000000000003,True
+freq_R.csv,PFS / Landmark 12 mo / events,78.0,78.0,0.0,0.0007800000000000001,True
+freq_R.csv,PFS / Landmark 12 mo / b,-0.926424696933157,-0.926424696933157,0.0,9.26424696933157e-06,True
+freq_R.csv,PFS / Landmark 12 mo / se,0.236167585960038,0.236167585960038,0.0,2.3616758596003803e-06,True
+freq_R.csv,PFS / Landmark 24 mo / n,208.0,208.0,0.0,0.0020800000000000003,True
+freq_R.csv,PFS / Landmark 24 mo / events,53.0,53.0,0.0,0.0005300000000000001,True
+freq_R.csv,PFS / Landmark 24 mo / b,-0.602119014877668,-0.602119014877668,0.0,6.0211901487766795e-06,True
+freq_R.csv,PFS / Landmark 24 mo / se,0.291410295506008,0.291410295506008,0.0,2.91410295506008e-06,True
+freq_R.csv,"PFS / PCV first vs TMZ, unadjusted / n",153.0,153.0,0.0,0.0015300000000000001,True
+freq_R.csv,"PFS / PCV first vs TMZ, unadjusted / events",72.0,72.0,0.0,0.00072,True
+freq_R.csv,"PFS / PCV first vs TMZ, unadjusted / b",-0.978764552358774,-0.978764552358774,0.0,9.78764552358774e-06,True
+freq_R.csv,"PFS / PCV first vs TMZ, unadjusted / se",0.29839100300754,0.29839100300754,0.0,2.9839100300754004e-06,True
+freq_R.csv,"PFS / PCV first vs TMZ, adjusted / n",133.0,133.0,0.0,0.00133,True
+freq_R.csv,"PFS / PCV first vs TMZ, adjusted / events",61.0,61.0,0.0,0.0006100000000000001,True
+freq_R.csv,"PFS / PCV first vs TMZ, adjusted / b",-0.991292722210807,-0.991292722210807,0.0,9.912927222108072e-06,True
+freq_R.csv,"PFS / PCV first vs TMZ, adjusted / se",0.345367830718816,0.345367830718816,0.0,3.45367830718816e-06,True
+freq_R.csv,"PFS / RT first then PCV vs TMZ, adjusted / n",213.0,213.0,0.0,0.0021300000000000004,True
+freq_R.csv,"PFS / RT first then PCV vs TMZ, adjusted / events",83.0,83.0,0.0,0.0008300000000000001,True
+freq_R.csv,"PFS / RT first then PCV vs TMZ, adjusted / b",-0.970042781303693,-0.970042781303693,0.0,9.700427813036931e-06,True
+freq_R.csv,"PFS / RT first then PCV vs TMZ, adjusted / se",0.233736095292029,0.233736095292029,0.0,2.33736095292029e-06,True
+freq_R.csv,"PFS / PCV first vs RT first, within PCV / n",207.0,207.0,0.0,0.0020700000000000002,True
+freq_R.csv,"PFS / PCV first vs RT first, within PCV / events",53.0,53.0,0.0,0.0005300000000000001,True
+freq_R.csv,"PFS / PCV first vs RT first, within PCV / b",-0.0304036145339709,-0.0304036145339709,0.0,3.0403614533970903e-07,True
+freq_R.csv,"PFS / PCV first vs RT first, within PCV / se",0.311666212185602,0.311666212185602,0.0,3.11666212185602e-06,True
+freq_R.csv,PFS / 5 uncounted deaths added / n,259.0,259.0,0.0,0.0025900000000000003,True
+freq_R.csv,PFS / 5 uncounted deaths added / events,98.0,98.0,0.0,0.0009800000000000002,True
+freq_R.csv,PFS / 5 uncounted deaths added / b,-0.892913721342015,-0.892913721342015,0.0,8.929137213420151e-06,True
+freq_R.csv,PFS / 5 uncounted deaths added / se,0.210068599684867,0.210068599684867,0.0,2.10068599684867e-06,True
+freq_R.csv,"PFS / Multiple imputation, n=305 / n",305.0,305.0,0.0,0.00305,True
+freq_R.csv,"PFS / Multiple imputation, n=305 / events",111.0,111.0,0.0,0.00111,True
+freq_R.csv,"PFS / Multiple imputation, n=305 / b",-0.99731942917155,-1.0020153738301,0.004695944658550055,0.010695963670268486,True
+freq_R.csv,"PFS / Multiple imputation, n=305 / se",0.196428844007116,0.196327675150646,0.00010116885646999085,0.010695963670268486,True
+freq_R.csv,PFS / MI + enhancement + year / n,305.0,305.0,0.0,0.00305,True
+freq_R.csv,PFS / MI + enhancement + year / events,111.0,111.0,0.0,0.00111,True
+freq_R.csv,PFS / MI + enhancement + year / b,-0.965645511754448,-0.970494189126594,0.004848677372146004,0.01167506768708655,True
+freq_R.csv,PFS / MI + enhancement + year / se,0.209185743361016,0.209131180119881,5.456324113500832e-05,0.01167506768708655,True
+freq_R.csv,PFS / MI + enhancement + year + dose / n,305.0,305.0,0.0,0.00305,True
+freq_R.csv,PFS / MI + enhancement + year + dose / events,111.0,111.0,0.0,0.00111,True
+freq_R.csv,PFS / MI + enhancement + year + dose / b,-0.978331202537408,-0.984181994404453,0.005850791867044958,0.012218351789399765,True
+freq_R.csv,PFS / MI + enhancement + year + dose / se,0.210270523846119,0.210348561040888,7.80371947690095e-05,0.012218351789399765,True
+freq_R.csv,"PFS / HR, first 24 mo / n",467.0,467.0,0.0,0.0046700000000000005,True
+freq_R.csv,"PFS / HR, first 24 mo / events",94.0,94.0,0.0,0.0009400000000000001,True
+freq_R.csv,"PFS / HR, first 24 mo / b",-1.37335523450018,-1.37335523450018,0.0,1.3733552345001802e-05,True
+freq_R.csv,"PFS / HR, first 24 mo / se",0.333824315711259,0.333824315711259,0.0,3.33824315711259e-06,True
+freq_R.csv,"PFS / HR, after 24 mo / n",467.0,467.0,0.0,0.0046700000000000005,True
+freq_R.csv,"PFS / HR, after 24 mo / events",94.0,94.0,0.0,0.0009400000000000001,True
+freq_R.csv,"PFS / HR, after 24 mo / b",-0.670274116500677,-0.670274116500677,0.0,6.702741165006771e-06,True
+freq_R.csv,"PFS / HR, after 24 mo / se",0.285656939192163,0.285656939192163,0.0,2.8565693919216302e-06,True
+bayes_R.json,os/primary/mean log HR,-0.483135,-0.483135,0.0,0.013027332952540195,True
+bayes_R.json,os/primary/p,0.990562,0.990562,0.0,0.005858981297672096,True
+bayes_R.json,os/primary/pimp,0.894562,0.894562,0.0,0.01860994527728139,True
+bayes_R.json,os/primary/hr median,0.621018,0.621018,0.0,0.010254167682266118,True
+bayes_R.json,os/primary/hr 2.5%,0.393325,0.393325,0.0,0.021902902169320428,True
+bayes_R.json,os/primary/hr 97.5%,0.924008,0.924008,0.0,0.021902902169320428,True
+bayes_R.json,os/primary/y2/tmz median,0.06962,0.06962,0.0,0.0013865887410740812,True
+bayes_R.json,os/primary/y2/tmz 2.5%,0.039565,0.039565,0.0,0.002961753550934237,True
+bayes_R.json,os/primary/y2/tmz 97.5%,0.111325,0.111325,0.0,0.002961753550934237,True
+bayes_R.json,os/primary/y2/pcv median,0.04397,0.04397,0.0,0.0009059394248224401,True
+bayes_R.json,os/primary/y2/pcv 2.5%,0.024801,0.024801,0.0,0.001935086611420732,True
+bayes_R.json,os/primary/y2/pcv 97.5%,0.071686,0.071686,0.0,0.001935086611420732,True
+bayes_R.json,os/primary/y2/rd median,0.024667,0.024667,0.0,0.0010233820999652533,True
+bayes_R.json,os/primary/y2/rd 2.5%,0.003939,0.003939,0.0,0.002185944165525781,True
+bayes_R.json,os/primary/y2/rd 97.5%,0.056902,0.056902,0.0,0.002185944165525781,True
+bayes_R.json,os/primary/y2/rr median,0.636974,0.636974,0.0,0.009938436633922328,True
+bayes_R.json,os/primary/y2/rr 2.5%,0.412692,0.412692,0.0,0.02122850065005809,True
+bayes_R.json,os/primary/y2/rr 97.5%,0.927035,0.927035,0.0,0.02122850065005809,True
+bayes_R.json,os/primary/y5/tmz median,0.178388,0.178388,0.0,0.0022330532474875747,True
+bayes_R.json,os/primary/y5/tmz 2.5%,0.12619,0.12619,0.0,0.00476980173663346,True
+bayes_R.json,os/primary/y5/tmz 97.5%,0.241757,0.241757,0.0,0.00476980173663346,True
+bayes_R.json,os/primary/y5/pcv median,0.11743,0.11743,0.0,0.0015475458789384502,True
+bayes_R.json,os/primary/y5/pcv 2.5%,0.081245,0.081245,0.0,0.0033055579974125295,True
+bayes_R.json,os/primary/y5/pcv 97.5%,0.161335,0.161335,0.0,0.0033055579974125295,True
+bayes_R.json,os/primary/y5/rd median,0.059715,0.059715,0.0,0.002191181204540145,True
+bayes_R.json,os/primary/y5/rd 2.5%,0.009796,0.009796,0.0,0.00468036305289775,True
+bayes_R.json,os/primary/y5/rd 97.5%,0.123196,0.123196,0.0,0.00468036305289775,True
+bayes_R.json,os/primary/y5/rr median,0.661771,0.661771,0.0,0.009439372893614894,True
+bayes_R.json,os/primary/y5/rr 2.5%,0.443895,0.443895,0.0,0.020162500500761415,True
+bayes_R.json,os/primary/y5/rr 97.5%,0.93241,0.93241,0.0,0.020162500500761415,True
+bayes_R.json,os/primary/y10/tmz median,0.357836,0.357836,0.0,0.003442705072424318,True
+bayes_R.json,os/primary/y10/tmz 2.5%,0.274333,0.274333,0.0,0.007353618034698343,True
+bayes_R.json,os/primary/y10/tmz 97.5%,0.452503,0.452503,0.0,0.007353618034698343,True
+bayes_R.json,os/primary/y10/pcv median,0.251102,0.251102,0.0,0.0027482127015814447,True
+bayes_R.json,os/primary/y10/pcv 2.5%,0.183531,0.183531,0.0,0.005870182330577966,True
+bayes_R.json,os/primary/y10/pcv 97.5%,0.325759,0.325759,0.0,0.005870182330577966,True
+bayes_R.json,os/primary/y10/rd median,0.105211,0.105211,0.0,0.0036810491655283983,True
+bayes_R.json,os/primary/y10/rd 2.5%,0.017682,0.017682,0.0,0.007862721017568658,True
+bayes_R.json,os/primary/y10/rd 97.5%,0.208187,0.208187,0.0,0.007862721017568658,True
+bayes_R.json,os/primary/y10/rr median,0.704818,0.704818,0.0,0.00857864831904487,True
+bayes_R.json,os/primary/y10/rr 2.5%,0.498393,0.498393,0.0,0.01832399280947984,True
+bayes_R.json,os/primary/y10/rr 97.5%,0.942363,0.942363,0.0,0.01832399280947984,True
+bayes_R.json,os/skeptical/mean log HR,-0.384918,-0.384918,0.0,0.013006446575473792,True
+bayes_R.json,os/skeptical/p,0.968938,0.968938,0.0,0.010963270247531274,True
+bayes_R.json,os/skeptical/pimp,0.790812,0.790812,0.0,0.02570291778480004,True
+bayes_R.json,os/skeptical/hr median,0.681766,0.681766,0.0,0.011454356982568276,True
+bayes_R.json,os/skeptical/hr 2.5%,0.451466,0.451466,0.0,0.024466506514765837,True
+bayes_R.json,os/skeptical/hr 97.5%,1.019886,1.019886,0.0,0.024466506514765837,True
+bayes_R.json,os/skeptical/y2/tmz median,0.066451,0.066451,0.0,0.001396741574069798,True
+bayes_R.json,os/skeptical/y2/tmz 2.5%,0.037871,0.037871,0.0,0.0029834400022130886,True
+bayes_R.json,os/skeptical/y2/tmz 97.5%,0.107184,0.107184,0.0,0.0029834400022130886,True
+bayes_R.json,os/skeptical/y2/pcv median,0.046173,0.046173,0.0,0.0009883166289188644,True
+bayes_R.json,os/skeptical/y2/pcv 2.5%,0.026025,0.026025,0.0,0.0021110443193706942,True
+bayes_R.json,os/skeptical/y2/pcv 97.5%,0.07507,0.07507,0.0,0.0021110443193706942,True
+bayes_R.json,os/skeptical/y2/rd median,0.01969,0.01969,0.0,0.0009896869119398956,True
+bayes_R.json,os/skeptical/y2/rd 2.5%,-0.001039,-0.001039,0.0,0.0021139712439036174,True
+bayes_R.json,os/skeptical/y2/rd 97.5%,0.048074,0.048074,0.0,0.0021139712439036174,True
+bayes_R.json,os/skeptical/y2/rr median,0.695683,0.695683,0.0,0.011039665007718209,True
+bayes_R.json,os/skeptical/y2/rr 2.5%,0.471029,0.471029,0.0,0.023580724456486093,True
+bayes_R.json,os/skeptical/y2/rr 97.5%,1.01887,1.01887,0.0,0.023580724456486093,True
+bayes_R.json,os/skeptical/y5/tmz median,0.17105,0.17105,0.0,0.0022590929211582654,True
+bayes_R.json,os/skeptical/y5/tmz 2.5%,0.120266,0.120266,0.0,0.004825422479594055,True
+bayes_R.json,os/skeptical/y5/tmz 97.5%,0.232373,0.232373,0.0,0.004825422479594055,True
+bayes_R.json,os/skeptical/y5/pcv median,0.122429,0.122429,0.0,0.001601760095481166,True
+bayes_R.json,os/skeptical/y5/pcv 2.5%,0.086738,0.086738,0.0,0.0034213595639477705,True
+bayes_R.json,os/skeptical/y5/pcv 97.5%,0.166225,0.166225,0.0,0.0034213595639477705,True
+bayes_R.json,os/skeptical/y5/rd median,0.047848,0.047848,0.0,0.0021833646330253857,True
+bayes_R.json,os/skeptical/y5/rd 2.5%,-0.002392,-0.002392,0.0,0.004663666856142223,True
+bayes_R.json,os/skeptical/y5/rd 97.5%,0.105957,0.105957,0.0,0.004663666856142223,True
+bayes_R.json,os/skeptical/y5/rr median,0.717374,0.717374,0.0,0.010389264202029857,True
+bayes_R.json,os/skeptical/y5/rr 2.5%,0.501622,0.501622,0.0,0.022191468335535775,True
+bayes_R.json,os/skeptical/y5/rr 97.5%,1.017187,1.017187,0.0,0.022191468335535775,True
+bayes_R.json,os/skeptical/y10/tmz median,0.346159,0.346159,0.0,0.00352886165235279,True
+bayes_R.json,os/skeptical/y10/tmz 2.5%,0.264226,0.264226,0.0,0.00753764848942556,True
+bayes_R.json,os/skeptical/y10/tmz 97.5%,0.439345,0.439345,0.0,0.00753764848942556,True
+bayes_R.json,os/skeptical/y10/pcv median,0.260457,0.260457,0.0,0.002863951967618223,True
+bayes_R.json,os/skeptical/y10/pcv 2.5%,0.194353,0.194353,0.0,0.006117401402832525,True
+bayes_R.json,os/skeptical/y10/pcv 97.5%,0.336476,0.336476,0.0,0.006117401402832525,True
+bayes_R.json,os/skeptical/y10/rd median,0.084167,0.084167,0.0,0.0036954920979543828,True
+bayes_R.json,os/skeptical/y10/rd 2.5%,-0.004373,-0.004373,0.0,0.007893571121230562,True
+bayes_R.json,os/skeptical/y10/rd 97.5%,0.179015,0.179015,0.0,0.007893571121230562,True
+bayes_R.json,os/skeptical/y10/rr median,0.754552,0.754552,0.0,0.009322176450622586,True
+bayes_R.json,os/skeptical/y10/rr 2.5%,0.552599,0.552599,0.0,0.019912168898529845,True
+bayes_R.json,os/skeptical/y10/rr 97.5%,1.01521,1.01521,0.0,0.019912168898529845,True
+bayes_R.json,os/vague/mean log HR,-0.70754,-0.70754,0.0,0.019193013831890676,True
+bayes_R.json,os/vague/p,0.995062,0.995062,0.0,0.004839326612880191,True
+bayes_R.json,os/vague/pimp,0.96,0.96,0.0,0.013528508937282432,True
+bayes_R.json,os/vague/hr median,0.493875,0.493875,0.0,0.012304284462597272,True
+bayes_R.json,os/vague/hr 2.5%,0.282701,0.282701,0.0,0.026281951612107772,True
+bayes_R.json,os/vague/hr 97.5%,0.841619,0.841619,0.0,0.026281951612107772,True
+bayes_R.json,os/vague/y2/tmz median,0.076534,0.076534,0.0,0.0017984722609969332,True
+bayes_R.json,os/vague/y2/tmz 2.5%,0.04308,0.04308,0.0,0.0038415367494894492,True
+bayes_R.json,os/vague/y2/tmz 97.5%,0.124775,0.124775,0.0,0.0038415367494894492,True
+bayes_R.json,os/vague/y2/pcv median,0.039181,0.039181,0.0,0.0009978279417583327,True
+bayes_R.json,os/vague/y2/pcv 2.5%,0.020914,0.020914,0.0,0.0021313604835957985,True
+bayes_R.json,os/vague/y2/pcv 97.5%,0.06624,0.06624,0.0,0.0021313604835957985,True
+bayes_R.json,os/vague/y2/rd median,0.036317,0.036317,0.0,0.0015076831050448128,True
+bayes_R.json,os/vague/y2/rd 2.5%,0.008306,0.008306,0.0,0.00322041111237572,True
+bayes_R.json,os/vague/y2/rd 97.5%,0.076792,0.076792,0.0,0.00322041111237572,True
+bayes_R.json,os/vague/y2/rr median,0.512465,0.512465,0.0,0.012073572799762974,True
+bayes_R.json,os/vague/y2/rr 2.5%,0.302087,0.302087,0.0,0.02578915150029371,True
+bayes_R.json,os/vague/y2/rr 97.5%,0.850525,0.850525,0.0,0.02578915150029371,True
+bayes_R.json,os/vague/y5/tmz median,0.19541,0.19541,0.0,0.002937038719978516,True
+bayes_R.json,os/vague/y5/tmz 2.5%,0.136026,0.136026,0.0,0.00627351470587411,True
+bayes_R.json,os/vague/y5/tmz 97.5%,0.26944,0.26944,0.0,0.00627351470587411,True
+bayes_R.json,os/vague/y5/pcv median,0.10607,0.10607,0.0,0.0018437560291696576,True
+bayes_R.json,os/vague/y5/pcv 2.5%,0.069035,0.069035,0.0,0.003938262878306388,True
+bayes_R.json,os/vague/y5/pcv 97.5%,0.152787,0.152787,0.0,0.003938262878306388,True
+bayes_R.json,os/vague/y5/rd median,0.089051,0.089051,0.0,0.0031951143710669187,True
+bayes_R.json,os/vague/y5/rd 2.5%,0.020959,0.020959,0.0,0.006824764296598938,True
+bayes_R.json,os/vague/y5/rd 97.5%,0.166096,0.166096,0.0,0.006824764296598938,True
+bayes_R.json,os/vague/y5/rr median,0.542694,0.542694,0.0,0.0116356609298107,True
+bayes_R.json,os/vague/y5/rr 2.5%,0.3328,0.3328,0.0,0.024853771746075653,True
+bayes_R.json,os/vague/y5/rr 97.5%,0.861346,0.861346,0.0,0.024853771746075653,True
+bayes_R.json,os/vague/y10/tmz median,0.384415,0.384415,0.0,0.00442768262397049,True
+bayes_R.json,os/vague/y10/tmz 2.5%,0.28909,0.28909,0.0,0.009457530084800967,True
+bayes_R.json,os/vague/y10/tmz 97.5%,0.490216,0.490216,0.0,0.009457530084800967,True
+bayes_R.json,os/vague/y10/pcv median,0.2282,0.2282,0.0,0.0033528260459280736,True
+bayes_R.json,os/vague/y10/pcv 2.5%,0.158798,0.158798,0.0,0.007161636434102364,True
+bayes_R.json,os/vague/y10/pcv 97.5%,0.311099,0.311099,0.0,0.007161636434102364,True
+bayes_R.json,os/vague/y10/rd median,0.155391,0.155391,0.0,0.005276560650582177,True
+bayes_R.json,os/vague/y10/rd 2.5%,0.037553,0.037553,0.0,0.01127073354964353,True
+bayes_R.json,os/vague/y10/rd 97.5%,0.277239,0.277239,0.0,0.01127073354964353,True
+bayes_R.json,os/vague/y10/rr median,0.594918,0.594918,0.0,0.010883690607378075,True
+bayes_R.json,os/vague/y10/rr 2.5%,0.388082,0.388082,0.0,0.023247563137359567,True
+bayes_R.json,os/vague/y10/rr 97.5%,0.88247,0.88247,0.0,0.023247563137359567,True
+bayes_R.json,pfs/primary/mean log HR,-0.962485,-0.962485,0.0,0.013194700863237251,True
+bayes_R.json,pfs/primary/p,1.0,1.0,0.0,0.0006665407638217694,True
+bayes_R.json,pfs/primary/pimp,0.995188,0.995188,0.0,0.004612791293195418,True
+bayes_R.json,pfs/primary/hr median,0.382035,0.382035,0.0,0.006435904655807193,True
+bayes_R.json,pfs/primary/hr 2.5%,0.259227,0.259227,0.0,0.013747092344804165,True
+bayes_R.json,pfs/primary/hr 97.5%,0.562014,0.562014,0.0,0.013747092344804165,True
+bayes_R.json,pfs/primary/y2/tmz median,0.244534,0.244534,0.0,0.0030520633766400102,True
+bayes_R.json,pfs/primary/y2/tmz 2.5%,0.177881,0.177881,0.0,0.006519207372503062,True
+bayes_R.json,pfs/primary/y2/tmz 97.5%,0.32147,0.32147,0.0,0.006519207372503062,True
+bayes_R.json,pfs/primary/y2/pcv median,0.104085,0.104085,0.0,0.0015663428416381412,True
+bayes_R.json,pfs/primary/y2/pcv 2.5%,0.071556,0.071556,0.0,0.0033457083097390692,True
+bayes_R.json,pfs/primary/y2/pcv 97.5%,0.145247,0.145247,0.0,0.0033457083097390692,True
+bayes_R.json,pfs/primary/y2/rd median,0.139608,0.139608,0.0,0.0027547194674560405,True
+bayes_R.json,pfs/primary/y2/rd 2.5%,0.079155,0.079155,0.0,0.005884080782486103,True
+bayes_R.json,pfs/primary/y2/rd 97.5%,0.208755,0.208755,0.0,0.005884080782486103,True
+bayes_R.json,pfs/primary/y2/rr median,0.426331,0.426331,0.0,0.006366143935960042,True
+bayes_R.json,pfs/primary/y2/rr 2.5%,0.301146,0.301146,0.0,0.013598083447210649,True
+bayes_R.json,pfs/primary/y2/rr 97.5%,0.600651,0.600651,0.0,0.013598083447210649,True
+bayes_R.json,pfs/primary/y5/tmz median,0.462264,0.462264,0.0,0.003793967144325857,True
+bayes_R.json,pfs/primary/y5/tmz 2.5%,0.373923,0.373923,0.0,0.00810391382028003,True
+bayes_R.json,pfs/primary/y5/tmz 97.5%,0.552416,0.552416,0.0,0.00810391382028003,True
+bayes_R.json,pfs/primary/y5/pcv median,0.220945,0.220945,0.0,0.002360131410404699,True
+bayes_R.json,pfs/primary/y5/pcv 2.5%,0.16834,0.16834,0.0,0.005041240692624437,True
+bayes_R.json,pfs/primary/y5/pcv 97.5%,0.279376,0.279376,0.0,0.005041240692624437,True
+bayes_R.json,pfs/primary/y5/rd median,0.24078,0.24078,0.0,0.004193273933798304,True
+bayes_R.json,pfs/primary/y5/rd 2.5%,0.141559,0.141559,0.0,0.008956833122593178,True
+bayes_R.json,pfs/primary/y5/rd 97.5%,0.338838,0.338838,0.0,0.008956833122593178,True
+bayes_R.json,pfs/primary/y5/rr median,0.478539,0.478539,0.0,0.006152844477195218,True
+bayes_R.json,pfs/primary/y5/rr 2.5%,0.352388,0.352388,0.0,0.013142475803288986,True
+bayes_R.json,pfs/primary/y5/rr 97.5%,0.641858,0.641858,0.0,0.013142475803288986,True
+bayes_R.json,pfs/primary/y10/tmz median,0.624651,0.624651,0.0,0.004146532976167627,True
+bayes_R.json,pfs/primary/y10/tmz 2.5%,0.52442,0.52442,0.0,0.008856994437094052,True
+bayes_R.json,pfs/primary/y10/tmz 97.5%,0.7195,0.7195,0.0,0.008856994437094052,True
+bayes_R.json,pfs/primary/y10/pcv median,0.332488,0.332488,0.0,0.0033196707693504395,True
+bayes_R.json,pfs/primary/y10/pcv 2.5%,0.257511,0.257511,0.0,0.007090816763332539,True
+bayes_R.json,pfs/primary/y10/pcv 97.5%,0.41369,0.41369,0.0,0.007090816763332539,True
+bayes_R.json,pfs/primary/y10/rd median,0.292049,0.292049,0.0,0.004845032907799883,True
+bayes_R.json,pfs/primary/y10/rd 2.5%,0.175698,0.175698,0.0,0.01034899029106055,True
+bayes_R.json,pfs/primary/y10/rd 97.5%,0.40364,0.40364,0.0,0.01034899029106055,True
+bayes_R.json,pfs/primary/y10/rr median,0.532436,0.532436,0.0,0.005993236541384049,True
+bayes_R.json,pfs/primary/y10/rr 2.5%,0.404405,0.404405,0.0,0.012801553252396328,True
+bayes_R.json,pfs/primary/y10/rr 97.5%,0.686366,0.686366,0.0,0.012801553252396328,True
+bayes_R.json,pfs/skeptical/mean log HR,-0.646046,-0.646046,0.0,0.01067295719755485,True
+bayes_R.json,pfs/skeptical/p,0.999875,0.999875,0.0,0.0006812786890834736,True
+bayes_R.json,pfs/skeptical/pimp,0.89275,0.89275,0.0,0.018856475559737795,True
+bayes_R.json,pfs/skeptical/hr median,0.52413,0.52413,0.0,0.007159581914312256,True
+bayes_R.json,pfs/skeptical/hr 2.5%,0.369519,0.369519,0.0,0.015292866968970979,True
+bayes_R.json,pfs/skeptical/hr 97.5%,0.737959,0.737959,0.0,0.015292866968970979,True
+bayes_R.json,pfs/skeptical/y2/tmz median,0.215174,0.215174,0.0,0.0025301244272858507,True
+bayes_R.json,pfs/skeptical/y2/tmz 2.5%,0.155283,0.155283,0.0,0.005404345776682577,True
+bayes_R.json,pfs/skeptical/y2/tmz 97.5%,0.285486,0.285486,0.0,0.005404345776682577,True
+bayes_R.json,pfs/skeptical/y2/pcv median,0.121147,0.121147,0.0,0.0015216734908371778,True
+bayes_R.json,pfs/skeptical/y2/pcv 2.5%,0.086071,0.086071,0.0,0.003250294576428212,True
+bayes_R.json,pfs/skeptical/y2/pcv 97.5%,0.164378,0.164378,0.0,0.003250294576428212,True
+bayes_R.json,pfs/skeptical/y2/rd median,0.093168,0.093168,0.0,0.002186117048529282,True
+bayes_R.json,pfs/skeptical/y2/rd 2.5%,0.041118,0.041118,0.0,0.004669546015658547,True
+bayes_R.json,pfs/skeptical/y2/rd 97.5%,0.153618,0.153618,0.0,0.004669546015658547,True
+bayes_R.json,pfs/skeptical/y2/rr median,0.564005,0.564005,0.0,0.006801719411505897,True
+bayes_R.json,pfs/skeptical/y2/rr 2.5%,0.413656,0.413656,0.0,0.014528472662976596,True
+bayes_R.json,pfs/skeptical/y2/rr 97.5%,0.76368,0.76368,0.0,0.014528472662976596,True
+bayes_R.json,pfs/skeptical/y5/tmz median,0.413033,0.413033,0.0,0.0032593159139175064,True
+bayes_R.json,pfs/skeptical/y5/tmz 2.5%,0.332254,0.332254,0.0,0.006961898792127793,True
+bayes_R.json,pfs/skeptical/y5/tmz 97.5%,0.499982,0.499982,0.0,0.006961898792127793,True
+bayes_R.json,pfs/skeptical/y5/pcv median,0.251238,0.251238,0.0,0.002176809047940433,True
+bayes_R.json,pfs/skeptical/y5/pcv 2.5%,0.197691,0.197691,0.0,0.004649664126400764,True
+bayes_R.json,pfs/skeptical/y5/pcv 97.5%,0.309712,0.309712,0.0,0.004649664126400764,True
+bayes_R.json,pfs/skeptical/y5/rd median,0.161444,0.161444,0.0,0.0034863028760852444,True
+bayes_R.json,pfs/skeptical/y5/rd 2.5%,0.073635,0.073635,0.0,0.007446742943318082,True
+bayes_R.json,pfs/skeptical/y5/rd 97.5%,0.253044,0.253044,0.0,0.007446742943318082,True
+bayes_R.json,pfs/skeptical/y5/rr median,0.608611,0.608611,0.0,0.006323144383317638,True
+bayes_R.json,pfs/skeptical/y5/rr 2.5%,0.465062,0.465062,0.0,0.013506236402766476,True
+bayes_R.json,pfs/skeptical/y5/rr 97.5%,0.790458,0.790458,0.0,0.013506236402766476,True
+bayes_R.json,pfs/skeptical/y10/tmz median,0.572051,0.572051,0.0,0.003811130721269382,True
+bayes_R.json,pfs/skeptical/y10/tmz 2.5%,0.474178,0.474178,0.0,0.0081405752206314,True
+bayes_R.json,pfs/skeptical/y10/tmz 97.5%,0.670303,0.670303,0.0,0.0081405752206314,True
+bayes_R.json,pfs/skeptical/y10/pcv median,0.373507,0.373507,0.0,0.002967036922567027,True
+bayes_R.json,pfs/skeptical/y10/pcv 2.5%,0.300323,0.300323,0.0,0.00633759086660317,True
+bayes_R.json,pfs/skeptical/y10/pcv 97.5%,0.45301,0.45301,0.0,0.00633759086660317,True
+bayes_R.json,pfs/skeptical/y10/rd median,0.197581,0.197581,0.0,0.004112406798784031,True
+bayes_R.json,pfs/skeptical/y10/rd 2.5%,0.092198,0.092198,0.0,0.00878410092220269,True
+bayes_R.json,pfs/skeptical/y10/rd 97.5%,0.303827,0.303827,0.0,0.00878410092220269,True
+bayes_R.json,pfs/skeptical/y10/rr median,0.653862,0.653862,0.0,0.005850476729198294,True
+bayes_R.json,pfs/skeptical/y10/rr 2.5%,0.51723,0.51723,0.0,0.012496618293567557,True
+bayes_R.json,pfs/skeptical/y10/rr 97.5%,0.818302,0.818302,0.0,0.012496618293567557,True
+bayes_R.json,pfs/vague/mean log HR,-0.96704,-0.96704,0.0,0.013553659242440017,True
+bayes_R.json,pfs/vague/p,1.0,1.0,0.0,0.0006362932005565391,True
+bayes_R.json,pfs/vague/pimp,0.994438,0.994438,0.0,0.0047324207092088,True
+bayes_R.json,pfs/vague/hr median,0.380415,0.380415,0.0,0.00660517948677133,True
+bayes_R.json,pfs/vague/hr 2.5%,0.249621,0.249621,0.0,0.014108663383743562,True
+bayes_R.json,pfs/vague/hr 97.5%,0.575144,0.575144,0.0,0.014108663383743562,True
+bayes_R.json,pfs/vague/y2/tmz median,0.244862,0.244862,0.0,0.002953108112624072,True
+bayes_R.json,pfs/vague/y2/tmz 2.5%,0.17776,0.17776,0.0,0.006307838928565018,True
+bayes_R.json,pfs/vague/y2/tmz 97.5%,0.323298,0.323298,0.0,0.006307838928565018,True
+bayes_R.json,pfs/vague/y2/pcv median,0.10391,0.10391,0.0,0.0015258814197620567,True
+bayes_R.json,pfs/vague/y2/pcv 2.5%,0.070941,0.070941,0.0,0.003259282712611753,True
+bayes_R.json,pfs/vague/y2/pcv 97.5%,0.146141,0.146141,0.0,0.003259282712611753,True
+bayes_R.json,pfs/vague/y2/rd median,0.140138,0.140138,0.0,0.002776333126866532,True
+bayes_R.json,pfs/vague/y2/rd 2.5%,0.076257,0.076257,0.0,0.005930247558986912,True
+bayes_R.json,pfs/vague/y2/rd 97.5%,0.213083,0.213083,0.0,0.005930247558986912,True
+bayes_R.json,pfs/vague/y2/rr median,0.424576,0.424576,0.0,0.0065316855705163015,True
+bayes_R.json,pfs/vague/y2/rr 2.5%,0.291085,0.291085,0.0,0.013951680378622822,True
+bayes_R.json,pfs/vague/y2/rr 97.5%,0.612986,0.612986,0.0,0.013951680378622822,True
+bayes_R.json,pfs/vague/y5/tmz median,0.463533,0.463533,0.0,0.003765396476931449,True
+bayes_R.json,pfs/vague/y5/tmz 2.5%,0.370654,0.370654,0.0,0.008042886874725576,True
+bayes_R.json,pfs/vague/y5/tmz 97.5%,0.556224,0.556224,0.0,0.008042886874725576,True
+bayes_R.json,pfs/vague/y5/pcv median,0.220497,0.220497,0.0,0.0023528401599535813,True
+bayes_R.json,pfs/vague/y5/pcv 2.5%,0.166917,0.166917,0.0,0.0050256665816608495,True
+bayes_R.json,pfs/vague/y5/pcv 97.5%,0.282872,0.282872,0.0,0.0050256665816608495,True
+bayes_R.json,pfs/vague/y5/rd median,0.241743,0.241743,0.0,0.004281010476367268,True
+bayes_R.json,pfs/vague/y5/rd 2.5%,0.136121,0.136121,0.0,0.009144238377520484,True
+bayes_R.json,pfs/vague/y5/rd 97.5%,0.347102,0.347102,0.0,0.009144238377520484,True
+bayes_R.json,pfs/vague/y5/rr median,0.477293,0.477293,0.0,0.006275106174866151,True
+bayes_R.json,pfs/vague/y5/rr 2.5%,0.344052,0.344052,0.0,0.0134036267895141,True
+bayes_R.json,pfs/vague/y5/rr 97.5%,0.653308,0.653308,0.0,0.0134036267895141,True
+bayes_R.json,pfs/vague/y10/tmz median,0.626564,0.626564,0.0,0.004110566275223632,True
+bayes_R.json,pfs/vague/y10/tmz 2.5%,0.520565,0.520565,0.0,0.008780169563877676,True
+bayes_R.json,pfs/vague/y10/tmz 97.5%,0.723146,0.723146,0.0,0.008780169563877676,True
+bayes_R.json,pfs/vague/y10/pcv median,0.331662,0.331662,0.0,0.0033093364930142674,True
+bayes_R.json,pfs/vague/y10/pcv 2.5%,0.254722,0.254722,0.0,0.007068742749078476,True
+bayes_R.json,pfs/vague/y10/pcv 97.5%,0.417816,0.417816,0.0,0.007068742749078476,True
+bayes_R.json,pfs/vague/y10/rd median,0.293418,0.293418,0.0,0.004954914382127073,True
+bayes_R.json,pfs/vague/y10/rd 2.5%,0.168329,0.168329,0.0,0.01058369712022343,True
+bayes_R.json,pfs/vague/y10/rd 97.5%,0.412522,0.412522,0.0,0.01058369712022343,True
+bayes_R.json,pfs/vague/y10/rr median,0.531473,0.531473,0.0,0.006052108345036565,True
+bayes_R.json,pfs/vague/y10/rr 2.5%,0.398081,0.398081,0.0,0.012927303424998104,True
+bayes_R.json,pfs/vague/y10/rr 97.5%,0.696347,0.696347,0.0,0.012927303424998104,True
+bayes_py.json,os/primary/mean log HR,-0.4907568572317834,-0.4907568572317835,1.1102230246251565e-16,0.017731344320609826,True
+bayes_py.json,os/primary/p,0.9925,0.9925,0.0,0.0068873020023149925,True
+bayes_py.json,os/primary/pimp,0.89575,0.89575,0.0,0.024394093139633092,True
+bayes_py.json,os/primary/hr median,0.6185042574872799,0.6185042574872749,4.9960036108132044e-15,0.013699301100825177,True
+bayes_py.json,os/primary/hr 2.5%,0.3783427568884991,0.3783427568885004,1.27675647831893e-15,0.029261707151362577,True
+bayes_py.json,os/primary/hr 97.5%,0.9165149170990363,0.9165149170990186,1.7763568394002505e-14,0.029261707151362577,True
+bayes_py.json,os/primary/y2/tmz median,0.0698630769926899,0.06986307699269168,1.7763568394002505e-15,0.0018814878116302435,True
+bayes_py.json,os/primary/y2/tmz 2.5%,0.039619741146416074,0.039619741146415415,6.591949208711867e-16,0.0040188579656422,True
+bayes_py.json,os/primary/y2/tmz 97.5%,0.11353331911236446,0.11353331911236271,1.7486012637846216e-15,0.0040188579656422,True
+bayes_py.json,os/primary/y2/pcv median,0.04404741121823025,0.04404741121823169,1.4432899320127035e-15,0.0012085311436712623,True
+bayes_py.json,os/primary/y2/pcv 2.5%,0.024355696999998476,0.024355696999998497,2.0816681711721685e-17,0.0025814225228818163,True
+bayes_py.json,os/primary/y2/pcv 97.5%,0.07183241216118999,0.07183241216118186,8.132383655379272e-15,0.0025814225228818163,True
+bayes_py.json,os/primary/y2/rd median,0.02476220954080921,0.0247622095408096,3.885780586188048e-16,0.0013780681700990857,True
+bayes_py.json,os/primary/y2/rd 2.5%,0.004212175423438344,0.004212175423438341,2.6020852139652106e-18,0.002943553611331647,True
+bayes_py.json,os/primary/y2/rd 97.5%,0.05834909223118224,0.05834909223118306,8.187894806610529e-16,0.002943553611331647,True
+bayes_py.json,os/primary/y2/rr median,0.6345827872361398,0.6345827872361357,4.107825191113079e-15,0.013277806652692684,True
+bayes_py.json,os/primary/y2/rr 2.5%,0.39892906496462033,0.39892906496461816,2.1649348980190553e-15,0.028361395010151575,True
+bayes_py.json,os/primary/y2/rr 97.5%,0.9205429660348756,0.9205429660348549,2.0761170560490427e-14,0.028361395010151575,True
+bayes_py.json,os/primary/y5/tmz median,0.17914491576022806,0.17914491576022884,7.771561172376096e-16,0.0030193735712749892,True
+bayes_py.json,os/primary/y5/tmz 2.5%,0.12657012956393823,0.1265701295639381,1.3877787807814457e-16,0.006449381948243377,True
+bayes_py.json,os/primary/y5/tmz 97.5%,0.24518514396330687,0.24518514396330407,2.8033131371785203e-15,0.006449381948243377,True
+bayes_py.json,os/primary/y5/pcv median,0.11733117728687437,0.11733117728687514,7.771561172376096e-16,0.002019118143659396,True
+bayes_py.json,os/primary/y5/pcv 2.5%,0.08102923684711738,0.08102923684711966,2.275957200481571e-15,0.004312836354856469,True
+bayes_py.json,os/primary/y5/pcv 97.5%,0.16034957334428462,0.16034957334428487,2.498001805406602e-16,0.004312836354856469,True
+bayes_py.json,os/primary/y5/rd median,0.06047961631463317,0.060479616314634776,1.609823385706477e-15,0.0029828357715730473,True
+bayes_py.json,os/primary/y5/rd 2.5%,0.010812716887251791,0.010812716887251278,5.134781488891349e-16,0.006371337208080028,True
+bayes_py.json,os/primary/y5/rd 97.5%,0.1279923568503472,0.1279923568503463,9.159339953157541e-16,0.006371337208080028,True
+bayes_py.json,os/primary/y5/rr median,0.659165661343204,0.6591656613432059,1.887379141862766e-15,0.012650144448033614,True
+bayes_py.json,os/primary/y5/rr 2.5%,0.43121266531005265,0.4312126653100551,2.4424906541753444e-15,0.0270207085409998,True
+bayes_py.json,os/primary/y5/rr 97.5%,0.9281690804196896,0.9281690804196905,8.881784197001252e-16,0.0270207085409998,True
+bayes_py.json,os/primary/y10/tmz median,0.3589911959167847,0.35899119591678197,2.7200464103316335e-15,0.004557119563156338,True
+bayes_py.json,os/primary/y10/tmz 2.5%,0.2751289659114312,0.27512896591143066,5.551115123125783e-16,0.009734007386901937,True
+bayes_py.json,os/primary/y10/tmz 97.5%,0.4541537834252107,0.454153783425202,8.659739592076221e-15,0.009734007386901937,True
+bayes_py.json,os/primary/y10/pcv median,0.2505592100152907,0.25055921001528914,1.5543122344752192e-15,0.0036696259280221168,True
+bayes_py.json,os/primary/y10/pcv 2.5%,0.18242847777363003,0.18242847777362703,2.9976021664879227e-15,0.00783832098225524,True
+bayes_py.json,os/primary/y10/pcv 97.5%,0.32658842420544487,0.32658842420544526,3.885780586188048e-16,0.00783832098225524,True
+bayes_py.json,os/primary/y10/rd median,0.10591081878893888,0.10591081878893865,2.220446049250313e-16,0.00501157025518034,True
+bayes_py.json,os/primary/y10/rd 2.5%,0.019095195641309484,0.01909519564131015,6.661338147750939e-16,0.010704714065065207,True
+bayes_py.json,os/primary/y10/rd 97.5%,0.21597294658838648,0.2159729465883849,1.582067810090848e-15,0.010704714065065207,True
+bayes_py.json,os/primary/y10/rr median,0.7024157750840969,0.7024157750840903,6.661338147750939e-15,0.011472965488420889,True
+bayes_py.json,os/primary/y10/rr 2.5%,0.4874400624037792,0.48744006240377824,9.43689570931383e-16,0.024506254283267016,True
+bayes_py.json,os/primary/y10/rr 97.5%,0.9381514217265181,0.938151421726513,5.10702591327572e-15,0.024506254283267016,True
+bayes_py.json,os/skeptical/mean log HR,-0.3834250293296453,-0.3834250293296453,0.0,0.015915750206708705,True
+bayes_py.json,os/skeptical/p,0.9693333333333334,0.9693333333333334,0.0,0.013447502482005224,True
+bayes_py.json,os/skeptical/pimp,0.7821666666666667,0.7821666666666667,0.0,0.03219464151206356,True
+bayes_py.json,os/skeptical/hr median,0.6801376333315015,0.6801376333315015,0.0,0.013929499069519293,True
+bayes_py.json,os/skeptical/hr 2.5%,0.45972981846072203,0.4597298184607245,2.4980018054066022e-15,0.02975341001249321,True
+bayes_py.json,os/skeptical/hr 97.5%,1.0197965547252668,1.0197965547252628,3.9968028886505635e-15,0.02975341001249321,True
+bayes_py.json,os/skeptical/y2/tmz median,0.06648037744581214,0.06648037744581253,3.885780586188048e-16,0.0017017610128794948,True
+bayes_py.json,os/skeptical/y2/tmz 2.5%,0.038134676852860976,0.03813467685286046,5.134781488891349e-16,0.003634961523510601,True
+bayes_py.json,os/skeptical/y2/tmz 97.5%,0.10655779326422207,0.10655779326422551,3.4416913763379853e-15,0.003634961523510601,True
+bayes_py.json,os/skeptical/y2/pcv median,0.04627971981200801,0.04627971981200735,6.661338147750939e-16,0.0011905052410654193,True
+bayes_py.json,os/skeptical/y2/pcv 2.5%,0.026416409871017985,0.026416409871016473,1.5126788710517758e-15,0.0025429191949157353,True
+bayes_py.json,os/skeptical/y2/pcv 97.5%,0.07428334187924521,0.07428334187924529,8.326672684688674e-17,0.0025429191949157353,True
+bayes_py.json,os/skeptical/y2/rd median,0.019760671659565132,0.0197606716595653,1.6653345369377348e-16,0.0012037381938560683,True
+bayes_py.json,os/skeptical/y2/rd 2.5%,-0.0009510824005542953,-0.0009510824005547255,4.3021142204224816e-16,0.0025711847820765617,True
+bayes_py.json,os/skeptical/y2/rd 97.5%,0.04744791013932688,0.047447910139327726,8.465450562766819e-16,0.0025711847820765617,True
+bayes_py.json,os/skeptical/y2/rr median,0.6942005471540593,0.6942005471540591,2.220446049250313e-16,0.01338484755523011,True
+bayes_py.json,os/skeptical/y2/rr 2.5%,0.48051672166173953,0.4805167216617336,5.9396931817445875e-15,0.028590034377971512,True
+bayes_py.json,os/skeptical/y2/rr 97.5%,1.0186845228327044,1.0186845228327126,8.215650382226158e-15,0.028590034377971512,True
+bayes_py.json,os/skeptical/y5/tmz median,0.1708444546282965,0.1708444546282945,1.9984014443252818e-15,0.00276950488169205,True
+bayes_py.json,os/skeptical/y5/tmz 2.5%,0.12126576436895535,0.12126576436895481,5.412337245047638e-16,0.005915662427294219,True
+bayes_py.json,os/skeptical/y5/tmz 97.5%,0.23261991661927883,0.23261991661927853,3.0531133177191805e-16,0.005915662427294219,True
+bayes_py.json,os/skeptical/y5/pcv median,0.12264641854764391,0.12264641854764263,1.27675647831893e-15,0.001972108529925459,True
+bayes_py.json,os/skeptical/y5/pcv 2.5%,0.08678484746634825,0.08678484746634904,7.91033905045424e-16,0.0042124238199207804,True
+bayes_py.json,os/skeptical/y5/pcv 97.5%,0.16607789184665403,0.16607789184665445,4.163336342344337e-16,0.0042124238199207804,True
+bayes_py.json,os/skeptical/y5/rd median,0.04831648103226199,0.04831648103226188,1.1102230246251565e-16,0.002630233117483536,True
+bayes_py.json,os/skeptical/y5/rd 2.5%,-0.002332100774824206,-0.002332100774823032,1.1739741123673042e-15,0.005618177938944834,True
+bayes_py.json,os/skeptical/y5/rd 97.5%,0.10342231798581827,0.10342231798582055,2.275957200481571e-15,0.005618177938944834,True
+bayes_py.json,os/skeptical/y5/rr median,0.715844498868863,0.7158444988688701,7.105427357601002e-15,0.012604830402884865,True
+bayes_py.json,os/skeptical/y5/rr 2.5%,0.5105496813389911,0.5105496813389924,1.2212453270876722e-15,0.026923917740562072,True
+bayes_py.json,os/skeptical/y5/rr 97.5%,1.0173551443121445,1.017355144312145,4.440892098500626e-16,0.026923917740562072,True
+bayes_py.json,os/skeptical/y10/tmz median,0.3467256546046694,0.34672565460467003,6.106226635438361e-16,0.004355563772768877,True
+bayes_py.json,os/skeptical/y10/tmz 2.5%,0.2636295334335315,0.2636295334335313,2.220446049250313e-16,0.009303484218634321,True
+bayes_py.json,os/skeptical/y10/tmz 97.5%,0.4387547389152342,0.43875473891523287,1.3322676295501878e-15,0.009303484218634321,True
+bayes_py.json,os/skeptical/y10/pcv median,0.2607848787310058,0.260784878731006,1.6653345369377348e-16,0.0035693787810302867,True
+bayes_py.json,os/skeptical/y10/pcv 2.5%,0.19543042559521034,0.19543042559521057,2.220446049250313e-16,0.007624193076280692,True
+bayes_py.json,os/skeptical/y10/pcv 97.5%,0.33894530106966203,0.3389453010696579,4.107825191113079e-15,0.007624193076280692,True
+bayes_py.json,os/skeptical/y10/rd median,0.08517872421695916,0.0851787242169591,5.551115123125783e-17,0.004471310725410991,True
+bayes_py.json,os/skeptical/y10/rd 2.5%,-0.004208985521212157,-0.004208985521210497,1.6601303665098044e-15,0.009550719709477877,True
+bayes_py.json,os/skeptical/y10/rd 97.5%,0.175570085664871,0.17557008566487292,1.915134717478395e-15,0.009550719709477877,True
+bayes_py.json,os/skeptical/y10/rr median,0.7529722758828032,0.7529722758828057,2.4424906541753444e-15,0.011233138238455719,True
+bayes_py.json,os/skeptical/y10/rr 2.5%,0.5633061563992492,0.5633061563992445,4.6629367034256575e-15,0.023993983277341414,True
+bayes_py.json,os/skeptical/y10/rr 97.5%,1.0149596609381935,1.0149596609381781,1.532107773982716e-14,0.023993983277341414,True
+bayes_py.json,os/vague/mean log HR,-0.7078315409752548,-0.7078315409752549,1.1102230246251565e-16,0.02236830520475642,True
+bayes_py.json,os/vague/p,0.9950833333333333,0.9950833333333333,0.0,0.005575225499291781,True
+bayes_py.json,os/vague/pimp,0.959,0.959,0.0,0.015805147777857635,True
+bayes_py.json,os/vague/hr median,0.49429101454508106,0.4942910145450895,8.43769498715119e-15,0.014379597719282223,True
+bayes_py.json,os/vague/hr 2.5%,0.28301016939879164,0.28301016939879114,4.996003610813204e-16,0.030714820728386823,True
+bayes_py.json,os/vague/hr 97.5%,0.8487613404803747,0.8487613404803678,6.8833827526759706e-15,0.030714820728386823,True
+bayes_py.json,os/vague/y2/tmz median,0.07691072869318544,0.07691072869318616,7.216449660063518e-16,0.0020946117895551224,True
+bayes_py.json,os/vague/y2/tmz 2.5%,0.042662178787099846,0.04266217878710006,2.1510571102112408e-16,0.0044740907824897405,True
+bayes_py.json,os/vague/y2/tmz 97.5%,0.12507262559070162,0.12507262559070365,2.0261570199409107e-15,0.0044740907824897405,True
+bayes_py.json,os/vague/y2/pcv median,0.03903754842321372,0.039037548423214,2.7755575615628914e-16,0.0011724673897561006,True
+bayes_py.json,os/vague/y2/pcv 2.5%,0.02073519751766731,0.020735197517667416,1.0755285551056204e-16,0.0025043903445190305,True
+bayes_py.json,os/vague/y2/pcv 97.5%,0.06686477720124913,0.06686477720124949,3.608224830031759e-16,0.0025043903445190305,True
+bayes_py.json,os/vague/y2/rd median,0.03646178664693428,0.036461786646935335,1.0547118733938987e-15,0.0017516420882960242,True
+bayes_py.json,os/vague/y2/rd 2.5%,0.00815270316429474,0.00815270316429495,2.0990154059319366e-16,0.003741507500600307,True
+bayes_py.json,os/vague/y2/rd 97.5%,0.07706934340106572,0.07706934340106503,6.938893903907228e-16,0.003741507500600307,True
+bayes_py.json,os/vague/y2/rr median,0.513328608971054,0.5133286089710529,1.1102230246251565e-15,0.014105167977221096,True
+bayes_py.json,os/vague/y2/rr 2.5%,0.3008694660349779,0.30086946603497833,4.440892098500626e-16,0.030128638799344257,True
+bayes_py.json,os/vague/y2/rr 97.5%,0.8558234680314686,0.8558234680314766,7.993605777301127e-15,0.030128638799344257,True
+bayes_py.json,os/vague/y5/tmz median,0.19591267989011757,0.19591267989012007,2.4980018054066022e-15,0.003390684765506788,True
+bayes_py.json,os/vague/y5/tmz 2.5%,0.1357252530911879,0.13572525309119027,2.3592239273284576e-15,0.0072425026591224975,True
+bayes_py.json,os/vague/y5/tmz 97.5%,0.26912842015487,0.2691284201548647,5.2735593669694936e-15,0.0072425026591224975,True
+bayes_py.json,os/vague/y5/pcv median,0.1062274581436512,0.10622745814364731,3.885780586188048e-15,0.002103482363953865,True
+bayes_py.json,os/vague/y5/pcv 2.5%,0.06955168806146582,0.06955168806146719,1.3739009929736312e-15,0.004493038329405456,True
+bayes_py.json,os/vague/y5/pcv 97.5%,0.15231113891596154,0.15231113891596193,3.885780586188048e-16,0.004493038329405456,True
+bayes_py.json,os/vague/y5/rd median,0.08909902077896431,0.08909902077896742,3.1086244689504383e-15,0.0037162052803388678,True
+bayes_py.json,os/vague/y5/rd 2.5%,0.020086672792633188,0.020086672792633486,2.983724378680108e-16,0.007937814478803821,True
+bayes_py.json,os/vague/y5/rd 97.5%,0.1662971252945147,0.1662971252945098,4.912736883966318e-15,0.007937814478803821,True
+bayes_py.json,os/vague/y5/rr median,0.5426805665790662,0.5426805665790702,3.9968028886505635e-15,0.013582629203375178,True
+bayes_py.json,os/vague/y5/rr 2.5%,0.332614968825538,0.33261496882553676,1.2212453270876722e-15,0.029012495978409377,True
+bayes_py.json,os/vague/y5/rr 97.5%,0.867010195186571,0.8670101951865588,1.2212453270876722e-14,0.029012495978409377,True
+bayes_py.json,os/vague/y10/tmz median,0.3854292657771828,0.38542926577718517,2.3869795029440866e-15,0.00507507375298081,True
+bayes_py.json,os/vague/y10/tmz 2.5%,0.29017781279045657,0.29017781279046245,5.88418203051333e-15,0.010840357536367008,True
+bayes_py.json,os/vague/y10/tmz 97.5%,0.4898516127900312,0.4898516127900362,4.9960036108132044e-15,0.010840357536367008,True
+bayes_py.json,os/vague/y10/pcv median,0.2285274099524024,0.22852740995240295,5.551115123125783e-16,0.003936477874766596,True
+bayes_py.json,os/vague/y10/pcv 2.5%,0.15674320160939226,0.15674320160938954,2.7200464103316335e-15,0.008408316740501447,True
+bayes_py.json,os/vague/y10/pcv 97.5%,0.3116200633313007,0.3116200633313003,3.885780586188048e-16,0.008408316740501447,True
+bayes_py.json,os/vague/y10/rd median,0.15530115845608672,0.15530115845608694,2.220446049250313e-16,0.006164334568440078,True
+bayes_py.json,os/vague/y10/rd 2.5%,0.03645591306237679,0.03645591306237625,5.412337245047638e-16,0.013167018638188003,True
+bayes_py.json,os/vague/y10/rd 97.5%,0.27898561167537395,0.2789856116753735,4.440892098500626e-16,0.013167018638188003,True
+bayes_py.json,os/vague/y10/rr median,0.5960050648239449,0.596005064823943,1.887379141862766e-15,0.012657910993686695,True
+bayes_py.json,os/vague/y10/rr 2.5%,0.3885026705244066,0.38850267052441995,1.3322676295501878e-14,0.02703729788251478,True
+bayes_py.json,os/vague/y10/rr 97.5%,0.8865157657392952,0.8865157657393025,7.216449660063518e-15,0.02703729788251478,True
+bayes_py.json,pfs/primary/mean log HR,-0.9601355635367003,-0.9601355635367,2.220446049250313e-16,0.014627946513542742,True
+bayes_py.json,pfs/primary/p,1.0,1.0,0.0,0.0007363464112620838,True
+bayes_py.json,pfs/primary/pimp,0.99675,0.99675,0.0,0.00419120296816303,True
+bayes_py.json,pfs/primary/hr median,0.38297375781555293,0.38297375781555465,1.7208456881689926e-15,0.007196513535122049,True
+bayes_py.json,pfs/primary/hr 2.5%,0.25740023210239804,0.257400232102398,5.551115123125783e-17,0.015371752911020697,True
+bayes_py.json,pfs/primary/hr 97.5%,0.5638747074234335,0.56387470742343,3.4416913763379853e-15,0.015371752911020697,True
+bayes_py.json,pfs/primary/y2/tmz median,0.24406150426532208,0.24406150426532314,1.0547118733938987e-15,0.0033183859350437374,True
+bayes_py.json,pfs/primary/y2/tmz 2.5%,0.17858590087163642,0.1785859008716404,3.969047313034935e-15,0.007088072357253424,True
+bayes_py.json,pfs/primary/y2/tmz 97.5%,0.31990441342522746,0.3199044134252281,6.106226635438361e-16,0.007088072357253424,True
+bayes_py.json,pfs/primary/y2/pcv median,0.10405767908371633,0.10405767908371838,2.0539125955565396e-15,0.001714114266239728,True
+bayes_py.json,pfs/primary/y2/pcv 2.5%,0.0726777472291527,0.0726777472291509,1.8041124150158794e-15,0.003661348072688059,True
+bayes_py.json,pfs/primary/y2/pcv 97.5%,0.1456759105511943,0.14567591055120216,7.854827899222983e-15,0.003661348072688059,True
+bayes_py.json,pfs/primary/y2/rd median,0.13878713688123245,0.13878713688123634,3.885780586188048e-15,0.0030686709598267002,True
+bayes_py.json,pfs/primary/y2/rd 2.5%,0.07898469792839112,0.07898469792839034,7.771561172376096e-16,0.006554681170189832,True
+bayes_py.json,pfs/primary/y2/rd 97.5%,0.2096687184274697,0.20966871842746146,8.243405957841787e-15,0.006554681170189832,True
+bayes_py.json,pfs/primary/y2/rr median,0.42754680356665603,0.4275468035666541,1.942890293094024e-15,0.007106876061841919,True
+bayes_py.json,pfs/primary/y2/rr 2.5%,0.2990300834331871,0.2990300834331861,9.992007221626409e-16,0.01518028726809434,True
+bayes_py.json,pfs/primary/y2/rr 97.5%,0.6016872106093802,0.6016872106093782,1.9984014443252818e-15,0.01518028726809434,True
+bayes_py.json,pfs/primary/y5/tmz median,0.4615721414252084,0.46157214142520925,8.326672684688674e-16,0.004182222394118512,True
+bayes_py.json,pfs/primary/y5/tmz 2.5%,0.3732011553067476,0.37320115530674886,1.27675647831893e-15,0.008933227033837143,True
+bayes_py.json,pfs/primary/y5/tmz 97.5%,0.5513074574290041,0.5513074574290067,2.55351295663786e-15,0.008933227033837143,True
+bayes_py.json,pfs/primary/y5/pcv median,0.22108544185945023,0.22108544185944856,1.6653345369377348e-15,0.0025781402930384885,True
+bayes_py.json,pfs/primary/y5/pcv 2.5%,0.16976968779784732,0.16976968779784377,3.552713678800501e-15,0.005506907665930212,True
+bayes_py.json,pfs/primary/y5/pcv 97.5%,0.2795637137184268,0.27956371371842786,1.0547118733938987e-15,0.005506907665930212,True
+bayes_py.json,pfs/primary/y5/rd median,0.2393604085052528,0.2393604085052512,1.609823385706477e-15,0.00470554487816861,True
+bayes_py.json,pfs/primary/y5/rd 2.5%,0.14036562974190864,0.14036562974191133,2.6922908347160046e-15,0.010051043859768152,True
+bayes_py.json,pfs/primary/y5/rd 97.5%,0.34075841585953426,0.3407584158595211,1.3156142841808105e-14,0.010051043859768152,True
+bayes_py.json,pfs/primary/y5/rr median,0.4798155223544015,0.4798155223544028,1.27675647831893e-15,0.006845644864275903,True
+bayes_py.json,pfs/primary/y5/rr 2.5%,0.3523450351643276,0.35234503516433696,9.381384558082573e-15,0.01462229743009333,True
+bayes_py.json,pfs/primary/y5/rr 97.5%,0.6438772344402534,0.6438772344402571,3.774758283725532e-15,0.01462229743009333,True
+bayes_py.json,pfs/primary/y10/tmz median,0.623985932998953,0.6239859329989533,3.3306690738754696e-16,0.004614857565349353,True
+bayes_py.json,pfs/primary/y10/tmz 2.5%,0.5237789030927223,0.5237789030927222,1.1102230246251565e-16,0.009857335759586219,True
+bayes_py.json,pfs/primary/y10/tmz 97.5%,0.7203096320518485,0.7203096320518485,0.0,0.009857335759586219,True
+bayes_py.json,pfs/primary/y10/pcv median,0.3322249327714726,0.33222493277147486,2.275957200481571e-15,0.0036658099207075414,True
+bayes_py.json,pfs/primary/y10/pcv 2.5%,0.2583307250529564,0.2583307250529537,2.7200464103316335e-15,0.00783016999063131,True
+bayes_py.json,pfs/primary/y10/pcv 97.5%,0.41444481649354686,0.4144448164935436,3.2751579226442118e-15,0.00783016999063131,True
+bayes_py.json,pfs/primary/y10/rd median,0.29061095354907274,0.2906109535490744,1.6653345369377348e-15,0.00540797961765063,True
+bayes_py.json,pfs/primary/y10/rd 2.5%,0.17419898804212183,0.17419898804211817,3.6637359812630166e-15,0.011551444463301745,True
+bayes_py.json,pfs/primary/y10/rd 97.5%,0.4045060259956358,0.4045060259956335,2.275957200481571e-15,0.011551444463301745,True
+bayes_py.json,pfs/primary/y10/rr median,0.5337198422395277,0.5337198422395335,5.773159728050814e-15,0.006610244481743756,True
+bayes_py.json,pfs/primary/y10/rr 2.5%,0.4061494513471847,0.4061494513471824,2.3314683517128287e-15,0.014119482213004665,True
+bayes_py.json,pfs/primary/y10/rr 97.5%,0.6876567672716354,0.6876567672716308,4.551914400963142e-15,0.014119482213004665,True
+bayes_py.json,pfs/skeptical/mean log HR,-0.645369376229398,-0.6453693762293983,2.220446049250313e-16,0.01346485037347693,True
+bayes_py.json,pfs/skeptical/p,0.9999166666666667,0.9999166666666667,0.0,0.0007696143334615727,True
+bayes_py.json,pfs/skeptical/pimp,0.8910833333333333,0.8910833333333333,0.0,0.02397735064569248,True
+bayes_py.json,pfs/skeptical/hr median,0.5240612409062833,0.5240612409062846,1.3322676295501878e-15,0.00901166740875044,True
+bayes_py.json,pfs/skeptical/hr 2.5%,0.3722499761753212,0.37224997617531913,2.0539125955565396e-15,0.019248921585090943,True
+bayes_py.json,pfs/skeptical/hr 97.5%,0.7394361719151856,0.7394361719151838,1.7763568394002505e-15,0.019248921585090943,True
+bayes_py.json,pfs/skeptical/y2/tmz median,0.2151057166719419,0.21510571667194262,7.216449660063518e-16,0.0032045366829866534,True
+bayes_py.json,pfs/skeptical/y2/tmz 2.5%,0.15516573575218465,0.1551657357521892,4.551914400963142e-15,0.006844890354859491,True
+bayes_py.json,pfs/skeptical/y2/tmz 97.5%,0.285736647922352,0.2857366479223393,1.2656542480726785e-14,0.006844890354859491,True
+bayes_py.json,pfs/skeptical/y2/pcv median,0.12137721915419947,0.12137721915419808,1.3877787807814457e-15,0.0019087939177937024,True
+bayes_py.json,pfs/skeptical/y2/pcv 2.5%,0.0858738254120469,0.08587382541203006,1.6833756610878936e-14,0.004077183808407349,True
+bayes_py.json,pfs/skeptical/y2/pcv 97.5%,0.16364886363033437,0.16364886363032388,1.049160758270773e-14,0.004077183808407349,True
+bayes_py.json,pfs/skeptical/y2/rd median,0.093233613258007,0.09323361325801005,3.0531133177191805e-15,0.002746860476334156,True
+bayes_py.json,pfs/skeptical/y2/rd 2.5%,0.04136974721597022,0.0413697472159707,4.787836793695988e-16,0.0058672939774497565,True
+bayes_py.json,pfs/skeptical/y2/rd 97.5%,0.1532923474169007,0.15329234741689232,8.382183835919932e-15,0.0058672939774497565,True
+bayes_py.json,pfs/skeptical/y2/rr median,0.5635075618032357,0.5635075618032643,2.864375403532904e-14,0.008552699249979583,True
+bayes_py.json,pfs/skeptical/y2/rr 2.5%,0.41615380703946436,0.41615380703946164,2.7200464103316335e-15,0.018268565597956386,True
+bayes_py.json,pfs/skeptical/y2/rr 97.5%,0.7646390493884879,0.7646390493885079,1.9984014443252818e-14,0.018268565597956386,True
+bayes_py.json,pfs/skeptical/y5/tmz median,0.41351022341550303,0.41351022341550814,5.10702591327572e-15,0.004162346902891945,True
+bayes_py.json,pfs/skeptical/y5/tmz 2.5%,0.33043968488591374,0.3304396848859089,4.829470157119431e-15,0.008890772984577196,True
+bayes_py.json,pfs/skeptical/y5/tmz 97.5%,0.5000371916845388,0.5000371916845393,5.551115123125783e-16,0.008890772984577196,True
+bayes_py.json,pfs/skeptical/y5/pcv median,0.25127331225168786,0.25127331225169386,5.995204332975845e-15,0.002725401845861243,True
+bayes_py.json,pfs/skeptical/y5/pcv 2.5%,0.19854976355542836,0.19854976355542273,5.6343818499726694e-15,0.005821458342759616,True
+bayes_py.json,pfs/skeptical/y5/pcv 97.5%,0.30959801802967507,0.3095980180296766,1.5543122344752192e-15,0.005821458342759616,True
+bayes_py.json,pfs/skeptical/y5/rd median,0.16142688196441785,0.16142688196442484,6.994405055138486e-15,0.004401718641667063,True
+bayes_py.json,pfs/skeptical/y5/rd 2.5%,0.07332797495495881,0.07332797495495771,1.096345236817342e-15,0.009402071018600846,True
+bayes_py.json,pfs/skeptical/y5/rd 97.5%,0.2526788375025017,0.2526788375025004,1.27675647831893e-15,0.009402071018600846,True
+bayes_py.json,pfs/skeptical/y5/rr median,0.6084485849283553,0.608448584928377,2.1649348980190553e-14,0.007954291283837215,True
+bayes_py.json,pfs/skeptical/y5/rr 2.5%,0.4681077367439151,0.4681077367439057,9.381384558082573e-15,0.016990366182276288,True
+bayes_py.json,pfs/skeptical/y5/rr 97.5%,0.7922104608949315,0.7922104608949662,3.4638958368304884e-14,0.016990366182276288,True
+bayes_py.json,pfs/skeptical/y10/tmz median,0.5718216734581764,0.5718216734582057,2.930988785010413e-14,0.004802549948060981,True
+bayes_py.json,pfs/skeptical/y10/tmz 2.5%,0.4741255157805378,0.4741255157805442,6.38378239159465e-15,0.010258246689058255,True
+bayes_py.json,pfs/skeptical/y10/tmz 97.5%,0.669808508205101,0.6698085082051156,1.4654943925052066e-14,0.010258246689058255,True
+bayes_py.json,pfs/skeptical/y10/pcv median,0.37309944527882505,0.373099445278821,4.052314039881821e-15,0.0038285396235377923,True
+bayes_py.json,pfs/skeptical/y10/pcv 2.5%,0.30008706889137104,0.30008706889136877,2.275957200481571e-15,0.008177760635876724,True
+bayes_py.json,pfs/skeptical/y10/pcv 97.5%,0.4560833829853797,0.4560833829853524,2.731148640577885e-14,0.008177760635876724,True
+bayes_py.json,pfs/skeptical/y10/rd median,0.19770546476211423,0.1977054647621275,1.326716514427062e-14,0.005183845094263414,True
+bayes_py.json,pfs/skeptical/y10/rd 2.5%,0.09126096609195587,0.09126096609195389,1.9845236565174673e-15,0.011072693121346653,True
+bayes_py.json,pfs/skeptical/y10/rd 97.5%,0.3024800749573232,0.3024800749573189,4.3298697960381105e-15,0.011072693121346653,True
+bayes_py.json,pfs/skeptical/y10/rr median,0.653931471033075,0.6539314710330648,1.021405182655144e-14,0.007311156107613197,True
+bayes_py.json,pfs/skeptical/y10/rr 2.5%,0.5202463045190227,0.5202463045190254,2.7755575615628914e-15,0.01561662944586179,True
+bayes_py.json,pfs/skeptical/y10/rr 97.5%,0.8181440714747836,0.8181440714748096,2.5979218776228663e-14,0.01561662944586179,True
+bayes_py.json,pfs/vague/mean log HR,-0.9671686373175201,-0.9671686373175201,0.0,0.015720078765274956,True
+bayes_py.json,pfs/vague/p,1.0,1.0,0.0,0.0007355705310003802,True
+bayes_py.json,pfs/vague/pimp,0.9935833333333334,0.9935833333333334,0.0,0.005873580511775082,True
+bayes_py.json,pfs/vague/hr median,0.3797518121596747,0.37975181215967285,1.8318679906315083e-15,0.007651257467821692,True
+bayes_py.json,pfs/vague/hr 2.5%,0.2511053528252965,0.25110535282529584,6.661338147750939e-16,0.016343085951267135,True
+bayes_py.json,pfs/vague/hr 97.5%,0.5772894869190225,0.5772894869190234,8.881784197001252e-16,0.016343085951267135,True
+bayes_py.json,pfs/vague/y2/tmz median,0.24454590262643172,0.24454590262643006,1.6653345369377348e-15,0.0034718292237659633,True
+bayes_py.json,pfs/vague/y2/tmz 2.5%,0.1759880890277998,0.1759880890277968,2.9976021664879227e-15,0.007415827221964098,True
+bayes_py.json,pfs/vague/y2/tmz 97.5%,0.32399717300361364,0.32399717300361597,2.3314683517128287e-15,0.007415827221964098,True
+bayes_py.json,pfs/vague/y2/pcv median,0.10369416094890055,0.10369416094889394,6.6058269965196814e-15,0.0017591731025414698,True
+bayes_py.json,pfs/vague/y2/pcv 2.5%,0.07094783070840935,0.07094783070840813,1.2212453270876722e-15,0.0037575937470285797,True
+bayes_py.json,pfs/vague/y2/pcv 97.5%,0.14594391567701873,0.14594391567700704,1.1685097334179773e-14,0.0037575937470285797,True
+bayes_py.json,pfs/vague/y2/rd median,0.13997334270367517,0.13997334270367712,1.942890293094024e-15,0.0032191895337364516,True
+bayes_py.json,pfs/vague/y2/rd 2.5%,0.0757949745195047,0.07579497451949947,5.23192600354605e-15,0.006876188844061061,True
+bayes_py.json,pfs/vague/y2/rd 97.5%,0.2130336643638236,0.21303366436382762,4.0245584642661925e-15,0.006876188844061061,True
+bayes_py.json,pfs/vague/y2/rr median,0.4237490331522775,0.4237490331522642,1.3322676295501878e-14,0.007555995912213445,True
+bayes_py.json,pfs/vague/y2/rr 2.5%,0.29299799458704806,0.29299799458705034,2.275957200481571e-15,0.01613960726848792,True
+bayes_py.json,pfs/vague/y2/rr 97.5%,0.6151209912586996,0.6151209912586865,1.3100631690576847e-14,0.01613960726848792,True
+bayes_py.json,pfs/vague/y5/tmz median,0.4620857727935832,0.46208577279359536,1.2156942119645464e-14,0.004296054037519411,True
+bayes_py.json,pfs/vague/y5/tmz 2.5%,0.3712748020656848,0.3712748020656818,2.9976021664879227e-15,0.00917637142414146,True
+bayes_py.json,pfs/vague/y5/tmz 97.5%,0.5544217778590735,0.5544217778590955,2.19824158875781e-14,0.00917637142414146,True
+bayes_py.json,pfs/vague/y5/pcv median,0.2201696523516915,0.22016965235169034,1.1657341758564144e-15,0.0027009502557600227,True
+bayes_py.json,pfs/vague/y5/pcv 2.5%,0.1660072175231114,0.1660072175231372,2.581268532253489e-14,0.005769229746303409,True
+bayes_py.json,pfs/vague/y5/pcv 97.5%,0.28115261997630225,0.28115261997630386,1.609823385706477e-15,0.005769229746303409,True
+bayes_py.json,pfs/vague/y5/rd median,0.24202217208584104,0.24202217208583826,2.7755575615628914e-15,0.004938723880829191,True
+bayes_py.json,pfs/vague/y5/rd 2.5%,0.13472138254914062,0.13472138254912822,1.2406742300186124e-14,0.010549114209451151,True
+bayes_py.json,pfs/vague/y5/rd 97.5%,0.3452663000834485,0.3452663000834492,7.216449660063518e-16,0.010549114209451151,True
+bayes_py.json,pfs/vague/y5/rr median,0.47585720305868906,0.4758572030586888,2.7755575615628914e-16,0.007313755624175639,True
+bayes_py.json,pfs/vague/y5/rr 2.5%,0.3447771881110675,0.3447771881110819,1.4377388168895777e-14,0.015622182013239165,True
+bayes_py.json,pfs/vague/y5/rr 97.5%,0.6565731321474452,0.6565731321474454,2.220446049250313e-16,0.015622182013239165,True
+bayes_py.json,pfs/vague/y10/tmz median,0.6248378572307592,0.6248378572307695,1.021405182655144e-14,0.004680470365850689,True
+bayes_py.json,pfs/vague/y10/tmz 2.5%,0.5217586867987916,0.5217586867987971,5.551115123125783e-15,0.009997484701457072,True
+bayes_py.json,pfs/vague/y10/tmz 97.5%,0.7212938847524687,0.7212938847524659,2.7755575615628914e-15,0.009997484701457072,True
+bayes_py.json,pfs/vague/y10/pcv median,0.33129371037734046,0.3312937103773599,1.942890293094024e-14,0.0038145841673810233,True
+bayes_py.json,pfs/vague/y10/pcv 2.5%,0.25441064022985194,0.2544106402298544,2.4424906541753444e-15,0.008147951781525865,True
+bayes_py.json,pfs/vague/y10/pcv 97.5%,0.4170318614863175,0.41703186148632093,3.4416913763379853e-15,0.008147951781525865,True
+bayes_py.json,pfs/vague/y10/rd median,0.2934547283759779,0.2934547283759821,4.163336342344337e-15,0.005713952541009805,True
+bayes_py.json,pfs/vague/y10/rd 2.5%,0.16602580530900554,0.16602580530901795,1.2406742300186124e-14,0.012205002627596944,True
+bayes_py.json,pfs/vague/y10/rd 97.5%,0.4096198380128287,0.40961983801282903,3.3306690738754696e-16,0.012205002627596944,True
+bayes_py.json,pfs/vague/y10/rr median,0.5302607258291426,0.5302607258291725,2.986499936241671e-14,0.007044502914560808,True
+bayes_py.json,pfs/vague/y10/rr 2.5%,0.39818875288091354,0.3981887528808894,2.4147350785597155e-14,0.015047058225501887,True
+bayes_py.json,pfs/vague/y10/rr 97.5%,0.69850606581548,0.6985060658154901,1.0103029524088925e-14,0.015047058225501887,True
+tox.json,primary/pcv_ab[0],34.0,34.0,0.0,0.68,True
+tox.json,primary/pcv_ab[1],35.0,35.0,0.0,0.7000000000000001,True
+tox.json,primary/pcv[0],0.49268320579353453,0.49268320579353453,0.0,0.009853664115870691,True
+tox.json,primary/pcv[1],0.3762035808908745,0.3762035808908745,0.0,0.007524071617817491,True
+tox.json,primary/pcv[2],0.6097018120202793,0.6097018120202793,0.0,0.012194036240405586,True
+tox.json,primary/tmz_ab[0],8.0,8.0,0.0,0.16,True
+tox.json,primary/tmz_ab[1],66.0,66.0,0.0,1.32,True
+tox.json,primary/tmz[0],0.10457801788787233,0.10457801788787233,0.0,0.0020915603577574466,True
+tox.json,primary/tmz[1],0.04851642372111005,0.04851642372111005,0.0,0.001,True
+tox.json,primary/tmz[2],0.18764242656214253,0.18764242656214253,0.0,0.0037528485312428505,True
+tox.json,primary/rd[0],0.3855827772392737,0.3855827772392737,0.0,0.007711655544785474,True
+tox.json,primary/rd[1],0.24591498939582915,0.24591498939582915,0.0,0.004918299787916583,True
+tox.json,primary/rd[2],0.5189359415912952,0.5189359415912952,0.0,0.010378718831825904,True
+tox.json,primary/rr[0],4.694946877000216,4.694946877000216,0.0,0.09389893754000433,True
+tox.json,primary/rr[1],2.4694728475150387,2.4694728475150387,0.0,0.049389456950300774,True
+tox.json,primary/rr[2],10.403331833250823,10.403331833250823,0.0,0.20806663666501646,True
+tox.json,primary/nnh[0],2.593476833067804,2.593476833067804,0.0,0.05186953666135608,True
+tox.json,primary/nnh[1],1.9270201191567926,1.9270201191567926,0.0,0.03854040238313585,True
+tox.json,primary/nnh[2],4.0664458984660845,4.0664458984660845,0.0,0.08132891796932169,True
+tox.json,primary/p_more,1.0,1.0,0.0,0.02,True
+tox.json,primary/p_20,0.995246,0.995246,0.0,0.01990492,True
+tox.json,POLA only/pcv_ab[0],28.5,28.5,0.0,0.5700000000000001,True
+tox.json,POLA only/pcv_ab[1],32.5,32.5,0.0,0.65,True
+tox.json,POLA only/pcv[0],0.46685245618943294,0.46685245618943294,0.0,0.009337049123788658,True
+tox.json,POLA only/pcv[1],0.3444890756859933,0.3444890756859933,0.0,0.006889781513719866,True
+tox.json,POLA only/pcv[2],0.5919749416413107,0.5919749416413107,0.0,0.011839498832826215,True
+tox.json,POLA only/tmz_ab[0],5.5,5.5,0.0,0.11,True
+tox.json,POLA only/tmz_ab[1],53.5,53.5,0.0,1.07,True
+tox.json,POLA only/tmz[0],0.08863313271194422,0.08863313271194422,0.0,0.0017726626542388844,True
+tox.json,POLA only/tmz[1],0.03365980003758623,0.03365980003758623,0.0,0.001,True
+tox.json,POLA only/tmz[2],0.17864492488470232,0.17864492488470232,0.0,0.0035728984976940467,True
+tox.json,POLA only/rd[0],0.37492106887940213,0.37492106887940213,0.0,0.007498421377588042,True
+tox.json,POLA only/rd[1],0.2274653857025811,0.2274653857025811,0.0,0.004549307714051622,True
+tox.json,POLA only/rd[2],0.5161074758621272,0.5161074758621272,0.0,0.010322149517242545,True
+tox.json,POLA only/rr[0],5.245485025527154,5.245485025527154,0.0,0.10490970051054309,True
+tox.json,POLA only/rr[1],2.4512704130456524,2.4512704130456524,0.0,0.04902540826091305,True
+tox.json,POLA only/rr[2],14.217768984837521,14.217768984837521,0.0,0.28435537969675045,True
+tox.json,POLA only/nnh[0],2.6672280728018034,2.6672280728018034,0.0,0.05334456145603607,True
+tox.json,POLA only/nnh[1],1.937580924069272,1.937580924069272,0.0,0.03875161848138544,True
+tox.json,POLA only/nnh[2],4.396273291917632,4.396273291917632,0.0,0.08792546583835265,True
+tox.json,POLA only/p_more,1.0,1.0,0.0,0.02,True
+tox.json,POLA only/p_20,0.989691,0.989691,0.0,0.01979382,True
+tox.json,"POLA + trial, full weight/pcv_ab[0]",39.5,39.5,0.0,0.79,True
+tox.json,"POLA + trial, full weight/pcv_ab[1]",37.5,37.5,0.0,0.75,True
+tox.json,"POLA + trial, full weight/pcv[0]",0.5131000363027928,0.5131000363027928,0.0,0.010262000726055856,True
+tox.json,"POLA + trial, full weight/pcv[1]",0.40205589317427526,0.40205589317427526,0.0,0.008041117863485506,True
+tox.json,"POLA + trial, full weight/pcv[2]",0.6232787425612349,0.6232787425612349,0.0,0.012465574851224698,True
+tox.json,"POLA + trial, full weight/tmz_ab[0]",10.5,10.5,0.0,0.21,True
+tox.json,"POLA + trial, full weight/tmz_ab[1]",78.5,78.5,0.0,1.57,True
+tox.json,"POLA + trial, full weight/tmz[0]",0.11511449201873561,0.11511449201873561,0.0,0.0023022898403747124,True
+tox.json,"POLA + trial, full weight/tmz[1]",0.05994599585076298,0.05994599585076298,0.0,0.0011989199170152596,True
+tox.json,"POLA + trial, full weight/tmz[2]",0.19220192903865013,0.19220192903865013,0.0,0.0038440385807730027,True
+tox.json,"POLA + trial, full weight/rd[0]",0.3959436216583665,0.3959436216583665,0.0,0.00791887243316733,True
+tox.json,"POLA + trial, full weight/rd[1]",0.26349763323962444,0.26349763323962444,0.0,0.005269952664792489,True
+tox.json,"POLA + trial, full weight/rd[2]",0.5222017466377867,0.5222017466377867,0.0,0.010444034932755735,True
+tox.json,"POLA + trial, full weight/rr[0]",4.447691824018633,4.447691824018633,0.0,0.08895383648037265,True
+tox.json,"POLA + trial, full weight/rr[1]",2.5245521906968995,2.5245521906968995,0.0,0.05049104381393799,True
+tox.json,"POLA + trial, full weight/rr[2]",8.791083478441832,8.791083478441832,0.0,0.17582166956883666,True
+tox.json,"POLA + trial, full weight/nnh[0]",2.5256120955089756,2.5256120955089756,0.0,0.050512241910179514,True
+tox.json,"POLA + trial, full weight/nnh[1]",1.914968700197832,1.914968700197832,0.0,0.03829937400395664,True
+tox.json,"POLA + trial, full weight/nnh[2]",3.795100501303559,3.795100501303559,0.0,0.07590201002607118,True
+tox.json,"POLA + trial, full weight/p_more",1.0,1.0,0.0,0.02,True
+tox.json,"POLA + trial, full weight/p_20",0.998014,0.998014,0.0,0.01996028,True
+tox.json,randomized trial only/pcv_ab[0],11.5,11.5,0.0,0.23,True
+tox.json,randomized trial only/pcv_ab[1],5.5,5.5,0.0,0.11,True
+tox.json,randomized trial only/pcv[0],0.6835338366471424,0.6835338366471424,0.0,0.013670676732942848,True
+tox.json,randomized trial only/pcv[1],0.4442955354277599,0.4442955354277599,0.0,0.008885910708555197,True
+tox.json,randomized trial only/pcv[2],0.8694183444560755,0.8694183444560755,0.0,0.01738836688912151,True
+tox.json,randomized trial only/tmz_ab[0],5.5,5.5,0.0,0.11,True
+tox.json,randomized trial only/tmz_ab[1],25.5,25.5,0.0,0.51,True
+tox.json,randomized trial only/tmz[0],0.17043715298905351,0.17043715298905351,0.0,0.0034087430597810704,True
+tox.json,randomized trial only/tmz[1],0.06657395356745498,0.06657395356745498,0.0,0.0013314790713490996,True
+tox.json,randomized trial only/tmz[2],0.3274277516634612,0.3274277516634612,0.0,0.006548555033269224,True
+tox.json,randomized trial only/rd[0],0.5061286214003224,0.5061286214003224,0.0,0.01012257242800645,True
+tox.json,randomized trial only/rd[1],0.22907391341222755,0.22907391341222755,0.0,0.004581478268244551,True
+tox.json,randomized trial only/rd[2],0.730983394307437,0.730983394307437,0.0,0.01461966788614874,True
+tox.json,randomized trial only/rr[0],3.953011013741053,3.953011013741053,0.0,0.07906022027482106,True
+tox.json,randomized trial only/rr[1],1.8365978131145726,1.8365978131145726,0.0,0.036731956262291456,True
+tox.json,randomized trial only/rr[2],10.499675626857398,10.499675626857398,0.0,0.20999351253714796,True
+tox.json,randomized trial only/nnh[0],1.975782355941989,1.975782355941989,0.0,0.03951564711883978,True
+tox.json,randomized trial only/nnh[1],1.368020132587882,1.368020132587882,0.0,0.02736040265175764,True
+tox.json,randomized trial only/nnh[2],4.36540322337123,4.36540322337123,0.0,0.08730806446742459,True
+tox.json,randomized trial only/p_more,0.999793,0.999793,0.0,0.01999586,True
+tox.json,randomized trial only/p_20,0.984559,0.984559,0.0,0.01969118,True
+tox.json,missing: worst case for the PCV excess/pcv_ab[0],34.0,34.0,0.0,0.68,True
+tox.json,missing: worst case for the PCV excess/pcv_ab[1],42.0,42.0,0.0,0.84,True
+tox.json,missing: worst case for the PCV excess/pcv[0],0.44690433691673687,0.44690433691673687,0.0,0.008938086738334737,True
+tox.json,missing: worst case for the PCV excess/pcv[1],0.3379442789046585,0.3379442789046585,0.0,0.00675888557809317,True
+tox.json,missing: worst case for the PCV excess/pcv[2],0.5594177779667648,0.5594177779667648,0.0,0.011188355559335297,True
+tox.json,missing: worst case for the PCV excess/tmz_ab[0],22.0,22.0,0.0,0.44,True
+tox.json,missing: worst case for the PCV excess/tmz_ab[1],66.0,66.0,0.0,1.32,True
+tox.json,missing: worst case for the PCV excess/tmz[0],0.24809926033071764,0.24809926033071764,0.0,0.004961985206614353,True
+tox.json,missing: worst case for the PCV excess/tmz[1],0.16575461436264002,0.16575461436264002,0.0,0.0033150922872528005,True
+tox.json,missing: worst case for the PCV excess/tmz[2],0.3450022280341708,0.3450022280341708,0.0,0.0069000445606834165,True
+tox.json,missing: worst case for the PCV excess/rd[0],0.19784793556795732,0.19784793556795732,0.0,0.003956958711359147,True
+tox.json,missing: worst case for the PCV excess/rd[1],0.053109155360261014,0.053109155360261014,0.0,0.0010621831072052204,True
+tox.json,missing: worst case for the PCV excess/rd[2],0.3388579489987909,0.3388579489987909,0.0,0.0067771589799758185,True
+tox.json,missing: worst case for the PCV excess/rr[0],1.7979618516093976,1.7979618516093976,0.0,0.03595923703218795,True
+tox.json,missing: worst case for the PCV excess/rr[1],1.1687455123984534,1.1687455123984534,0.0,0.023374910247969068,True
+tox.json,missing: worst case for the PCV excess/rr[2],2.8553660952764974,2.8553660952764974,0.0,0.05710732190552995,True
+tox.json,missing: worst case for the PCV excess/nnh[0],5.054386830619809,5.054386830619809,0.0,0.10108773661239619,True
+tox.json,missing: worst case for the PCV excess/nnh[1],2.951089100771156,2.951089100771156,0.0,0.05902178201542312,True
+tox.json,missing: worst case for the PCV excess/nnh[2],18.829145242785224,18.829145242785224,0.0,0.3765829048557045,True
+tox.json,missing: worst case for the PCV excess/p_more,0.996271,0.996271,0.0,0.01992542,True
+tox.json,missing: worst case for the PCV excess/p_20,0.488259,0.488259,0.0,0.00976518,True
+superseded_10y.json,prior_sd/skeptical,0.30051075768109514,0.30051075768109514,0.0,0.006010215153621903,True
+superseded_10y.json,prior_sd/lamba,0.2729237813683027,0.2729237813683027,0.0,0.005458475627366054,True
+superseded_10y.json,prior_sd/noa,0.4749317026496355,0.4749317026496355,0.0,0.009498634052992712,True
+superseded_10y.json,OS/z,-2.220860851806146,-2.220860851806146,0.0,0.044417217036122926,True
+superseded_10y.json,OS/p2,0.026360387489785482,0.026360387489785482,0.0,0.001,True
+superseded_10y.json,OS/se,0.2858703515439276,0.2858703515439276,0.0,0.005717407030878552,True
+superseded_10y.json,OS/post/primary/hr,0.6517205289927371,0.6517205289927371,0.0,0.013034410579854744,True
+superseded_10y.json,OS/post/primary/lo,0.41379116542278555,0.41379116542278555,0.0,0.00827582330845571,True
+superseded_10y.json,OS/post/primary/hi,0.9724352413322815,0.9724352413322815,0.0,0.01944870482664563,True
+superseded_10y.json,OS/post/primary/p_benefit,0.9820100125059403,0.9820100125059403,0.0,0.019640200250118808,True
+superseded_10y.json,OS/post/primary/p_important,0.841146335404883,0.841146335404883,0.0,0.016822926708097662,True
+superseded_10y.json,OS/post/primary/p_rope,0.05257788541059283,0.05257788541059283,0.0,0.0010515577082118566,True
+superseded_10y.json,OS/post/primary/check_p_benefit,0.9819947057800645,0.9819947057800645,0.0,0.01963989411560129,True
+superseded_10y.json,OS/post/primary/check_mean,-0.4343364079792703,-0.4343364079792703,0.0,0.008686728159585407,True
+superseded_10y.json,OS/post/primary/mean,-0.4343723703365613,-0.4343723703365613,0.0,0.008687447406731226,True
+superseded_10y.json,OS/post/primary/BF10,4.368507052924015,4.368507052924015,0.0,0.08737014105848029,True
+superseded_10y.json,OS/post/skeptical/hr,0.7165691576218464,0.7165691576218464,0.0,0.014331383152436927,True
+superseded_10y.json,OS/post/skeptical/lo,0.47747922923226316,0.47747922923226316,0.0,0.009549584584645263,True
+superseded_10y.json,OS/post/skeptical/hi,1.0753794641088157,1.0753794641088157,0.0,0.021507589282176314,True
+superseded_10y.json,OS/post/skeptical/p_benefit,0.9462019689186725,0.9462019689186725,0.0,0.01892403937837345,True
+superseded_10y.json,OS/post/skeptical/p_important,0.7025490455538826,0.7025490455538826,0.0,0.014050980911077654,True
+superseded_10y.json,OS/post/skeptical/p_rope,0.11827464554341394,0.11827464554341394,0.0,0.0023654929108682787,True
+superseded_10y.json,OS/post/skeptical/check_p_benefit,0.9462877639023433,0.9462877639023433,0.0,0.018925755278046866,True
+superseded_10y.json,OS/post/skeptical/check_mean,-0.3333183388512281,-0.3333183388512281,0.0,0.006666366777024562,True
+superseded_10y.json,OS/post/skeptical/mean,-0.3332805149177291,-0.3332805149177291,0.0,0.006665610298354582,True
+superseded_10y.json,OS/post/skeptical/BF10,2.515370726346142,2.515370726346142,0.0,0.05030741452692283,True
+superseded_10y.json,OS/post/enthusiastic/hr,0.5666037490046724,0.5666037490046724,0.0,0.011332074980093447,True
+superseded_10y.json,OS/post/enthusiastic/lo,0.3775511665234007,0.3775511665234007,0.0,0.0075510233304680145,True
+superseded_10y.json,OS/post/enthusiastic/hi,0.8503213255632264,0.8503213255632264,0.0,0.01700642651126453,True
+superseded_10y.json,OS/post/enthusiastic/p_benefit,0.9969539962742221,0.9969539962742221,0.0,0.01993907992548444,True
+superseded_10y.json,OS/post/enthusiastic/p_important,0.9520875859483325,0.9520875859483325,0.0,0.019041751718966653,True
+superseded_10y.json,OS/post/enthusiastic/p_rope,0.012154290133245538,0.012154290133245538,0.0,0.001,True
+superseded_10y.json,OS/post/enthusiastic/check_p_benefit,0.9969415445110614,0.9969415445110614,0.0,0.019938830890221228,True
+superseded_10y.json,OS/post/enthusiastic/check_mean,-0.5680717080612832,-0.5680717080612832,0.0,0.011361434161225663,True
+superseded_10y.json,OS/post/enthusiastic/mean,-0.5680950749385834,-0.5680950749385834,0.0,0.011361901498771667,True
+superseded_10y.json,OS/post/enthusiastic/BF10,7.663739524765852,7.663739524765852,0.0,0.15327479049531703,True
+superseded_10y.json,OS/post/vague/hr,0.5302748288830743,0.5302748288830743,0.0,0.010605496577661487,True
+superseded_10y.json,OS/post/vague/lo,0.3028775582621671,0.3028775582621671,0.0,0.006057551165243342,True
+superseded_10y.json,OS/post/vague/hi,0.928399567668853,0.928399567668853,0.0,0.01856799135337706,True
+superseded_10y.json,OS/post/vague/p_benefit,0.9867890529116001,0.9867890529116001,0.0,0.019735781058232003,True
+superseded_10y.json,OS/post/vague/p_important,0.9249330967889496,0.9249330967889496,0.0,0.018498661935778992,True
+superseded_10y.json,OS/post/vague/p_rope,0.02720067065330667,0.02720067065330667,0.0,0.001,True
+superseded_10y.json,OS/ceiling_BF10,11.776564078681377,11.776564078681377,0.0,0.23553128157362754,True
+superseded_10y.json,OS/tip_sd,0.31511387052655715,0.31511387052655715,0.0,0.006302277410531143,True
+superseded_10y.json,OS/tip_hr95,0.5392245520345132,0.5392245520345132,0.0,0.010784491040690266,True
+superseded_10y.json,OS/bias_to_95/primary,1.1968146039815306,1.1968146039815306,0.0,0.023936292079630613,True
+superseded_10y.json,OS/bias_to_95/skeptical,0.9859893830425228,0.9859893830425228,0.0,0.019719787660850457,True
+superseded_10y.json,OS/bias_to_95/vague,1.1787697300395472,1.1787697300395472,0.0,0.023575394600790944,True
+superseded_10y.json,OS/bias_p/1/primary,0.9820100125059403,0.9820100125059403,0.0,0.019640200250118808,True
+superseded_10y.json,OS/bias_p/1/skeptical,0.9462019689186725,0.9462019689186725,0.0,0.01892403937837345,True
+superseded_10y.json,OS/bias_p/1.1/primary,0.9683209819520064,0.9683209819520064,0.0,0.01936641963904013,True
+superseded_10y.json,OS/bias_p/1.1/skeptical,0.9142703852499823,0.9142703852499823,0.0,0.018285407704999646,True
+superseded_10y.json,OS/bias_p/1.25/primary,0.9377144379402125,0.9377144379402125,0.0,0.01875428875880425,True
+superseded_10y.json,OS/bias_p/1.25/skeptical,0.8516503142801639,0.8516503142801639,0.0,0.017033006285603277,True
+superseded_10y.json,OS/bias_p/1.5/primary,0.8596521114094517,0.8596521114094517,0.0,0.017193042228189036,True
+superseded_10y.json,OS/bias_p/1.5/skeptical,0.7195298511400028,0.7195298511400028,0.0,0.014390597022800057,True
+superseded_10y.json,OS/bias_p/1.75/primary,0.754856354729332,0.754856354729332,0.0,0.01509712709458664,True
+superseded_10y.json,OS/bias_p/1.75/skeptical,0.5756400628470499,0.5756400628470499,0.0,0.011512801256941,True
+superseded_10y.json,OS/bias_p/2/primary,0.6363247651522782,0.6363247651522782,0.0,0.012726495303045565,True
+superseded_10y.json,OS/bias_p/2/skeptical,0.44129687844484083,0.44129687844484083,0.0,0.008825937568896818,True
+superseded_10y.json,OS/evalue/est,2.4725801045029523,2.4725801045029523,0.0,0.04945160209005905,True
+superseded_10y.json,OS/evalue/limit,1.3105576695018066,1.3105576695018066,0.0,0.026211153390036133,True
+superseded_10y.json,PFS/z,-4.506900674649443,-4.506900674649443,0.0,0.09013801349298886,True
+superseded_10y.json,PFS/p2,6.578140692349584e-06,6.578140692349584e-06,0.0,0.001,True
+superseded_10y.json,PFS/se,0.21468944982617497,0.21468944982617497,0.0,0.0042937889965235,True
+superseded_10y.json,PFS/post/primary/hr,0.3827057295373478,0.3827057295373478,0.0,0.007654114590746957,True
+superseded_10y.json,PFS/post/primary/lo,0.2603019850464888,0.2603019850464888,0.0,0.005206039700929777,True
+superseded_10y.json,PFS/post/primary/hi,0.5635270314161699,0.5635270314161699,0.0,0.011270540628323398,True
+superseded_10y.json,PFS/post/primary/p_benefit,0.9999992108940741,0.9999992108940741,0.0,0.019999984217881482,True
+superseded_10y.json,PFS/post/primary/p_important,0.9962953575348934,0.9962953575348934,0.0,0.019925907150697867,True
+superseded_10y.json,PFS/post/primary/p_rope,8.865395115020824e-06,8.865395115020824e-06,0.0,0.001,True
+superseded_10y.json,PFS/post/primary/check_p_benefit,0.999999208449103,0.999999208449103,0.0,0.01999998416898206,True
+superseded_10y.json,PFS/post/primary/check_mean,-0.9602739412670285,-0.9602739412670285,0.0,0.019205478825340568,True
+superseded_10y.json,PFS/post/primary/mean,-0.9602948960342068,-0.9602948960342068,0.0,0.019205897920684136,True
+superseded_10y.json,PFS/post/primary/BF10,9164.844767310495,9164.844767310495,0.0,183.2968953462099,True
+superseded_10y.json,PFS/post/skeptical/hr,0.5269660977704275,0.5269660977704275,0.0,0.01053932195540855,True
+superseded_10y.json,PFS/post/skeptical/lo,0.37418543618369526,0.37418543618369526,0.0,0.007483708723673905,True
+superseded_10y.json,PFS/post/skeptical/hi,0.7421274088900305,0.7421274088900305,0.0,0.01484254817780061,True
+superseded_10y.json,PFS/post/skeptical/p_benefit,0.9998773853553036,0.9998773853553036,0.0,0.019997547707106073,True
+superseded_10y.json,PFS/post/skeptical/p_important,0.8851624841423147,0.8851624841423147,0.0,0.017703249682846294,True
+superseded_10y.json,PFS/post/skeptical/p_rope,0.0010817607885524883,0.0010817607885524883,0.0,0.001,True
+superseded_10y.json,PFS/post/skeptical/check_p_benefit,0.999877124427785,0.999877124427785,0.0,0.0199975424885557,True
+superseded_10y.json,PFS/post/skeptical/check_mean,-0.6399218808977827,-0.6399218808977827,0.0,0.012798437617955655,True
+superseded_10y.json,PFS/post/skeptical/mean,-0.6406190631164764,-0.6406190631164764,0.0,0.012812381262329529,True
+superseded_10y.json,PFS/post/skeptical/BF10,483.7999786965523,483.7999786965523,0.0,9.675999573931046,True
+superseded_10y.json,PFS/post/enthusiastic/hr,0.44590419944444437,0.44590419944444437,0.0,0.008918083988888888,True
+superseded_10y.json,PFS/post/enthusiastic/lo,0.31662541114352566,0.31662541114352566,0.0,0.006332508222870513,True
+superseded_10y.json,PFS/post/enthusiastic/hi,0.6279677754356167,0.6279677754356167,0.0,0.012559355508712334,True
+superseded_10y.json,PFS/post/enthusiastic/p_benefit,0.9999981121142605,0.9999981121142605,0.0,0.01999996224228521,True
+superseded_10y.json,PFS/post/enthusiastic/p_important,0.9845113077435959,0.9845113077435959,0.0,0.01969022615487192,True
+superseded_10y.json,PFS/post/enthusiastic/p_rope,2.89819356180665e-05,2.89819356180665e-05,0.0,0.001,True
+superseded_10y.json,PFS/post/enthusiastic/check_p_benefit,0.9999981120828336,0.9999981120828336,0.0,0.019999962241656673,True
+superseded_10y.json,PFS/post/enthusiastic/check_mean,-0.8076547439982985,-0.8076547439982985,0.0,0.01615309487996597,True
+superseded_10y.json,PFS/post/enthusiastic/mean,-0.8076511494866978,-0.8076511494866978,0.0,0.016153022989733958,True
+superseded_10y.json,PFS/post/enthusiastic/BF10,6584.494735589348,6584.494735589348,0.0,131.68989471178696,True
+superseded_10y.json,PFS/post/vague/hr,0.3801694300218659,0.3801694300218659,0.0,0.007603388600437318,True
+superseded_10y.json,PFS/post/vague/lo,0.24961765612153025,0.24961765612153025,0.0,0.004992353122430605,True
+superseded_10y.json,PFS/post/vague/hi,0.5790006915728181,0.5790006915728181,0.0,0.011580013831456362,True
+superseded_10y.json,PFS/post/vague/p_benefit,0.9999966948039868,0.9999966948039868,0.0,0.019999933896079736,True
+superseded_10y.json,PFS/post/vague/p_important,0.9937703284583871,0.9937703284583871,0.0,0.019875406569167742,True
+superseded_10y.json,PFS/post/vague/p_rope,2.942529021321416e-05,2.942529021321416e-05,0.0,0.001,True
+superseded_10y.json,PFS/ceiling_BF10,25747.088856333237,25747.088856333237,0.0,514.9417771266648,True
+superseded_10y.json,PFS/tip_sd,0.0841589066539453,0.0841589066539453,0.0,0.0016831781330789062,True
+superseded_10y.json,PFS/tip_hr95,0.8479348643556209,0.8479348643556209,0.0,0.01695869728711242,True
+superseded_10y.json,PFS/bias_to_95/primary,2.038643090462296,2.038643090462296,0.0,0.04077286180924592,True
+superseded_10y.json,PFS/bias_to_95/skeptical,1.705044780899417,1.705044780899417,0.0,0.03410089561798834,True
+superseded_10y.json,PFS/bias_to_95/vague,1.8484915594691873,1.8484915594691873,0.0,0.036969831189383746,True
+superseded_10y.json,PFS/bias_p/1/primary,0.9999992108940741,0.9999992108940741,0.0,0.019999984217881482,True
+superseded_10y.json,PFS/bias_p/1/skeptical,0.9998773853553036,0.9998773853553036,0.0,0.019997547707106073,True
+superseded_10y.json,PFS/bias_p/1.1/primary,0.9999942298512384,0.9999942298512384,0.0,0.01999988459702477,True
+superseded_10y.json,PFS/bias_p/1.1/skeptical,0.9995267437739114,0.9995267437739114,0.0,0.01999053487547823,True
+superseded_10y.json,PFS/bias_p/1.25/primary,0.999935160113124,0.999935160113124,0.0,0.01999870320226248,True
+superseded_10y.json,PFS/bias_p/1.25/skeptical,0.9976097665726403,0.9976097665726403,0.0,0.01995219533145281,True
+superseded_10y.json,PFS/bias_p/1.5/primary,0.9987499338063273,0.9987499338063273,0.0,0.019974998676126544,True
+superseded_10y.json,PFS/bias_p/1.5/skeptical,0.9834331115169285,0.9834331115169285,0.0,0.01966866223033857,True
+superseded_10y.json,PFS/bias_p/1.75/primary,0.990247199271313,0.990247199271313,0.0,0.01980494398542626,True
+superseded_10y.json,PFS/bias_p/1.75/skeptical,0.9389742550167545,0.9389742550167545,0.0,0.01877948510033509,True
+superseded_10y.json,PFS/bias_p/2/primary,0.9583711197862481,0.9583711197862481,0.0,0.019167422395724963,True
+superseded_10y.json,PFS/bias_p/2/skeptical,0.850860066687601,0.850860066687601,0.0,0.017017201333752018,True
+superseded_10y.json,PFS/evalue/est,3.2938690051946167,3.2938690051946167,0.0,0.06587738010389234,True
+superseded_10y.json,PFS/evalue/limit,2.272719775409869,2.272719775409869,0.0,0.04545439550819738,True
+superseded_10y.json,"OS_variants/complete case, n=259/primary/hr",0.6517205289927371,0.6517205289927371,0.0,0.013034410579854744,True
+superseded_10y.json,"OS_variants/complete case, n=259/primary/lo",0.41379116542278555,0.41379116542278555,0.0,0.00827582330845571,True
+superseded_10y.json,"OS_variants/complete case, n=259/primary/hi",0.9724352413322815,0.9724352413322815,0.0,0.01944870482664563,True
+superseded_10y.json,"OS_variants/complete case, n=259/primary/p_benefit",0.9820100125059403,0.9820100125059403,0.0,0.019640200250118808,True
+superseded_10y.json,"OS_variants/complete case, n=259/primary/p_important",0.841146335404883,0.841146335404883,0.0,0.016822926708097662,True
+superseded_10y.json,"OS_variants/complete case, n=259/primary/p_rope",0.05257788541059283,0.05257788541059283,0.0,0.0010515577082118566,True
+superseded_10y.json,"OS_variants/complete case, n=259/skeptical/hr",0.7165691576218464,0.7165691576218464,0.0,0.014331383152436927,True
+superseded_10y.json,"OS_variants/complete case, n=259/skeptical/lo",0.47747922923226316,0.47747922923226316,0.0,0.009549584584645263,True
+superseded_10y.json,"OS_variants/complete case, n=259/skeptical/hi",1.0753794641088157,1.0753794641088157,0.0,0.021507589282176314,True
+superseded_10y.json,"OS_variants/complete case, n=259/skeptical/p_benefit",0.9462019689186725,0.9462019689186725,0.0,0.01892403937837345,True
+superseded_10y.json,"OS_variants/complete case, n=259/skeptical/p_important",0.7025490455538826,0.7025490455538826,0.0,0.014050980911077654,True
+superseded_10y.json,"OS_variants/complete case, n=259/skeptical/p_rope",0.11827464554341394,0.11827464554341394,0.0,0.0023654929108682787,True
+superseded_10y.json,OS_variants/multiple imputation/primary/hr,0.614194643541168,0.614194643541168,0.0,0.01228389287082336,True
+superseded_10y.json,OS_variants/multiple imputation/primary/lo,0.3868863160699938,0.3868863160699938,0.0,0.007737726321399876,True
+superseded_10y.json,OS_variants/multiple imputation/primary/hi,0.907246223296554,0.907246223296554,0.0,0.01814492446593108,True
+superseded_10y.json,OS_variants/multiple imputation/primary/p_benefit,0.9929457401551834,0.9929457401551834,0.0,0.01985891480310367,True
+superseded_10y.json,OS_variants/multiple imputation/primary/p_important,0.9067232777613417,0.9067232777613417,0.0,0.018134465555226832,True
+superseded_10y.json,OS_variants/multiple imputation/primary/p_rope,0.026045888132462114,0.026045888132462114,0.0,0.001,True
+superseded_10y.json,OS_variants/multiple imputation/skeptical/hr,0.6723346079651711,0.6723346079651711,0.0,0.013446692159303423,True
+superseded_10y.json,OS_variants/multiple imputation/skeptical/lo,0.4541946012562893,0.4541946012562893,0.0,0.009083892025125787,True
+superseded_10y.json,OS_variants/multiple imputation/skeptical/hi,0.9952426202719467,0.9952426202719467,0.0,0.019904852405438933,True
+superseded_10y.json,OS_variants/multiple imputation/skeptical/p_benefit,0.9763605507969644,0.9763605507969644,0.0,0.019527211015939287,True
+superseded_10y.json,OS_variants/multiple imputation/skeptical/p_important,0.8075084184403793,0.8075084184403793,0.0,0.016150168368807588,True
+superseded_10y.json,OS_variants/multiple imputation/skeptical/p_rope,0.06639767532089902,0.06639767532089902,0.0,0.0013279535064179805,True
+superseded_10y.json,OS_variants/+ RT dose/primary/hr,0.679964137894547,0.679964137894547,0.0,0.01359928275789094,True
+superseded_10y.json,OS_variants/+ RT dose/primary/lo,0.42934329566664936,0.42934329566664936,0.0,0.008586865913332988,True
+superseded_10y.json,OS_variants/+ RT dose/primary/hi,1.0283405584681855,1.0283405584681855,0.0,0.02056681116936371,True
+superseded_10y.json,OS_variants/+ RT dose/primary/p_benefit,0.9662299993040078,0.9662299993040078,0.0,0.019324599986080156,True
+superseded_10y.json,OS_variants/+ RT dose/primary/p_important,0.7787611020756433,0.7787611020756433,0.0,0.015575222041512866,True
+superseded_10y.json,OS_variants/+ RT dose/primary/p_rope,0.08182693818601461,0.08182693818601461,0.0,0.0016365387637202922,True
+superseded_10y.json,OS_variants/+ RT dose/skeptical/hr,0.7530806702766984,0.7530806702766984,0.0,0.015061613405533969,True
+superseded_10y.json,OS_variants/+ RT dose/skeptical/lo,0.49431537375615664,0.49431537375615664,0.0,0.009886307475123132,True
+superseded_10y.json,OS_variants/+ RT dose/skeptical/hi,1.14730499202327,1.14730499202327,0.0,0.022946099840465403,True
+superseded_10y.json,OS_variants/+ RT dose/skeptical/p_benefit,0.9066198087573608,0.9066198087573608,0.0,0.018132396175147218,True
+superseded_10y.json,OS_variants/+ RT dose/skeptical/p_important,0.6107890651700643,0.6107890651700643,0.0,0.012215781303401285,True
+superseded_10y.json,OS_variants/+ RT dose/skeptical/p_rope,0.16789606835543525,0.16789606835543525,0.0,0.003357921367108705,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/primary/hr",0.6462148831731751,0.6462148831731751,0.0,0.012924297663463502,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/primary/lo",0.3897789300699358,0.3897789300699358,0.0,0.0077955786013987165,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/primary/hi",0.9849842228410532,0.9849842228410532,0.0,0.019699684456821066,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/primary/p_benefit",0.9788504118308513,0.9788504118308513,0.0,0.019577008236617028,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/primary/p_important",0.837987808812639,0.837987808812639,0.0,0.01675975617625278,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/primary/p_rope",0.05609384023092556,0.05609384023092556,0.0,0.0011218768046185113,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/skeptical/hr",0.7191320350635971,0.7191320350635971,0.0,0.014382640701271944,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/skeptical/lo",0.4694463246404032,0.4694463246404032,0.0,0.009388926492808064,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/skeptical/hi",1.1016187723928932,1.1016187723928932,0.0,0.022032375447857865,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/skeptical/p_benefit",0.9351394557639678,0.9351394557639678,0.0,0.018702789115279356,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/skeptical/p_important",0.6878388000493169,0.6878388000493169,0.0,0.013756776000986338,True
+superseded_10y.json,"OS_variants/+ RT dose, imputed/skeptical/p_rope",0.12823489910971464,0.12823489910971464,0.0,0.002564697982194293,True
+superseded_10y.json,OS_variants/excluding before 2011/primary/hr,0.6430394498569619,0.6430394498569619,0.0,0.012860788997139239,True
+superseded_10y.json,OS_variants/excluding before 2011/primary/lo,0.3817329107043788,0.3817329107043788,0.0,0.0076346582140875766,True
+superseded_10y.json,OS_variants/excluding before 2011/primary/hi,0.9848878919871965,0.9848878919871965,0.0,0.01969775783974393,True
+superseded_10y.json,OS_variants/excluding before 2011/primary/p_benefit,0.9788360467163566,0.9788360467163566,0.0,0.019576720934327132,True
+superseded_10y.json,OS_variants/excluding before 2011/primary/p_important,0.8405999868969195,0.8405999868969195,0.0,0.016811999737938392,True
+superseded_10y.json,OS_variants/excluding before 2011/primary/p_rope,0.05541136401753166,0.05541136401753166,0.0,0.0011082272803506332,True
+superseded_10y.json,OS_variants/excluding before 2011/skeptical/hr,0.7177280000855778,0.7177280000855778,0.0,0.014354560001711557,True
+superseded_10y.json,OS_variants/excluding before 2011/skeptical/lo,0.4664995769499697,0.4664995769499697,0.0,0.009329991538999395,True
+superseded_10y.json,OS_variants/excluding before 2011/skeptical/hi,1.1042528387160782,1.1042528387160782,0.0,0.022085056774321564,True
+superseded_10y.json,OS_variants/excluding before 2011/skeptical/p_benefit,0.9343277278046611,0.9343277278046611,0.0,0.01868655455609322,True
+superseded_10y.json,OS_variants/excluding before 2011/skeptical/p_important,0.6892367410780355,0.6892367410780355,0.0,0.01378473482156071,True
+superseded_10y.json,OS_variants/excluding before 2011/skeptical/p_rope,0.1279684361390584,0.1279684361390584,0.0,0.002559368722781168,True
+superseded_10y.json,absolute/OS 5 y/observed_unadjusted/diff[0],0.13855392678346862,0.13855392678346862,0.0,0.0027710785356693723,True
+superseded_10y.json,absolute/OS 5 y/observed_unadjusted/diff[1],0.03894930370463241,0.03894930370463241,0.0,0.001,True
+superseded_10y.json,absolute/OS 5 y/observed_unadjusted/diff[2],0.2552585846384917,0.2552585846384917,0.0,0.005105171692769834,True
+superseded_10y.json,absolute/OS 5 y/observed_unadjusted/p,0.99691,0.99691,0.0,0.0199382,True
+superseded_10y.json,absolute/OS 5 y/primary/control[0],0.750127959505732,0.750127959505732,0.0,0.01500255919011464,True
+superseded_10y.json,absolute/OS 5 y/primary/control[1],0.6414534210693607,0.6414534210693607,0.0,0.012829068421387214,True
+superseded_10y.json,absolute/OS 5 y/primary/control[2],0.8300833906190281,0.8300833906190281,0.0,0.016601667812380563,True
+superseded_10y.json,absolute/OS 5 y/primary/treated[0],0.8294783233053514,0.8294783233053514,0.0,0.016589566466107028,True
+superseded_10y.json,absolute/OS 5 y/primary/treated[1],0.7128469761952346,0.7128469761952346,0.0,0.014256939523904694,True
+superseded_10y.json,absolute/OS 5 y/primary/treated[2],0.9048784326665031,0.9048784326665031,0.0,0.01809756865333006,True
+superseded_10y.json,absolute/OS 5 y/primary/diff[0],0.07729677057728085,0.07729677057728085,0.0,0.001545935411545617,True
+superseded_10y.json,absolute/OS 5 y/primary/diff[1],0.005853533376585521,0.005853533376585521,0.0,0.001,True
+superseded_10y.json,absolute/OS 5 y/primary/diff[2],0.15210272872737754,0.15210272872737754,0.0,0.003042054574547551,True
+superseded_10y.json,absolute/OS 5 y/primary/RR_event[0],0.684518150053542,0.684518150053542,0.0,0.01369036300107084,True
+superseded_10y.json,absolute/OS 5 y/primary/RR_event[1],0.4487995390799854,0.4487995390799854,0.0,0.008975990781599708,True
+superseded_10y.json,absolute/OS 5 y/primary/RR_event[2],0.9759637726204022,0.9759637726204022,0.0,0.019519275452408044,True
+superseded_10y.json,absolute/OS 5 y/primary/p,0.982085,0.982085,0.0,0.0196417,True
+superseded_10y.json,absolute/OS 5 y/primary/nnt[0],12.937151093527328,12.937151093527328,0.0,0.25874302187054654,True
+superseded_10y.json,absolute/OS 5 y/primary/nnt[1],170.83698608434676,170.83698608434676,0.0,3.4167397216869353,True
+superseded_10y.json,absolute/OS 5 y/primary/nnt[2],6.574504010328161,6.574504010328161,0.0,0.13149008020656322,True
+superseded_10y.json,absolute/OS 5 y/skeptical/control[0],0.750127959505732,0.750127959505732,0.0,0.01500255919011464,True
+superseded_10y.json,absolute/OS 5 y/skeptical/control[1],0.6414534210693607,0.6414534210693607,0.0,0.012829068421387214,True
+superseded_10y.json,absolute/OS 5 y/skeptical/control[2],0.8300833906190281,0.8300833906190281,0.0,0.016601667812380563,True
+superseded_10y.json,absolute/OS 5 y/skeptical/treated[0],0.8138317301564019,0.8138317301564019,0.0,0.01627663460312804,True
+superseded_10y.json,absolute/OS 5 y/skeptical/treated[1],0.6883246335539127,0.6883246335539127,0.0,0.013766492671078254,True
+superseded_10y.json,absolute/OS 5 y/skeptical/treated[2],0.8923281826960396,0.8923281826960396,0.0,0.017846563653920792,True
+superseded_10y.json,absolute/OS 5 y/skeptical/diff[0],0.06221125706888947,0.06221125706888947,0.0,0.0012442251413777893,True
+superseded_10y.json,absolute/OS 5 y/skeptical/diff[1],-0.016168213456874754,-0.016168213456874754,0.0,0.001,True
+superseded_10y.json,absolute/OS 5 y/skeptical/diff[2],0.1335710300613831,0.1335710300613831,0.0,0.002671420601227662,True
+superseded_10y.json,absolute/OS 5 y/skeptical/RR_event[0],0.7456342451587512,0.7456342451587512,0.0,0.014912684903175025,True
+superseded_10y.json,absolute/OS 5 y/skeptical/RR_event[1],0.513817708267926,0.513817708267926,0.0,0.010276354165358522,True
+superseded_10y.json,absolute/OS 5 y/skeptical/RR_event[2],1.0651910150519688,1.0651910150519688,0.0,0.021303820301039375,True
+superseded_10y.json,absolute/OS 5 y/skeptical/p,0.9457225,0.9457225,0.0,0.01891445,True
+superseded_10y.json,absolute/OS 5 y/skeptical/nnt[0],16.07426126902809,16.07426126902809,0.0,0.3214852253805618,True
+superseded_10y.json,absolute/OS 5 y/skeptical/nnt[1],-61.849752458259275,-61.849752458259275,0.0,1.2369950491651855,True
+superseded_10y.json,absolute/OS 5 y/skeptical/nnt[2],7.486653352455589,7.486653352455589,0.0,0.14973306704911177,True
+superseded_10y.json,absolute/OS 10 y/observed_unadjusted/diff[0],0.1187185516546368,0.1187185516546368,0.0,0.002374371033092736,True
+superseded_10y.json,absolute/OS 10 y/observed_unadjusted/diff[1],-0.07096871952202481,-0.07096871952202481,0.0,0.0014193743904404963,True
+superseded_10y.json,absolute/OS 10 y/observed_unadjusted/diff[2],0.29566716760880013,0.29566716760880013,0.0,0.0059133433521760025,True
+superseded_10y.json,absolute/OS 10 y/observed_unadjusted/p,0.895065,0.895065,0.0,0.017901300000000002,True
+superseded_10y.json,absolute/OS 10 y/primary/control[0],0.6001638959269402,0.6001638959269402,0.0,0.012003277918538804,True
+superseded_10y.json,absolute/OS 10 y/primary/control[1],0.46334845510084377,0.46334845510084377,0.0,0.009266969102016876,True
+superseded_10y.json,absolute/OS 10 y/primary/control[2],0.7124336281755019,0.7124336281755019,0.0,0.01424867256351004,True
+superseded_10y.json,absolute/OS 10 y/primary/treated[0],0.7175781875480032,0.7175781875480032,0.0,0.014351563750960064,True
+superseded_10y.json,absolute/OS 10 y/primary/treated[1],0.5541535695307261,0.5541535695307261,0.0,0.011083071390614523,True
+superseded_10y.json,absolute/OS 10 y/primary/treated[2],0.8343061750666905,0.8343061750666905,0.0,0.01668612350133381,True
+superseded_10y.json,absolute/OS 10 y/primary/diff[0],0.11455915697378027,0.11455915697378027,0.0,0.0022911831394756056,True
+superseded_10y.json,absolute/OS 10 y/primary/diff[1],0.008417862002143098,0.008417862002143098,0.0,0.001,True
+superseded_10y.json,absolute/OS 10 y/primary/diff[2],0.21997314833445183,0.21997314833445183,0.0,0.004399462966689037,True
+superseded_10y.json,absolute/OS 10 y/primary/RR_event[0],0.7094305812211549,0.7094305812211549,0.0,0.014188611624423099,True
+superseded_10y.json,absolute/OS 10 y/primary/RR_event[1],0.4761026226107894,0.4761026226107894,0.0,0.009522052452215789,True
+superseded_10y.json,absolute/OS 10 y/primary/RR_event[2],0.9787384194101307,0.9787384194101307,0.0,0.019574768388202615,True
+superseded_10y.json,absolute/OS 10 y/primary/p,0.982085,0.982085,0.0,0.0196417,True
+superseded_10y.json,absolute/OS 10 y/primary/nnt[0],8.729114515296887,8.729114515296887,0.0,0.17458229030593775,True
+superseded_10y.json,absolute/OS 10 y/primary/nnt[1],118.79500991408634,118.79500991408634,0.0,2.3759001982817267,True
+superseded_10y.json,absolute/OS 10 y/primary/nnt[2],4.546009399654447,4.546009399654447,0.0,0.09092018799308894,True
+superseded_10y.json,absolute/OS 10 y/skeptical/control[0],0.6001638959269402,0.6001638959269402,0.0,0.012003277918538804,True
+superseded_10y.json,absolute/OS 10 y/skeptical/control[1],0.46334845510084377,0.46334845510084377,0.0,0.009266969102016876,True
+superseded_10y.json,absolute/OS 10 y/skeptical/control[2],0.7124336281755019,0.7124336281755019,0.0,0.01424867256351004,True
+superseded_10y.json,absolute/OS 10 y/skeptical/treated[0],0.6935193724172282,0.6935193724172282,0.0,0.013870387448344564,True
+superseded_10y.json,absolute/OS 10 y/skeptical/treated[1],0.521043931350399,0.521043931350399,0.0,0.01042087862700798,True
+superseded_10y.json,absolute/OS 10 y/skeptical/treated[2],0.8143280842578343,0.8143280842578343,0.0,0.016286561685156686,True
+superseded_10y.json,absolute/OS 10 y/skeptical/diff[0],0.09160358677613312,0.09160358677613312,0.0,0.0018320717355226623,True
+superseded_10y.json,absolute/OS 10 y/skeptical/diff[1],-0.022285938600044,-0.022285938600044,0.0,0.001,True
+superseded_10y.json,absolute/OS 10 y/skeptical/diff[2],0.19181066449381318,0.19181066449381318,0.0,0.003836213289876264,True
+superseded_10y.json,absolute/OS 10 y/skeptical/RR_event[0],0.7674927082368495,0.7674927082368495,0.0,0.01534985416473699,True
+superseded_10y.json,absolute/OS 10 y/skeptical/RR_event[1],0.5408400723651119,0.5408400723651119,0.0,0.010816801447302238,True
+superseded_10y.json,absolute/OS 10 y/skeptical/RR_event[2],1.0558069809746342,1.0558069809746342,0.0,0.021116139619492685,True
+superseded_10y.json,absolute/OS 10 y/skeptical/p,0.945505,0.945505,0.0,0.018910100000000003,True
+superseded_10y.json,absolute/OS 10 y/skeptical/nnt[0],10.91660310686159,10.91660310686159,0.0,0.2183320621372318,True
+superseded_10y.json,absolute/OS 10 y/skeptical/nnt[1],-44.87134322437852,-44.87134322437852,0.0,0.8974268644875705,True
+superseded_10y.json,absolute/OS 10 y/skeptical/nnt[2],5.2134744574238985,5.2134744574238985,0.0,0.10426948914847797,True
+superseded_10y.json,absolute/PFS 5 y/observed_unadjusted/diff[0],0.23907137048419413,0.23907137048419413,0.0,0.004781427409683883,True
+superseded_10y.json,absolute/PFS 5 y/observed_unadjusted/diff[1],0.11765929589086367,0.11765929589086367,0.0,0.0023531859178172734,True
+superseded_10y.json,absolute/PFS 5 y/observed_unadjusted/diff[2],0.3623300073155466,0.3623300073155466,0.0,0.007246600146310932,True
+superseded_10y.json,absolute/PFS 5 y/observed_unadjusted/p,0.9999325,0.9999325,0.0,0.01999865,True
+superseded_10y.json,absolute/PFS 5 y/primary/control[0],0.5099903568927733,0.5099903568927733,0.0,0.010199807137855467,True
+superseded_10y.json,absolute/PFS 5 y/primary/control[1],0.4038322466909324,0.4038322466909324,0.0,0.008076644933818648,True
+superseded_10y.json,absolute/PFS 5 y/primary/control[2],0.6067224077047005,0.6067224077047005,0.0,0.012134448154094011,True
+superseded_10y.json,absolute/PFS 5 y/primary/treated[0],0.7728385521460679,0.7728385521460679,0.0,0.015456771042921359,True
+superseded_10y.json,absolute/PFS 5 y/primary/treated[1],0.657484103449545,0.657484103449545,0.0,0.013149682068990901,True
+superseded_10y.json,absolute/PFS 5 y/primary/treated[2],0.8538040509890338,0.8538040509890338,0.0,0.017076081019780677,True
+superseded_10y.json,absolute/PFS 5 y/primary/diff[0],0.25989299240380986,0.25989299240380986,0.0,0.005197859848076198,True
+superseded_10y.json,absolute/PFS 5 y/primary/diff[1],0.16916190019075564,0.16916190019075564,0.0,0.003383238003815113,True
+superseded_10y.json,absolute/PFS 5 y/primary/diff[2],0.34751280300489507,0.34751280300489507,0.0,0.006950256060097902,True
+superseded_10y.json,absolute/PFS 5 y/primary/RR_event[0],0.4645373848441627,0.4645373848441627,0.0,0.009290747696883254,True
+superseded_10y.json,absolute/PFS 5 y/primary/RR_event[1],0.3267433603133429,0.3267433603133429,0.0,0.0065348672062668575,True
+superseded_10y.json,absolute/PFS 5 y/primary/RR_event[2],0.6466736477677302,0.6466736477677302,0.0,0.012933472955354604,True
+superseded_10y.json,absolute/PFS 5 y/primary/p,0.9999975,0.9999975,0.0,0.01999995,True
+superseded_10y.json,absolute/PFS 5 y/primary/nnt[0],3.847737450520581,3.847737450520581,0.0,0.07695474901041162,True
+superseded_10y.json,absolute/PFS 5 y/primary/nnt[1],5.911496612844552,5.911496612844552,0.0,0.11822993225689103,True
+superseded_10y.json,absolute/PFS 5 y/primary/nnt[2],2.8775918220944336,2.8775918220944336,0.0,0.057551836441888674,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/control[0],0.5099903568927733,0.5099903568927733,0.0,0.010199807137855467,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/control[1],0.4038322466909324,0.4038322466909324,0.0,0.008076644933818648,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/control[2],0.6067224077047005,0.6067224077047005,0.0,0.012134448154094011,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/treated[0],0.7013412993460528,0.7013412993460528,0.0,0.014026825986921057,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/treated[1],0.5724175631484961,0.5724175631484961,0.0,0.011448351262969923,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/treated[2],0.7982792638440022,0.7982792638440022,0.0,0.015965585276880044,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/diff[0],0.18940471929984734,0.18940471929984734,0.0,0.0037880943859969467,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/diff[1],0.09506747744737858,0.09506747744737858,0.0,0.0019013495489475715,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/diff[2],0.27609082043522,0.27609082043522,0.0,0.0055218164087044,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/RR_event[0],0.610375061698794,0.610375061698794,0.0,0.01220750123397588,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/RR_event[1],0.45339010868960494,0.45339010868960494,0.0,0.009067802173792099,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/RR_event[2],0.8040839070631158,0.8040839070631158,0.0,0.016081678141262316,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/p,0.9998425,0.9998425,0.0,0.01999685,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/nnt[0],5.279699490575502,5.279699490575502,0.0,0.10559398981151004,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/nnt[1],10.518844370868225,10.518844370868225,0.0,0.2103768874173645,True
+superseded_10y.json,absolute/PFS 5 y/skeptical/nnt[2],3.6219965532487994,3.6219965532487994,0.0,0.072439931064976,True
+superseded_10y.json,absolute/PFS 10 y/observed_unadjusted/diff[0],0.3186936497921228,0.3186936497921228,0.0,0.006373872995842455,True
+superseded_10y.json,absolute/PFS 10 y/observed_unadjusted/diff[1],0.17804417118440233,0.17804417118440233,0.0,0.003560883423688047,True
+superseded_10y.json,absolute/PFS 10 y/observed_unadjusted/diff[2],0.4545897810913353,0.4545897810913353,0.0,0.009091795621826706,True
+superseded_10y.json,absolute/PFS 10 y/observed_unadjusted/p,1.0,1.0,0.0,0.02,True
+superseded_10y.json,absolute/PFS 10 y/primary/control[0],0.3500122405601155,0.3500122405601155,0.0,0.007000244811202309,True
+superseded_10y.json,absolute/PFS 10 y/primary/control[1],0.23615213842899363,0.23615213842899363,0.0,0.004723042768579873,True
+superseded_10y.json,absolute/PFS 10 y/primary/control[2],0.4656917200438185,0.4656917200438185,0.0,0.00931383440087637,True
+superseded_10y.json,absolute/PFS 10 y/primary/treated[0],0.6690916932704194,0.6690916932704194,0.0,0.013381833865408388,True
+superseded_10y.json,absolute/PFS 10 y/primary/treated[1],0.5152167292999315,0.5152167292999315,0.0,0.01030433458599863,True
+superseded_10y.json,absolute/PFS 10 y/primary/treated[2],0.7837070510608325,0.7837070510608325,0.0,0.01567414102121665,True
+superseded_10y.json,absolute/PFS 10 y/primary/diff[0],0.3153562594442889,0.3153562594442889,0.0,0.006307125188885779,True
+superseded_10y.json,absolute/PFS 10 y/primary/diff[1],0.2001724609409113,0.2001724609409113,0.0,0.004003449218818226,True
+superseded_10y.json,absolute/PFS 10 y/primary/diff[2],0.4179329923512398,0.4179329923512398,0.0,0.008358659847024797,True
+superseded_10y.json,absolute/PFS 10 y/primary/RR_event[0],0.5106446070836357,0.5106446070836357,0.0,0.010212892141672715,True
+superseded_10y.json,absolute/PFS 10 y/primary/RR_event[1],0.36456052321959515,0.36456052321959515,0.0,0.007291210464391903,True
+superseded_10y.json,absolute/PFS 10 y/primary/RR_event[2],0.6924506803766821,0.6924506803766821,0.0,0.013849013607533642,True
+superseded_10y.json,absolute/PFS 10 y/primary/p,1.0,1.0,0.0,0.02,True
+superseded_10y.json,absolute/PFS 10 y/primary/nnt[0],3.1710168105182666,3.1710168105182666,0.0,0.06342033621036533,True
+superseded_10y.json,absolute/PFS 10 y/primary/nnt[1],4.995692191121081,4.995692191121081,0.0,0.09991384382242162,True
+superseded_10y.json,absolute/PFS 10 y/primary/nnt[2],2.3927280647888614,2.3927280647888614,0.0,0.047854561295777226,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/control[0],0.3500122405601155,0.3500122405601155,0.0,0.007000244811202309,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/control[1],0.23615213842899363,0.23615213842899363,0.0,0.004723042768579873,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/control[2],0.4656917200438185,0.4656917200438185,0.0,0.00931383440087637,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/treated[0],0.5751470917400412,0.5751470917400412,0.0,0.011502941834800825,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/treated[1],0.4138600274347201,0.4138600274347201,0.0,0.008277200548694403,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/treated[2],0.7069004640695447,0.7069004640695447,0.0,0.014138009281390893,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/diff[0],0.22251525281479947,0.22251525281479947,0.0,0.0044503050562959895,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/diff[1],0.10765163092154678,0.10765163092154678,0.0,0.002153032618430936,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/diff[2],0.32618024527594475,0.32618024527594475,0.0,0.006523604905518895,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/RR_event[0],0.6554021164530394,0.6554021164530394,0.0,0.013108042329060788,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/RR_event[1],0.49636219098379536,0.49636219098379536,0.0,0.009927243819675908,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/RR_event[2],0.8355542374120631,0.8355542374120631,0.0,0.01671108474824126,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/p,0.9999075,0.9999075,0.0,0.01999815,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/nnt[0],4.494073944819886,4.494073944819886,0.0,0.08988147889639772,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/nnt[1],9.289222944785383,9.289222944785383,0.0,0.18578445889570766,True
+superseded_10y.json,absolute/PFS 10 y/skeptical/nnt[2],3.0657895886797544,3.0657895886797544,0.0,0.06131579177359509,True
